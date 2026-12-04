@@ -2,6 +2,10 @@
 title: Aspose.Page Produktfamilie
 additionalTitle: Aspose-API-Referenzen
 type: docs
+layout: family
+family: page
+family_translated: [net, cpp, java]
+family_english: ["java/com.aspose.xps.features.eventbasedmodifications", "java/com.aspose.xps.features.eventbasedmodifications/beforepagesavingeventhandler", "java/com.aspose.xps.features.eventbasedmodifications/beforesavingeventargs", "net/aspose.page.plugins", "net/aspose.page.xps.features.eventbasedmodifications", "net/aspose.page.xps.features.eventbasedmodifications/pageapi"]
 weight: 10
 description: "Aspose.Page ist eine benutzerfreundliche API für die Entwicklung von Konvertern, Viewern und die Verarbeitung selbst gehosteter und Cloud-Anwendungen für gängige Seitenformate XPS, PS und EPS."
 url: /de/

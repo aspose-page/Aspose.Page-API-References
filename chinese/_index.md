@@ -2,6 +2,10 @@
 title: Aspose.Page 产品系列
 additionalTitle: Aspose API 参考
 type: docs
+layout: family
+family: page
+family_translated: [net, cpp, java]
+family_english: ["java/com.aspose.xps.features.eventbasedmodifications", "java/com.aspose.xps.features.eventbasedmodifications/beforepagesavingeventhandler", "java/com.aspose.xps.features.eventbasedmodifications/beforesavingeventargs", "net/aspose.page.plugins", "net/aspose.page.xps.features.eventbasedmodifications", "net/aspose.page.xps.features.eventbasedmodifications/pageapi"]
 weight: 10
 description: "Aspose.Page 是易于使用的 API，用于为流行的页面格式 XPS、PS 和 EPS 开发转换器、查看器以及处理自托管和云应用程序。"
 url: /zh/
