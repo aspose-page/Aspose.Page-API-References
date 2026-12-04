@@ -2,6 +2,10 @@
 title: Οικογένεια προϊόντων Aspose.Page
 additionalTitle: Aspose API References
 type: docs
+layout: family
+family: page
+family_translated: [net, cpp, java, javascript-cpp]
+family_english: ["net/aspose.page.plugins", "net/aspose.page.xps.features.eventbasedmodifications", "net/aspose.page.xps.features.eventbasedmodifications/pageapi"]
 weight: 10
 description: "Το Aspose.Page είναι εύχρηστα API για την ανάπτυξη μετατροπέων, θεατών και την επεξεργασία αυτο-φιλοξενούμενων εφαρμογών και εφαρμογών cloud για δημοφιλείς μορφές Σελίδας XPS, PS και EPS."
 url: /el/

@@ -2,6 +2,10 @@
 title: Aspose.Page Ürün ailesi
 additionalTitle: Aspose API Referansları
 type: docs
+layout: family
+family: page
+family_translated: [net, cpp, java]
+family_english: ["net/aspose.page.plugins", "net/aspose.page.xps.features.eventbasedmodifications", "net/aspose.page.xps.features.eventbasedmodifications/pageapi"]
 weight: 10
 description: "Aspose.Page, popüler Sayfa biçimleri XPS, PS ve EPS için dönüştürücüler, görüntüleyiciler geliştirmek ve kendi kendine barındırılan ve bulut uygulamalarını işlemek için kullanımı kolay API'lerdir."
 url: /tr/

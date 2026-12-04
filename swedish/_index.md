@@ -2,6 +2,10 @@
 title: Aspose.Page Produktfamilj
 additionalTitle: Aspose API-referenser
 type: docs
+layout: family
+family: page
+family_translated: [net, cpp, java, javascript-cpp]
+family_english: ["net/aspose.page.plugins", "net/aspose.page.xps.features.eventbasedmodifications", "net/aspose.page.xps.features.eventbasedmodifications/pageapi"]
 weight: 10
 description: "Aspose.Page är lättanvända API:er för att utveckla omvandlare, tittare och bearbetning av egenvärdiga och molnapplikationer för populära sidformat XPS, PS och EPS."
 url: /sv/

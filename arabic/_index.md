@@ -2,6 +2,10 @@
 title: عائلة المنتج Aspose.Page
 additionalTitle: مراجع Aspose API
 type: docs
+layout: family
+family: page
+family_translated: [net, cpp, java, javascript-cpp]
+family_english: ["net/aspose.page.plugins", "net/aspose.page.xps.features.eventbasedmodifications", "net/aspose.page.xps.features.eventbasedmodifications/pageapi"]
 weight: 10
 description: "Aspose.Page هي واجهات برمجة تطبيقات سهلة الاستخدام لتطوير المحولات والعارضات ومعالجة التطبيقات المستضافة ذاتيًا والتطبيقات السحابية لتنسيقات الصفحة الشائعة XPS و PS و EPS."
 url: /ar/

@@ -2,6 +2,10 @@
 title: Aspose.Page उत्पाद परिवार
 additionalTitle: Aspose एपीआई संदर्भ
 type: docs
+layout: family
+family: page
+family_translated: [net, cpp, java, javascript-cpp]
+family_english: ["net/aspose.page.plugins", "net/aspose.page.xps.features.eventbasedmodifications", "net/aspose.page.xps.features.eventbasedmodifications/pageapi"]
 weight: 10
 description: "Aspose.Page लोकप्रिय पेज फॉर्मेट XPS, PS और EPS के लिए कन्वर्टर्स, व्यूअर्स, और सेल्फ-होस्टेड और क्लाउड एप्लिकेशन को प्रोसेस करने के लिए उपयोग में आसान एपीआई है।"
 url: /hi/

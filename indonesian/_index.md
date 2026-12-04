@@ -2,6 +2,10 @@
 title: Kelompok Produk Aspose.Page
 additionalTitle: Aspose Referensi API
 type: docs
+layout: family
+family: page
+family_translated: [net, cpp, java, javascript-cpp]
+family_english: ["net/aspose.page.plugins", "net/aspose.page.xps.features.eventbasedmodifications", "net/aspose.page.xps.features.eventbasedmodifications/pageapi"]
 weight: 10
 description: "Aspose.Page adalah API yang mudah digunakan untuk mengembangkan konverter, pemirsa, dan memproses aplikasi yang dihosting sendiri dan cloud untuk format Halaman populer XPS, PS, dan EPS."
 url: /id/

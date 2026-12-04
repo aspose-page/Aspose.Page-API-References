@@ -2,6 +2,10 @@
 title: Aspose.Page 제품군
 additionalTitle: Aspose API 참조
 type: docs
+layout: family
+family: page
+family_translated: [net, cpp, java, javascript-cpp]
+family_english: ["net/aspose.page.plugins", "net/aspose.page.xps.features.eventbasedmodifications", "net/aspose.page.xps.features.eventbasedmodifications/pageapi"]
 weight: 10
 description: "Aspose.Page는 변환기, 뷰어를 개발하고 널리 사용되는 페이지 형식 XPS, PS 및 EPS용 자체 호스팅 및 클라우드 애플리케이션을 처리하기 위한 사용하기 쉬운 API입니다."
 url: /ko/
