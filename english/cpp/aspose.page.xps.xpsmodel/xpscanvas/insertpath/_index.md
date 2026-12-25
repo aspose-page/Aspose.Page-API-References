@@ -13,14 +13,14 @@ url: /cpp/aspose.page.xps.xpsmodel/xpscanvas/insertpath/
 Inserts a new path to this canvas's child list at *index*  position.
 
 ```cpp
-System::SharedPtr<XpsPath> Aspose::Page::XPS::XpsModel::XpsCanvas::InsertPath(int32_t index, System::SharedPtr<XpsPathGeometry> data)
+System::SharedPtr<XpsPath> Aspose::Page::XPS::XpsModel::XpsCanvas::InsertPath(int32_t index, const System::SharedPtr<XpsPathGeometry> &data)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int32_t | Position at which a new path should be inserted. |
-| data | System::SharedPtr\<XpsPathGeometry\> | The geometry of the path. |
+| data | const System::SharedPtr\<XpsPathGeometry\>\& | The geometry of the path. |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ Inserted path.
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XpsPath](../../xpspath/)
 * Class [XpsPathGeometry](../../xpspathgeometry/)
 * Class [XpsCanvas](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)

@@ -20,7 +20,7 @@ class DocumentURI : public Aspose::Page::XPS::XpsMetadata::URIProperty
 
 | Method | Description |
 | --- | --- |
-| [DocumentURI](./documenturi/)(System::String) | Creates a new instance. |
+| [DocumentURI](./documenturi/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [URIProperty](../uriproperty/)

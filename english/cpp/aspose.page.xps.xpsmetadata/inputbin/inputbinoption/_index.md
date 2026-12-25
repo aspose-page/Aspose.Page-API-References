@@ -23,7 +23,7 @@ class InputBinOption : public Aspose::Page::XPS::XpsMetadata::Option,
 | --- | --- |
 | [Add](./add/)(const System::ArrayPtr\<System::SharedPtr\<InputBin::IInputBinOptionItem\>\>\&) | Adds an array of [IInputBinOptionItem](../iinputbinoptionitem/) instances to the option. |
 | [Clone](./clone/)() | Clones this option instance. |
-| [InputBinOption](./inputbinoption/)(System::String, const System::ArrayPtr\<System::SharedPtr\<InputBin::IInputBinOptionItem\>\>\&) | Creates a new instance. |
+| [InputBinOption](./inputbinoption/)(const System::String\&, const System::ArrayPtr\<System::SharedPtr\<InputBin::IInputBinOptionItem\>\>\&) | Creates a new instance. |
 ## Fields
 
 | Field | Description |

@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.xpsmodel/xpscontentelement/set_opacitymask/
 Returns/sets the brush specifying a mask of alpha values that is applied to the element in the same fashion as the Opacity attribute, but allowing different alpha values for different areas of the element.
 
 ```cpp
-void Aspose::Page::XPS::XpsModel::XpsContentElement::set_OpacityMask(System::SharedPtr<XpsBrush> value)
+void Aspose::Page::XPS::XpsModel::XpsContentElement::set_OpacityMask(const System::SharedPtr<XpsBrush> &value)
 ```
 
 ## See Also

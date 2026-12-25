@@ -7,41 +7,40 @@ type: docs
 weight: 1800
 url: /cpp/aspose.page.eps.device/pdfdevice/pdfdevice/
 ---
-## PdfDevice::PdfDevice(System::SharedPtr\<PdfDevice\>, bool) constructor
+## PdfDevice::PdfDevice(const System::SharedPtr\<PdfDevice\>\&, bool) constructor
 
 
 Clone constructor. Initializes new instance of [PdfDevice](../) with existing device.
 
 ```cpp
-Aspose::Page::EPS::Device::PdfDevice::PdfDevice(System::SharedPtr<PdfDevice> device, bool doRestoreOnDispose)
+Aspose::Page::EPS::Device::PdfDevice::PdfDevice(const System::SharedPtr<PdfDevice> &device, bool doRestoreOnDispose)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| device | System::SharedPtr\<PdfDevice\> | Existing device. |
+| device | const System::SharedPtr\<PdfDevice\>\& | Existing device. |
 | doRestoreOnDispose | bool | Use true if need to write restoring graphics state on disposing. |
 
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [PdfDevice](../)
-* Class [PdfDevice](../)
 * Namespace [Aspose::Page::EPS::Device](../../)
 * Library [Aspose.Page for C++](../../../)
-## PdfDevice::PdfDevice(System::SharedPtr\<System::IO::Stream\>) constructor
+## PdfDevice::PdfDevice(const System::SharedPtr\<System::IO::Stream\>\&) constructor
 
 
 Initializes new instance of [PdfDevice](../) with output stream.
 
 ```cpp
-Aspose::Page::EPS::Device::PdfDevice::PdfDevice(System::SharedPtr<System::IO::Stream> ros)
+Aspose::Page::EPS::Device::PdfDevice::PdfDevice(const System::SharedPtr<System::IO::Stream> &ros)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| ros | System::SharedPtr\<System::IO::Stream\> | Output stream. |
+| ros | const System::SharedPtr\<System::IO::Stream\>\& | Output stream. |
 
 ## See Also
 
@@ -50,19 +49,19 @@ Aspose::Page::EPS::Device::PdfDevice::PdfDevice(System::SharedPtr<System::IO::St
 * Class [PdfDevice](../)
 * Namespace [Aspose::Page::EPS::Device](../../)
 * Library [Aspose.Page for C++](../../../)
-## PdfDevice::PdfDevice(System::SharedPtr\<System::IO::Stream\>, System::Drawing::Size) constructor
+## PdfDevice::PdfDevice(const System::SharedPtr\<System::IO::Stream\>\&, System::Drawing::Size) constructor
 
 
 Initializes new instance of [PdfDevice](../) with output stream and specified size of a page.
 
 ```cpp
-Aspose::Page::EPS::Device::PdfDevice::PdfDevice(System::SharedPtr<System::IO::Stream> ros, System::Drawing::Size size)
+Aspose::Page::EPS::Device::PdfDevice::PdfDevice(const System::SharedPtr<System::IO::Stream> &ros, System::Drawing::Size size)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| ros | System::SharedPtr\<System::IO::Stream\> | Output stream. |
+| ros | const System::SharedPtr\<System::IO::Stream\>\& | Output stream. |
 | size | System::Drawing::Size | [Page](../../../aspose.page/) size. |
 ## Remarks
 

@@ -23,7 +23,7 @@ class IntegerParameterInit : public Aspose::Page::XPS::XpsMetadata::ParameterIni
 | virtual [get_MaxValue](./get_maxvalue/)() | For integer- or decimal-valued parameters, defines the largest allowed value. |
 | virtual [get_MinValue](./get_minvalue/)() | For integer- or decimal-valued parameters, defines the smallest allowed value. |
 | virtual [get_Multiple](./get_multiple/)() | For integer- or decimal-valued parameters, the value of the parameter should be a multiple of this number. |
-| [IntegerParameterInit](./integerparameterinit/)(System::String, int32_t) | Creates a new instance. |
+| [IntegerParameterInit](./integerparameterinit/)(const System::String\&, int32_t) | Creates a new instance. |
 ## See Also
 
 * Class [ParameterInit](../parameterinit/)

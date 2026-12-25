@@ -13,13 +13,13 @@ url: /cpp/aspose.page.plugins/streamdatasource/streamdatasource/
 Initializes new stream data source with the specified stream object.
 
 ```cpp
-Aspose::Page::Plugins::StreamDataSource::StreamDataSource(System::SharedPtr<System::IO::Stream> data)
+Aspose::Page::Plugins::StreamDataSource::StreamDataSource(const System::SharedPtr<System::IO::Stream> &data)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| data | System::SharedPtr\<System::IO::Stream\> | Stream object |
+| data | const System::SharedPtr\<System::IO::Stream\>\& | Stream object |
 
 ## See Also
 

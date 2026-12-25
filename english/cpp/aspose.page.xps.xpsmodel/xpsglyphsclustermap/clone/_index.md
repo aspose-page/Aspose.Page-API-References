@@ -20,6 +20,5 @@ System::SharedPtr<XpsGlyphsClusterMap> Aspose::Page::XPS::XpsModel::XpsGlyphsClu
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XpsGlyphsClusterMap](../)
-* Class [XpsGlyphsClusterMap](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

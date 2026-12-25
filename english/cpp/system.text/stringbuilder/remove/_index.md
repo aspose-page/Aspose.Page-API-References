@@ -4,7 +4,7 @@ linktitle: Remove
 second_title: Aspose.Page for C++
 description: 'System::Text::StringBuilder::Remove method. Removes fragment from builder in C++.'
 type: docs
-weight: 1400
+weight: 1500
 url: /cpp/system.text/stringbuilder/remove/
 ---
 ## StringBuilder::Remove method
@@ -28,7 +28,6 @@ This pointer.
 
 ## See Also
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Page for C++](../../../)

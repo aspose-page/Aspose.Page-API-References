@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmodel/xpsvisualbrush/setvisual/
 Sets *visual*  as Visual element of visual brush.
 
 ```cpp
-void Aspose::Page::XPS::XpsModel::XpsVisualBrush::SetVisual(System::SharedPtr<XpsContentElement> visual)
+void Aspose::Page::XPS::XpsModel::XpsVisualBrush::SetVisual(const System::SharedPtr<XpsContentElement> &visual)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| visual | System::SharedPtr\<XpsContentElement\> | The element. |
+| visual | const System::SharedPtr\<XpsContentElement\>\& | The element. |
 
 ## See Also
 

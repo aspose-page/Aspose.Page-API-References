@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.xpsmodel/xpsglyphs/set_indices/
 
 
 ```cpp
-void Aspose::Page::XPS::XpsModel::XpsGlyphs::set_Indices(System::SharedPtr<System::Collections::Generic::SortedList<int32_t, System::SharedPtr<XpsGlyphMapping>>> value)
+void Aspose::Page::XPS::XpsModel::XpsGlyphs::set_Indices(const System::SharedPtr<System::Collections::Generic::SortedList<int32_t, System::SharedPtr<XpsGlyphMapping>>> &value)
 ```
 
 ## See Also

@@ -7,21 +7,21 @@ type: docs
 weight: 5800
 url: /cpp/aspose.page.eps/psdocument/saveimageaseps/
 ---
-## PsDocument::SaveImageAsEps(System::SharedPtr\<System::Drawing::Bitmap\>, System::SharedPtr\<System::IO::Stream\>, System::SharedPtr\<Device::PsSaveOptions\>) method
+## PsDocument::SaveImageAsEps(const System::SharedPtr\<System::Drawing::Bitmap\>\&, const System::SharedPtr\<System::IO::Stream\>\&, const System::SharedPtr\<Device::PsSaveOptions\>\&) method
 
 
 Saves Bitmap object to [EPS](../../) output stream.
 
 ```cpp
-static void Aspose::Page::EPS::PsDocument::SaveImageAsEps(System::SharedPtr<System::Drawing::Bitmap> image, System::SharedPtr<System::IO::Stream> epsStream, System::SharedPtr<Device::PsSaveOptions> options)
+static void Aspose::Page::EPS::PsDocument::SaveImageAsEps(const System::SharedPtr<System::Drawing::Bitmap> &image, const System::SharedPtr<System::IO::Stream> &epsStream, const System::SharedPtr<Device::PsSaveOptions> &options)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| image | System::SharedPtr\<System::Drawing::Bitmap\> | The image. |
-| epsStream | System::SharedPtr\<System::IO::Stream\> | [EPS](../../) output stream. |
-| options | System::SharedPtr\<Device::PsSaveOptions\> | Contains parameters that specify output of errors thrown during conversion. |
+| image | const System::SharedPtr\<System::Drawing::Bitmap\>\& | The image. |
+| epsStream | const System::SharedPtr\<System::IO::Stream\>\& | [EPS](../../) output stream. |
+| options | const System::SharedPtr\<Device::PsSaveOptions\>\& | Contains parameters that specify output of errors thrown during conversion. |
 
 ## See Also
 
@@ -32,21 +32,21 @@ static void Aspose::Page::EPS::PsDocument::SaveImageAsEps(System::SharedPtr<Syst
 * Class [PsDocument](../)
 * Namespace [Aspose::Page::EPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## PsDocument::SaveImageAsEps(System::SharedPtr\<System::Drawing::Bitmap\>, System::String, System::SharedPtr\<Device::PsSaveOptions\>) method
+## PsDocument::SaveImageAsEps(const System::SharedPtr\<System::Drawing::Bitmap\>\&, const System::String\&, const System::SharedPtr\<Device::PsSaveOptions\>\&) method
 
 
 Saves Bitmap object to [EPS](../../) file.
 
 ```cpp
-static void Aspose::Page::EPS::PsDocument::SaveImageAsEps(System::SharedPtr<System::Drawing::Bitmap> image, System::String epsFilePath, System::SharedPtr<Device::PsSaveOptions> options)
+static void Aspose::Page::EPS::PsDocument::SaveImageAsEps(const System::SharedPtr<System::Drawing::Bitmap> &image, const System::String &epsFilePath, const System::SharedPtr<Device::PsSaveOptions> &options)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| image | System::SharedPtr\<System::Drawing::Bitmap\> | The image. |
-| epsFilePath | System::String | [EPS](../../) file path. |
-| options | System::SharedPtr\<Device::PsSaveOptions\> | Contains parameters that specify output of errors thrown during conversion. |
+| image | const System::SharedPtr\<System::Drawing::Bitmap\>\& | The image. |
+| epsFilePath | const System::String\& | [EPS](../../) file path. |
+| options | const System::SharedPtr\<Device::PsSaveOptions\>\& | Contains parameters that specify output of errors thrown during conversion. |
 
 ## See Also
 
@@ -57,21 +57,21 @@ static void Aspose::Page::EPS::PsDocument::SaveImageAsEps(System::SharedPtr<Syst
 * Class [PsDocument](../)
 * Namespace [Aspose::Page::EPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## PsDocument::SaveImageAsEps(System::SharedPtr\<System::IO::Stream\>, System::SharedPtr\<System::IO::Stream\>, System::SharedPtr\<Device::PsSaveOptions\>) method
+## PsDocument::SaveImageAsEps(const System::SharedPtr\<System::IO::Stream\>\&, const System::SharedPtr\<System::IO::Stream\>\&, const System::SharedPtr\<Device::PsSaveOptions\>\&) method
 
 
 Saves PNG/JPEG/TIFF/BMP/GIF/EMF image from input stream to [EPS](../../) output stream.
 
 ```cpp
-static void Aspose::Page::EPS::PsDocument::SaveImageAsEps(System::SharedPtr<System::IO::Stream> imageStream, System::SharedPtr<System::IO::Stream> epsStream, System::SharedPtr<Device::PsSaveOptions> options)
+static void Aspose::Page::EPS::PsDocument::SaveImageAsEps(const System::SharedPtr<System::IO::Stream> &imageStream, const System::SharedPtr<System::IO::Stream> &epsStream, const System::SharedPtr<Device::PsSaveOptions> &options)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| imageStream | System::SharedPtr\<System::IO::Stream\> | Image input stream. |
-| epsStream | System::SharedPtr\<System::IO::Stream\> | [EPS](../../) output stream. |
-| options | System::SharedPtr\<Device::PsSaveOptions\> | Contains parameters that specify output of errors thrown during conversion. |
+| imageStream | const System::SharedPtr\<System::IO::Stream\>\& | Image input stream. |
+| epsStream | const System::SharedPtr\<System::IO::Stream\>\& | [EPS](../../) output stream. |
+| options | const System::SharedPtr\<Device::PsSaveOptions\>\& | Contains parameters that specify output of errors thrown during conversion. |
 
 ## See Also
 
@@ -81,21 +81,21 @@ static void Aspose::Page::EPS::PsDocument::SaveImageAsEps(System::SharedPtr<Syst
 * Class [PsDocument](../)
 * Namespace [Aspose::Page::EPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## PsDocument::SaveImageAsEps(System::String, System::String, System::SharedPtr\<Device::PsSaveOptions\>) method
+## PsDocument::SaveImageAsEps(const System::String\&, const System::String\&, const System::SharedPtr\<Device::PsSaveOptions\>\&) method
 
 
 Saves PNG/JPEG/TIFF/BMP/GIF/EMF image from file to [EPS](../../) file.
 
 ```cpp
-static void Aspose::Page::EPS::PsDocument::SaveImageAsEps(System::String imageFilePath, System::String epsFilePath, System::SharedPtr<Device::PsSaveOptions> options)
+static void Aspose::Page::EPS::PsDocument::SaveImageAsEps(const System::String &imageFilePath, const System::String &epsFilePath, const System::SharedPtr<Device::PsSaveOptions> &options)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| imageFilePath | System::String | The image file path. |
-| epsFilePath | System::String | [EPS](../../) file path. |
-| options | System::SharedPtr\<Device::PsSaveOptions\> | Contains parameters that specify output of errors thrown during conversion. |
+| imageFilePath | const System::String\& | The image file path. |
+| epsFilePath | const System::String\& | [EPS](../../) file path. |
+| options | const System::SharedPtr\<Device::PsSaveOptions\>\& | Contains parameters that specify output of errors thrown during conversion. |
 
 ## See Also
 

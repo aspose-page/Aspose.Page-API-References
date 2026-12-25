@@ -4,7 +4,7 @@ linktitle: TaskPtr
 second_title: Aspose.Page for C++
 description: 'System::TaskPtr typedef. An alias for a smart pointer that points to an instance of System::Threading::Tasks::Task class in C++.'
 type: docs
-weight: 13200
+weight: 14600
 url: /cpp/system/taskptr/
 ---
 ## TaskPtr typedef

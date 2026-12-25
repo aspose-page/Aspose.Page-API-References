@@ -20,7 +20,7 @@ class TextureBrushExtension
 
 | Method | Description |
 | --- | --- |
-| static [Get24bppImage](./get24bppimage/)(System::SharedPtr\<System::Drawing::TextureBrush\>) |  |
+| static [Get24bppImage](./get24bppimage/)(const System::SharedPtr\<System::Drawing::TextureBrush\>\&) |  |
 | [TextureBrushExtension](./texturebrushextension/)() |  |
 ## See Also
 

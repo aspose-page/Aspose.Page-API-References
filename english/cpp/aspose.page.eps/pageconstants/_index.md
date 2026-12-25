@@ -25,11 +25,16 @@ class PageConstants : public System::Object
 | static [FIT_TO_PAGE](./fit_to_page/)() | Fit content to page key. |
 | static [get_OrientationList](./get_orientationlist/)() |  |
 | static [get_SizeList](./get_sizelist/)() |  |
-| static [GetMargins](./getmargins/)(const System::String\&) | Gets page margins values |
-| static [GetMargins](./getmargins/)(System::SharedPtr\<Margins\>, System::String) | Calculate page margins мфдгуы in specified orientation |
-| static [GetSize](./getsize/)(const System::String\&) | Calculates page size in "Portrait" page orientation |
-| static [GetSize](./getsize/)(const System::String\&, const System::String\&) | Calculates page size in given page orientation |
-| static [GetSize](./getsize/)(Drawing::Size, System::String) | Calculates page size in given page orientation |
+| static [GetMargins](./getmargins/)(const System::String\&) | Gets page margins values 
+. |
+| static [GetMargins](./getmargins/)(const System::SharedPtr\<Margins\>\&, const System::String\&) | Calculate page margins мфдгуы in specified orientation 
+. |
+| static [GetSize](./getsize/)(const System::String\&) | Calculates page size in "Portrait" page orientation 
+. |
+| static [GetSize](./getsize/)(const System::String\&, const System::String\&) | Calculates page size in given page orientation 
+. |
+| static [GetSize](./getsize/)(const Drawing::Size\&, const System::String\&) | Calculates page size in given page orientation 
+. |
 | static [MARGINS_LARGE](./margins_large/)() | "Large" page margins value |
 | static [MARGINS_MEDIUM](./margins_medium/)() | "Medium" page margins value |
 | static [MARGINS_SMALL](./margins_small/)() | "Small" page margins value |

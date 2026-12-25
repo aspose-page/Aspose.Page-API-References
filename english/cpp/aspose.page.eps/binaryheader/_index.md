@@ -23,7 +23,18 @@ class BinaryHeader : public System::Object,
 | --- | --- |
 | [BinaryHeader](./binaryheader/)() |  |
 | [GrowUpPositions](./growuppositions/)(int32_t) |  |
-| [Write](./write/)(System::SharedPtr\<System::IO::Stream\>) |  |
+| [Write](./write/)(const System::SharedPtr\<System::IO::Stream\>\&) |  |
+## Fields
+
+| Field | Description |
+| --- | --- |
+| [checkSum](./checksum/) |  |
+| [psLength](./pslength/) |  |
+| [psStartPosition](./psstartposition/) |  |
+| [tiffLength](./tifflength/) |  |
+| [tiffStartPosition](./tiffstartposition/) |  |
+| [wmfLength](./wmflength/) |  |
+| [wmfStartPosition](./wmfstartposition/) |  |
 ## See Also
 
 * Class [Object](../../system/object/)

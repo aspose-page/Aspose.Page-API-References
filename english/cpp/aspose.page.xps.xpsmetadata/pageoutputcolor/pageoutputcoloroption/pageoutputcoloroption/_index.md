@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/pageoutputcolor/pageoutputcoloroption/page
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::PageOutputColor::PageOutputColorOption::PageOutputColorOption(System::String optionName, const System::ArrayPtr<System::SharedPtr<PageOutputColor::IPageOutputColorOptionItem>> &items)
+Aspose::Page::XPS::XpsMetadata::PageOutputColor::PageOutputColorOption::PageOutputColorOption(const System::String &optionName, const System::ArrayPtr<System::SharedPtr<PageOutputColor::IPageOutputColorOptionItem>> &items)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| optionName | System::String | An options name. |
+| optionName | const System::String\& | An options name. |
 | items | const System::ArrayPtr\<System::SharedPtr\<PageOutputColor::IPageOutputColorOptionItem\>\>\& | An arbitrary array of [IPageOutputColorOptionItem](../../ipageoutputcoloroptionitem/) instances. |
 
 ## See Also

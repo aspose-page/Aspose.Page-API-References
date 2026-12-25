@@ -4,7 +4,7 @@ linktitle: WriteInt16
 second_title: Aspose.Page for C++
 description: 'System::Runtime::InteropServices::Marshal::WriteInt16 method. Writes short to memory in C++.'
 type: docs
-weight: 1800
+weight: 2000
 url: /cpp/system.runtime.interopservices/marshal/writeint16/
 ---
 ## Marshal::WriteInt16 method
@@ -19,7 +19,7 @@ static void System::Runtime::InteropServices::Marshal::WriteInt16(IntPtr ptr, in
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| ptr | IntPtr | Memory buffer. |
+| ptr | IntPtr | [Memory](../../../system/memory/) buffer. |
 | offset | int | Offset to memory buffer. |
 | value | int16_t | to write. |
 

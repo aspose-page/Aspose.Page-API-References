@@ -13,7 +13,7 @@ url: /cpp/aspose.page.drawing/size/clone/
 Clones this [Aspose.Page.Drawing.Size](../).
 
 ```cpp
-System::SharedPtr<System::Object> Aspose::Page::Drawing::Size::Clone()
+System::SharedPtr<System::Object> Aspose::Page::Drawing::Size::Clone() const
 ```
 
 ## See Also

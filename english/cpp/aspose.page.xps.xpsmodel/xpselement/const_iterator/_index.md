@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.xpsmodel/xpselement/const_iterator/
 Const iterator type.
 
 ```cpp
-using Aspose::Page::XPS::XpsModel::XpsElement::const_iterator =  typename iterator_holder_type::const_iterator
+using Aspose::Page::XPS::XpsModel::XpsElement::const_iterator = typename iterator_holder_type::const_iterator
 ```
 
 ## See Also

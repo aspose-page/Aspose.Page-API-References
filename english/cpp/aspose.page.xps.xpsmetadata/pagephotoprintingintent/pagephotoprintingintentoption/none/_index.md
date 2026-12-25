@@ -10,7 +10,7 @@ url: /cpp/aspose.page.xps.xpsmetadata/pagephotoprintingintent/pagephotoprintingi
 ## None field
 
 
-No Photoprinting Intent (Allows the application to specify no intent resolution. [PrintTicket](../../../printticket/) settings should not be altered)
+No Photoprinting Intent (Allows the application to specify no intent resolution. [PrintTicket](../../../printticket/) settings should not be altered).
 
 ```cpp
 static System::SharedPtr<PagePhotoPrintingIntent::PagePhotoPrintingIntentOption> Aspose::Page::XPS::XpsMetadata::PagePhotoPrintingIntent::PagePhotoPrintingIntentOption::None

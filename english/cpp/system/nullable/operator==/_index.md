@@ -32,7 +32,6 @@ True if the value represented by the current object is equal to the value repres
 ## See Also
 
 * Class [Nullable](../)
-* Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)
 ## Nullable::operator==(const T1\&) const method

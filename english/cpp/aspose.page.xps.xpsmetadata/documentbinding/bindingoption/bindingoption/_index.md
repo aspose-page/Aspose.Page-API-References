@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/documentbinding/bindingoption/bindingoptio
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::DocumentBinding::BindingOption::BindingOption(System::String name, const System::ArrayPtr<System::SharedPtr<DocumentBinding::IBindingOptionItem>> &items)
+Aspose::Page::XPS::XpsMetadata::DocumentBinding::BindingOption::BindingOption(const System::String &name, const System::ArrayPtr<System::SharedPtr<DocumentBinding::IBindingOptionItem>> &items)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | System::String | An option name. |
+| name | const System::String\& | An option name. |
 | items | const System::ArrayPtr\<System::SharedPtr\<DocumentBinding::IBindingOptionItem\>\>\& | An array of legal child items. |
 
 ## See Also

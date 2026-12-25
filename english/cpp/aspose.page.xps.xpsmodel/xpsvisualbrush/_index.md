@@ -22,7 +22,7 @@ class XpsVisualBrush : public Aspose::Page::XPS::XpsModel::XpsTilingBrush
 | --- | --- |
 | [Clone](./clone/)() | Clones this visual brush. |
 | [get_Visual](./get_visual/)() | Returns/sets a Path, Glyphs, or Canvas element used to draw the brush’s source content. |
-| [SetVisual](./setvisual/)(System::SharedPtr\<XpsContentElement\>) | Sets *visual*  as Visual element of visual brush. |
+| [SetVisual](./setvisual/)(const System::SharedPtr\<XpsContentElement\>\&) | Sets *visual*  as Visual element of visual brush. |
 ## See Also
 
 * Class [XpsTilingBrush](../xpstilingbrush/)

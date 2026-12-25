@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.xpsmodel/xpspath/set_strokedasharray/
 Returns/sets the array specifying the length of dashes and gaps of the outline stroke.
 
 ```cpp
-void Aspose::Page::XPS::XpsModel::XpsPath::set_StrokeDashArray(System::ArrayPtr<float> value)
+void Aspose::Page::XPS::XpsModel::XpsPath::set_StrokeDashArray(const System::ArrayPtr<float> &value)
 ```
 
 ## See Also

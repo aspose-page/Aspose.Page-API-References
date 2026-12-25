@@ -20,8 +20,8 @@ class DuplexOption : public Aspose::Page::XPS::XpsMetadata::Option
 
 | Method | Description |
 | --- | --- |
-| static [TwoSidedLongEdge](./twosidedlongedge/)(System::SharedPtr\<Duplex::DuplexMode\>) | Specifies two sided printing such that the page is flipped parallel to the *MediaSizeHeight* direction. |
-| static [TwoSidedShortEdge](./twosidedshortedge/)(System::SharedPtr\<Duplex::DuplexMode\>) | Specifies two sided printing such that the page is flipped parallel to the *MediaSizeWidth* direction. |
+| static [TwoSidedLongEdge](./twosidedlongedge/)(const System::SharedPtr\<Duplex::DuplexMode\>\&) | Specifies two sided printing such that the page is flipped parallel to the *MediaSizeHeight* direction. |
+| static [TwoSidedShortEdge](./twosidedshortedge/)(const System::SharedPtr\<Duplex::DuplexMode\>\&) | Specifies two sided printing such that the page is flipped parallel to the *MediaSizeWidth* direction. |
 ## Fields
 
 | Field | Description |

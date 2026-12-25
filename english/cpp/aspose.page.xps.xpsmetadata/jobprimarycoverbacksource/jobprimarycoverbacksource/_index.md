@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/jobprimarycoverbacksource/jobprimarycoverb
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::JobPrimaryCoverBackSource::JobPrimaryCoverBackSource(System::String value)
+Aspose::Page::XPS::XpsMetadata::JobPrimaryCoverBackSource::JobPrimaryCoverBackSource(const System::String &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::String | The parameter value. |
+| value | const System::String\& | The parameter value. |
 
 ## See Also
 

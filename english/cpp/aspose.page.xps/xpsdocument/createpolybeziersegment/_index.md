@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps/xpsdocument/createpolybeziersegment/
 Creates a new set of cubic Bézier curves.
 
 ```cpp
-System::SharedPtr<XpsModel::XpsPolyBezierSegment> Aspose::Page::XPS::XpsDocument::CreatePolyBezierSegment(System::ArrayPtr<System::Drawing::PointF> points, bool isStroked=true)
+System::SharedPtr<XpsModel::XpsPolyBezierSegment> Aspose::Page::XPS::XpsDocument::CreatePolyBezierSegment(const System::ArrayPtr<System::Drawing::PointF> &points, bool isStroked=true)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| points | System::ArrayPtr\<System::Drawing::PointF\> | Control points for multiple Bézier segments. |
+| points | const System::ArrayPtr\<System::Drawing::PointF\>\& | Control points for multiple Bézier segments. |
 | isStroked | bool | Specifies whether the stroke for this segment of the path is drawn. |
 
 ### ReturnValue

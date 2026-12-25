@@ -13,15 +13,15 @@ url: /cpp/aspose.page.xps/xpsdocument/addoutlineentry/
 Adds an outline entry to the document.
 
 ```cpp
-void Aspose::Page::XPS::XpsDocument::AddOutlineEntry(System::String description, int32_t outlineLevel, System::SharedPtr<XpsModel::XpsHyperlinkTarget> target)
+void Aspose::Page::XPS::XpsDocument::AddOutlineEntry(const System::String &description, int32_t outlineLevel, const System::SharedPtr<XpsModel::XpsHyperlinkTarget> &target)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| description | System::String | The entry description. |
+| description | const System::String\& | The entry description. |
 | outlineLevel | int32_t | The outline level. |
-| target | System::SharedPtr\<XpsModel::XpsHyperlinkTarget\> | The entry target. |
+| target | const System::SharedPtr\<XpsModel::XpsHyperlinkTarget\>\& | The entry target. |
 
 ## See Also
 

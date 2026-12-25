@@ -22,7 +22,7 @@ class StringParameterInit : public Aspose::Page::XPS::XpsMetadata::ParameterInit
 | --- | --- |
 | virtual [get_MaxLength](./get_maxlength/)() | For string values, defines the longest allowed string. |
 | virtual [get_MinLength](./get_minlength/)() | For string values, defines the shortest allowed string. |
-| [StringParameterInit](./stringparameterinit/)(System::String, System::String) | Creates a new instance. |
+| [StringParameterInit](./stringparameterinit/)(const System::String\&, const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [ParameterInit](../parameterinit/)

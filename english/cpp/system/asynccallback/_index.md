@@ -4,7 +4,7 @@ linktitle: AsyncCallback
 second_title: Aspose.Page for C++
 description: 'System::AsyncCallback typedef. A delegate type that represents a method to be called when asynchronous operation completes in C++.'
 type: docs
-weight: 9600
+weight: 10900
 url: /cpp/system/asynccallback/
 ---
 ## AsyncCallback typedef
@@ -13,7 +13,7 @@ url: /cpp/system/asynccallback/
 A delegate type that represents a method to be called when asynchronous operation completes.
 
 ```cpp
-typedef MulticastDelegate< void(SharedPtr< IAsyncResult >)> System::AsyncCallback =  System::MulticastDelegate<void(SharedPtr<IAsyncResult>)>
+typedef MulticastDelegate< void(SharedPtr< IAsyncResult >)> System::AsyncCallback = System::MulticastDelegate<void(SharedPtr<IAsyncResult>)>
 ```
 
 ## See Also

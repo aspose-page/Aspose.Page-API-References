@@ -4,7 +4,7 @@ linktitle: CookieVariant
 second_title: Aspose.Page for C++
 description: 'System::Net::CookieVariant enum. Enumerates the cookie specifications in C++.'
 type: docs
-weight: 4200
+weight: 4300
 url: /cpp/system.net/cookievariant/
 ---
 ## CookieVariant enum

@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.features.eventbasedmodifications/pageapi/addoutlineent
 Adds an outline entry to the document.
 
 ```cpp
-void Aspose::Page::XPS::Features::EventBasedModifications::PageAPI::AddOutlineEntry(System::String description, int32_t outlineLevel, int32_t targetPageNumber)
+void Aspose::Page::XPS::Features::EventBasedModifications::PageAPI::AddOutlineEntry(const System::String &description, int32_t outlineLevel, int32_t targetPageNumber)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| description | System::String | The entry description. |
+| description | const System::String\& | The entry description. |
 | outlineLevel | int32_t | The outline level. |
 | targetPageNumber | int32_t | The target page number. |
 

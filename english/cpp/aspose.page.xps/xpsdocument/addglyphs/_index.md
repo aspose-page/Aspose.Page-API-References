@@ -7,23 +7,23 @@ type: docs
 weight: 500
 url: /cpp/aspose.page.xps/xpsdocument/addglyphs/
 ---
-## XpsDocument::AddGlyphs(System::SharedPtr\<XpsModel::XpsFont\>, float, float, float, System::String) method
+## XpsDocument::AddGlyphs(const System::SharedPtr\<XpsModel::XpsFont\>\&, float, float, float, const System::String\&) method
 
 
 Adds new glyphs to the active page.
 
 ```cpp
-System::SharedPtr<XpsModel::XpsGlyphs> Aspose::Page::XPS::XpsDocument::AddGlyphs(System::SharedPtr<XpsModel::XpsFont> font, float fontRenderingEmSize, float originX, float originY, System::String unicodeString)
+System::SharedPtr<XpsModel::XpsGlyphs> Aspose::Page::XPS::XpsDocument::AddGlyphs(const System::SharedPtr<XpsModel::XpsFont> &font, float fontRenderingEmSize, float originX, float originY, const System::String &unicodeString)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| font | System::SharedPtr\<XpsModel::XpsFont\> | [Font](../../../aspose.page.font/) resource. |
+| font | const System::SharedPtr\<XpsModel::XpsFont\>\& | [Font](../../../aspose.page.font/) resource. |
 | fontRenderingEmSize | float | [Font](../../../aspose.page.font/) size. |
 | originX | float | Glyphs origin X coordinate. |
 | originY | float | Glyphs origin Y coordinate. |
-| unicodeString | System::String | String to be printed. |
+| unicodeString | const System::String\& | String to be printed. |
 
 ### ReturnValue
 
@@ -38,24 +38,24 @@ Added glyphs.
 * Class [XpsDocument](../)
 * Namespace [Aspose::Page::XPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## XpsDocument::AddGlyphs(System::String, float, System::Drawing::FontStyle, float, float, System::String) method
+## XpsDocument::AddGlyphs(const System::String\&, float, System::Drawing::FontStyle, float, float, const System::String\&) method
 
 
 Adds new glyphs to the active page.
 
 ```cpp
-System::SharedPtr<XpsModel::XpsGlyphs> Aspose::Page::XPS::XpsDocument::AddGlyphs(System::String fontFamily, float fontRenderingEmSize, System::Drawing::FontStyle fontStyle, float originX, float originY, System::String unicodeString)
+System::SharedPtr<XpsModel::XpsGlyphs> Aspose::Page::XPS::XpsDocument::AddGlyphs(const System::String &fontFamily, float fontRenderingEmSize, System::Drawing::FontStyle fontStyle, float originX, float originY, const System::String &unicodeString)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fontFamily | System::String | [Font](../../../aspose.page.font/) family. |
+| fontFamily | const System::String\& | [Font](../../../aspose.page.font/) family. |
 | fontRenderingEmSize | float | [Font](../../../aspose.page.font/) size. |
 | fontStyle | System::Drawing::FontStyle | [Font](../../../aspose.page.font/) style. |
 | originX | float | Glyphs origin X coordinate. |
 | originY | float | Glyphs origin Y coordinate. |
-| unicodeString | System::String | String to be printed. |
+| unicodeString | const System::String\& | String to be printed. |
 
 ### ReturnValue
 

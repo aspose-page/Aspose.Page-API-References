@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps/xpsdocument/saveasimagebytes/
 Saves the document in a bitmap image format as bytes arrays.
 
 ```cpp
-System::ArrayPtr<System::ArrayPtr<System::ArrayPtr<uint8_t>>> Aspose::Page::XPS::XpsDocument::SaveAsImageBytes(System::SharedPtr<Presentation::Image::ImageSaveOptions> options)
+System::ArrayPtr<System::ArrayPtr<System::ArrayPtr<uint8_t>>> Aspose::Page::XPS::XpsDocument::SaveAsImageBytes(const System::SharedPtr<Presentation::Image::ImageSaveOptions> &options)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| options | System::SharedPtr\<Presentation::Image::ImageSaveOptions\> | Options for saving the document in a bitmap image format. |
+| options | const System::SharedPtr\<Presentation::Image::ImageSaveOptions\>\& | Options for saving the document in a bitmap image format. |
 
 ### ReturnValue
 

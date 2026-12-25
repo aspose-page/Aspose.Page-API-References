@@ -7,20 +7,20 @@ type: docs
 weight: 300
 url: /cpp/aspose.page.drawing/operator!=/
 ---
-## Aspose::Page::Drawing::operator!=(const Aspose::Page::Drawing::Color\&, const Aspose::Page::Drawing::Color\&) method
+## Aspose::Page::Drawing::operator!=(Aspose::Page::Drawing::Color, Aspose::Page::Drawing::Color) method
 
 
 Tests whether two specified [T:Aspose::Page::Drawing::Color](../) structures are different.
 
 ```cpp
-bool Aspose::Page::Drawing::operator!=(const Aspose::Page::Drawing::Color &left, const Aspose::Page::Drawing::Color &right)
+bool Aspose::Page::Drawing::operator!=(Aspose::Page::Drawing::Color left, Aspose::Page::Drawing::Color right)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| left | const Aspose::Page::Drawing::Color\& | The [T:Aspose::Page::Drawing::Color](../) that is to the left of the inequality operator. |
-| right | const Aspose::Page::Drawing::Color\& | The [T:Aspose::Page::Drawing::Color](../) that is to the right of the inequality operator. |
+| left | Aspose::Page::Drawing::Color | The [T:Aspose::Page::Drawing::Color](../) that is to the left of the inequality operator. |
+| right | Aspose::Page::Drawing::Color | The [T:Aspose::Page::Drawing::Color](../) that is to the right of the inequality operator. |
 
 ### ReturnValue
 
@@ -35,20 +35,20 @@ true if the two [T:Aspose::Page::Drawing::Color](../) structures are different; 
 * Class [Color](../color/)
 * Namespace [Aspose::Page::Drawing](../)
 * Library [Aspose.Page for C++](../../)
-## Aspose::Page::Drawing::operator!=(const Aspose::Page::Drawing::Size\&, const Aspose::Page::Drawing::Size\&) method
+## Aspose::Page::Drawing::operator!=(Aspose::Page::Drawing::Size, Aspose::Page::Drawing::Size) method
 
 
 Tests whether two [T:Aspose::Page::Drawing::Size](../) structures are different.
 
 ```cpp
-bool Aspose::Page::Drawing::operator!=(const Aspose::Page::Drawing::Size &sz1, const Aspose::Page::Drawing::Size &sz2)
+bool Aspose::Page::Drawing::operator!=(Aspose::Page::Drawing::Size sz1, Aspose::Page::Drawing::Size sz2)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| sz1 | const Aspose::Page::Drawing::Size\& | The [T:Aspose::Page::Drawing::Size](../) structure on the left of the inequality operator. |
-| sz2 | const Aspose::Page::Drawing::Size\& | The [T:Aspose::Page::Drawing::Size](../) structure on the right of the inequality operator. |
+| sz1 | Aspose::Page::Drawing::Size | The [T:Aspose::Page::Drawing::Size](../) structure on the left of the inequality operator. |
+| sz2 | Aspose::Page::Drawing::Size | The [T:Aspose::Page::Drawing::Size](../) structure on the right of the inequality operator. |
 
 ### ReturnValue
 

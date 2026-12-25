@@ -13,15 +13,15 @@ url: /cpp/aspose.page.xps.xpsmetadata/joboptimaldestinationcolorprofile/joboptim
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::JobOptimalDestinationColorProfile::JobOptimalDestinationColorProfile(System::SharedPtr<JobOptimalDestinationColorProfile::Profile> profile, System::String profileData, System::String path)
+Aspose::Page::XPS::XpsMetadata::JobOptimalDestinationColorProfile::JobOptimalDestinationColorProfile(const System::SharedPtr<JobOptimalDestinationColorProfile::Profile> &profile, const System::String &profileData, const System::String &path)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| profile | System::SharedPtr\<JobOptimalDestinationColorProfile::Profile\> | The color profile. |
-| profileData | System::String | The color profile data content. |
-| path | System::String | The pathe to the color profile. |
+| profile | const System::SharedPtr\<JobOptimalDestinationColorProfile::Profile\>\& | The color profile. |
+| profileData | const System::String\& | The color profile data content. |
+| path | const System::String\& | The pathe to the color profile. |
 
 ## See Also
 

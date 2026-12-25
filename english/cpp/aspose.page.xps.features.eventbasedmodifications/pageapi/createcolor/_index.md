@@ -2,11 +2,67 @@
 title: Aspose::Page::XPS::Features::EventBasedModifications::PageAPI::CreateColor method
 linktitle: CreateColor
 second_title: Aspose.Page for C++
-description: 'Aspose::Page::XPS::Features::EventBasedModifications::PageAPI::CreateColor method. Creates a new color in scRGB color space in C++.'
+description: 'Aspose::Page::XPS::Features::EventBasedModifications::PageAPI::CreateColor method. Creates a new color in ICC based color space in C++.'
 type: docs
 weight: 800
 url: /cpp/aspose.page.xps.features.eventbasedmodifications/pageapi/createcolor/
 ---
+## PageAPI::CreateColor(const System::SharedPtr\<XpsModel::XpsIccProfile\>\&, const System::ArrayPtr\<float\>\&) method
+
+
+Creates a new color in ICC based color space.
+
+```cpp
+System::SharedPtr<XpsModel::XpsColor> Aspose::Page::XPS::Features::EventBasedModifications::PageAPI::CreateColor(const System::SharedPtr<XpsModel::XpsIccProfile> &iccProfile, const System::ArrayPtr<float> &components)
+```
+
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| iccProfile | const System::SharedPtr\<XpsModel::XpsIccProfile\>\& | The ICC profile resource. |
+| components | const System::ArrayPtr\<float\>\& | Color components. |
+
+### ReturnValue
+
+New color.
+
+## See Also
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [XpsColor](../../../aspose.page.xps.xpsmodel/xpscolor/)
+* Class [XpsIccProfile](../../../aspose.page.xps.xpsmodel/xpsiccprofile/)
+* Typedef [ArrayPtr](../../../system/arrayptr/)
+* Class [PageAPI](../)
+* Namespace [Aspose::Page::XPS::Features::EventBasedModifications](../../)
+* Library [Aspose.Page for C++](../../../)
+## PageAPI::CreateColor(const System::String\&, const System::ArrayPtr\<float\>\&) method
+
+
+Creates a new color in ICC based color space.
+
+```cpp
+System::SharedPtr<XpsModel::XpsColor> Aspose::Page::XPS::Features::EventBasedModifications::PageAPI::CreateColor(const System::String &path, const System::ArrayPtr<float> &components)
+```
+
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| path | const System::String\& | The path to the ICC profile. |
+| components | const System::ArrayPtr\<float\>\& | Color components. |
+
+### ReturnValue
+
+New color.
+
+## See Also
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [XpsColor](../../../aspose.page.xps.xpsmodel/xpscolor/)
+* Class [String](../../../system/string/)
+* Typedef [ArrayPtr](../../../system/arrayptr/)
+* Class [PageAPI](../)
+* Namespace [Aspose::Page::XPS::Features::EventBasedModifications](../../)
+* Library [Aspose.Page for C++](../../../)
 ## PageAPI::CreateColor(float, float, float, float) method
 
 
@@ -140,62 +196,6 @@ New color.
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XpsColor](../../../aspose.page.xps.xpsmodel/xpscolor/)
 * Class [Color](../../../system.drawing/color/)
-* Class [PageAPI](../)
-* Namespace [Aspose::Page::XPS::Features::EventBasedModifications](../../)
-* Library [Aspose.Page for C++](../../../)
-## PageAPI::CreateColor(System::SharedPtr\<XpsModel::XpsIccProfile\>, const System::ArrayPtr\<float\>\&) method
-
-
-Creates a new color in ICC based color space.
-
-```cpp
-System::SharedPtr<XpsModel::XpsColor> Aspose::Page::XPS::Features::EventBasedModifications::PageAPI::CreateColor(System::SharedPtr<XpsModel::XpsIccProfile> iccProfile, const System::ArrayPtr<float> &components)
-```
-
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| iccProfile | System::SharedPtr\<XpsModel::XpsIccProfile\> | The ICC profile resource. |
-| components | const System::ArrayPtr\<float\>\& | Color components. |
-
-### ReturnValue
-
-New color.
-
-## See Also
-
-* Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XpsColor](../../../aspose.page.xps.xpsmodel/xpscolor/)
-* Class [XpsIccProfile](../../../aspose.page.xps.xpsmodel/xpsiccprofile/)
-* Typedef [ArrayPtr](../../../system/arrayptr/)
-* Class [PageAPI](../)
-* Namespace [Aspose::Page::XPS::Features::EventBasedModifications](../../)
-* Library [Aspose.Page for C++](../../../)
-## PageAPI::CreateColor(System::String, const System::ArrayPtr\<float\>\&) method
-
-
-Creates a new color in ICC based color space.
-
-```cpp
-System::SharedPtr<XpsModel::XpsColor> Aspose::Page::XPS::Features::EventBasedModifications::PageAPI::CreateColor(System::String path, const System::ArrayPtr<float> &components)
-```
-
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| path | System::String | The path to the ICC profile. |
-| components | const System::ArrayPtr\<float\>\& | Color components. |
-
-### ReturnValue
-
-New color.
-
-## See Also
-
-* Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XpsColor](../../../aspose.page.xps.xpsmodel/xpscolor/)
-* Class [String](../../../system/string/)
-* Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [PageAPI](../)
 * Namespace [Aspose::Page::XPS::Features::EventBasedModifications](../../)
 * Library [Aspose.Page for C++](../../../)

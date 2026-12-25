@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/inputbin/inputbinoption/inputbinoption/
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::InputBin::InputBinOption::InputBinOption(System::String optionName, const System::ArrayPtr<System::SharedPtr<InputBin::IInputBinOptionItem>> &items)
+Aspose::Page::XPS::XpsMetadata::InputBin::InputBinOption::InputBinOption(const System::String &optionName, const System::ArrayPtr<System::SharedPtr<InputBin::IInputBinOptionItem>> &items)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| optionName | System::String | An options name. |
+| optionName | const System::String\& | An options name. |
 | items | const System::ArrayPtr\<System::SharedPtr\<InputBin::IInputBinOptionItem\>\>\& | An arbitrary array of [IInputBinOptionItem](../../iinputbinoptionitem/) instances. |
 
 ## See Also

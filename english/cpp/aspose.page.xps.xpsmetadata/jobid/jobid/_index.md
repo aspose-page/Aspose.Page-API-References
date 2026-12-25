@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/jobid/jobid/
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::JobID::JobID(System::String jobID)
+Aspose::Page::XPS::XpsMetadata::JobID::JobID(const System::String &jobID)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| jobID | System::String | The job ID. |
+| jobID | const System::String\& | The job ID. |
 
 ## See Also
 

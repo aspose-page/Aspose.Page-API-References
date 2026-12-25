@@ -29,6 +29,5 @@ This feature instance.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [PagePoster](../)
-* Class [PagePoster](../)
 * Namespace [Aspose::Page::XPS::XpsMetadata](../../)
 * Library [Aspose.Page for C++](../../../)

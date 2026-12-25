@@ -28,6 +28,5 @@ A reference to the self
 ## See Also
 
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)

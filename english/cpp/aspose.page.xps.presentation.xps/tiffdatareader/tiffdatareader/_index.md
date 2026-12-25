@@ -7,19 +7,19 @@ type: docs
 weight: 100
 url: /cpp/aspose.page.xps.presentation.xps/tiffdatareader/tiffdatareader/
 ---
-## TiffDataReader::TiffDataReader(System::ArrayPtr\<uint8_t\>) constructor
+## TiffDataReader::TiffDataReader(const System::ArrayPtr\<uint8_t\>\&) constructor
 
 
 Initializes a new instance of the [TiffDataReader](../) class.
 
 ```cpp
-Aspose::Page::XPS::Presentation::Xps::TiffDataReader::TiffDataReader(System::ArrayPtr<uint8_t> imageBytes)
+Aspose::Page::XPS::Presentation::Xps::TiffDataReader::TiffDataReader(const System::ArrayPtr<uint8_t> &imageBytes)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| imageBytes | System::ArrayPtr\<uint8_t\> | The image bytes. |
+| imageBytes | const System::ArrayPtr\<uint8_t\>\& | The image bytes. |
 
 ## See Also
 
@@ -27,19 +27,19 @@ Aspose::Page::XPS::Presentation::Xps::TiffDataReader::TiffDataReader(System::Arr
 * Class [TiffDataReader](../)
 * Namespace [Aspose::Page::XPS::Presentation::Xps](../../)
 * Library [Aspose.Page for C++](../../../)
-## TiffDataReader::TiffDataReader(System::SharedPtr\<Foundation::BigEndianBinaryReader\>) constructor
+## TiffDataReader::TiffDataReader(const System::SharedPtr\<Foundation::BigEndianBinaryReader\>\&) constructor
 
 
 Initializes a new instance of the [TiffDataReader](../) class.
 
 ```cpp
-Aspose::Page::XPS::Presentation::Xps::TiffDataReader::TiffDataReader(System::SharedPtr<Foundation::BigEndianBinaryReader> reader)
+Aspose::Page::XPS::Presentation::Xps::TiffDataReader::TiffDataReader(const System::SharedPtr<Foundation::BigEndianBinaryReader> &reader)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| reader | System::SharedPtr\<Foundation::BigEndianBinaryReader\> | The reader. |
+| reader | const System::SharedPtr\<Foundation::BigEndianBinaryReader\>\& | The reader. |
 
 ## See Also
 

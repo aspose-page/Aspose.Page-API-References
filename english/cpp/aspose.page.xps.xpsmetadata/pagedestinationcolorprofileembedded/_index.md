@@ -23,7 +23,7 @@ class PageDestinationColorProfileEmbedded : public Aspose::Page::XPS::XpsMetadat
 
 | Method | Description |
 | --- | --- |
-| [PageDestinationColorProfileEmbedded](./pagedestinationcolorprofileembedded/)(System::String) | Creates a new instance. |
+| [PageDestinationColorProfileEmbedded](./pagedestinationcolorprofileembedded/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [StringParameterInit](../stringparameterinit/)

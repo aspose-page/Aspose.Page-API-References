@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/documentimpositioncolor/documentimposition
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::DocumentImpositionColor::DocumentImpositionColor(System::String value)
+Aspose::Page::XPS::XpsMetadata::DocumentImpositionColor::DocumentImpositionColor(const System::String &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::String | The parameter value. |
+| value | const System::String\& | The parameter value. |
 
 ## See Also
 

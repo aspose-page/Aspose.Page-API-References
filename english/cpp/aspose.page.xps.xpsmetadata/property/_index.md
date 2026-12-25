@@ -25,8 +25,8 @@ class Property : public Aspose::Page::XPS::XpsMetadata::CompositePrintTicketElem
 
 | Method | Description |
 | --- | --- |
-| [Property](./property/)(System::String, System::SharedPtr\<Property\>, const System::ArrayPtr\<System::SharedPtr\<IPropertyItem\>\>\&) | Creates a new instance. |
-| [Property](./property/)(System::String, System::SharedPtr\<Value\>, const System::ArrayPtr\<System::SharedPtr\<IPropertyItem\>\>\&) | Creates a new instance. |
+| [Property](./property/)(const System::String\&, const System::SharedPtr\<Property\>\&, const System::ArrayPtr\<System::SharedPtr\<IPropertyItem\>\>\&) | Creates a new instance. |
+| [Property](./property/)(const System::String\&, const System::SharedPtr\<Value\>\&, const System::ArrayPtr\<System::SharedPtr\<IPropertyItem\>\>\&) | Creates a new instance. |
 ## See Also
 
 * Class [CompositePrintTicketElement](../compositeprintticketelement/)

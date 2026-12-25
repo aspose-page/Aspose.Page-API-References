@@ -25,7 +25,7 @@ class PageOutputColorOption : public Aspose::Page::XPS::XpsMetadata::Option,
 | static [Color](./color/)(int32_t, int32_t) | Specifies the output should be in color. |
 | static [Grayscale](./grayscale/)(int32_t, int32_t) | Specifies the output should be in grayscale. |
 | static [Monochrome](./monochrome/)(int32_t, int32_t) | Specifies the output should be in monochrome (Black). |
-| [PageOutputColorOption](./pageoutputcoloroption/)(System::String, const System::ArrayPtr\<System::SharedPtr\<PageOutputColor::IPageOutputColorOptionItem\>\>\&) | Creates a new instance. |
+| [PageOutputColorOption](./pageoutputcoloroption/)(const System::String\&, const System::ArrayPtr\<System::SharedPtr\<PageOutputColor::IPageOutputColorOptionItem\>\>\&) | Creates a new instance. |
 ## See Also
 
 * Class [Option](../../option/)

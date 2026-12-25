@@ -22,11 +22,11 @@ class JobDeviceLanguageOption : public Aspose::Page::XPS::XpsMetadata::Option
 | --- | --- |
 | [Add](./add/)(const System::ArrayPtr\<System::SharedPtr\<JobDeviceLanguage::IJobDeviceLanguageOptionItem\>\>\&) | Adds a list of [IJobDeviceLanguageOptionItem](../ijobdevicelanguageoptionitem/) instances to the options. |
 | [Clone](./clone/)() | Clones this option instance. The shortcut to the cloneing constructor. |
-| [JobDeviceLanguageOption](./jobdevicelanguageoption/)(System::String, const System::ArrayPtr\<System::SharedPtr\<JobDeviceLanguage::IJobDeviceLanguageOptionItem\>\>\&) | Creates a new instance. |
-| [JobDeviceLanguageOption](./jobdevicelanguageoption/)(System::SharedPtr\<JobDeviceLanguage::JobDeviceLanguageOption\>) | Clones this option instance. |
-| [SetLanguageEncoding](./setlanguageencoding/)(System::String) | Sets the **LanguageEncoding** scored property value. |
-| [SetLanguageLevel](./setlanguagelevel/)(System::String) | Sets the **LanguageLevel** scored property value. |
-| [SetLanguageVersion](./setlanguageversion/)(System::String) | Sets the **LanguageVersion** scored property value. |
+| [JobDeviceLanguageOption](./jobdevicelanguageoption/)(const System::String\&, const System::ArrayPtr\<System::SharedPtr\<JobDeviceLanguage::IJobDeviceLanguageOptionItem\>\>\&) | Creates a new instance. |
+| [JobDeviceLanguageOption](./jobdevicelanguageoption/)(const System::SharedPtr\<JobDeviceLanguage::JobDeviceLanguageOption\>\&) | Clones this option instance. |
+| [SetLanguageEncoding](./setlanguageencoding/)(const System::String\&) | Sets the **LanguageEncoding** scored property value. |
+| [SetLanguageLevel](./setlanguagelevel/)(const System::String\&) | Sets the **LanguageLevel** scored property value. |
+| [SetLanguageVersion](./setlanguageversion/)(const System::String\&) | Sets the **LanguageVersion** scored property value. |
 ## Fields
 
 | Field | Description |

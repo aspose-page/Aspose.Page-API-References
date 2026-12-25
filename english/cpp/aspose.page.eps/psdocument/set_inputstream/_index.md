@@ -13,13 +13,13 @@ url: /cpp/aspose.page.eps/psdocument/set_inputstream/
 Initializes [PsDocument](../) with a stream and load options.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::set_InputStream(System::SharedPtr<System::IO::Stream> value)
+void Aspose::Page::EPS::PsDocument::set_InputStream(const System::SharedPtr<System::IO::Stream> &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| inPsStream | System::SharedPtr\<System::IO::Stream\> | Input stream of PS/EPS file. |
+| inPsStream | const System::SharedPtr\<System::IO::Stream\>\& | Input stream of PS/EPS file. |
 ## Remarks
 
 

@@ -28,7 +28,6 @@ bool True if the instances are equal; otherwise, false.
 ## See Also
 
 * Class [ResultValueTask](../)
-* Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Page for C++](../../../)
 ## ResultValueTask::Equals(System::SharedPtr\<System::Object\>) method

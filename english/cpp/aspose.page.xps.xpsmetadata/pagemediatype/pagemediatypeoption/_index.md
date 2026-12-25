@@ -23,8 +23,8 @@ class PageMediaTypeOption : public Aspose::Page::XPS::XpsMetadata::Option,
 | --- | --- |
 | [Add](./add/)(const System::ArrayPtr\<System::SharedPtr\<PageMediaType::IPageMediaTypeOptionItem\>\>\&) | Adds an array of [IPageMediaTypeOptionItem](../ipagemediatypeoptionitem/) instances to the option. |
 | [Clone](./clone/)() | Clones this option instance. The shortcut to the cloneing constructor. |
-| [PageMediaTypeOption](./pagemediatypeoption/)(System::String, const System::ArrayPtr\<System::SharedPtr\<PageMediaType::IPageMediaTypeOptionItem\>\>\&) | Creates a new instance. |
-| [PageMediaTypeOption](./pagemediatypeoption/)(System::SharedPtr\<PageMediaType::PageMediaTypeOption\>) | Clones this option instance. |
+| [PageMediaTypeOption](./pagemediatypeoption/)(const System::String\&, const System::ArrayPtr\<System::SharedPtr\<PageMediaType::IPageMediaTypeOptionItem\>\>\&) | Creates a new instance. |
+| [PageMediaTypeOption](./pagemediatypeoption/)(const System::SharedPtr\<PageMediaType::PageMediaTypeOption\>\&) | Clones this option instance. |
 | [SetWeight](./setweight/)(int32_t) | Sets a **Weight** scored property value. |
 ## Fields
 

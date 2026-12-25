@@ -20,7 +20,7 @@ class QNameValue : public Aspose::Page::XPS::XpsMetadata::Value
 
 | Method | Description |
 | --- | --- |
-| [QNameValue](./qnamevalue/)(System::String) | Creates a new instance. |
+| [QNameValue](./qnamevalue/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [Value](../value/)

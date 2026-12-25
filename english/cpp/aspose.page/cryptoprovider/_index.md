@@ -20,7 +20,7 @@ class CryptoProvider : public System::Object
 
 | Method | Description |
 | --- | --- |
-| static [Crypt](./crypt/)(System::SharedPtr\<System::IO::FileStream\>, bool) |  |
+| static [Crypt](./crypt/)(const System::SharedPtr\<System::IO::FileStream\>\&, bool) |  |
 ## See Also
 
 * Class [Object](../../system/object/)

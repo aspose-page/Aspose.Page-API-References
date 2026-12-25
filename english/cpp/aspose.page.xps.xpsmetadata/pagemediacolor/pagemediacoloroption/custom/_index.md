@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/pagemediacolor/pagemediacoloroption/custom
 Specifies a custom page color.
 
 ```cpp
-static System::SharedPtr<PageMediaColor::PageMediaColorOption> Aspose::Page::XPS::XpsMetadata::PageMediaColor::PageMediaColorOption::Custom(System::String mediaColorsRGB)
+static System::SharedPtr<PageMediaColor::PageMediaColorOption> Aspose::Page::XPS::XpsMetadata::PageMediaColor::PageMediaColorOption::Custom(const System::String &mediaColorsRGB)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| mediaColorsRGB | System::String | The page color. |
+| mediaColorsRGB | const System::String\& | The page color. |
 
 ### ReturnValue
 

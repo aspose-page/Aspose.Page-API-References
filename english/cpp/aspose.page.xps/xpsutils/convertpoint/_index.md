@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps/xpsutils/convertpoint/
 Convert point.
 
 ```cpp
-static System::Drawing::PointF Aspose::Page::XPS::XpsUtils::ConvertPoint(System::String value)
+static System::Drawing::PointF Aspose::Page::XPS::XpsUtils::ConvertPoint(const System::String &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::String | The string representation of point |
+| value | const System::String\& | The string representation of point |
 
 ### ReturnValue
 

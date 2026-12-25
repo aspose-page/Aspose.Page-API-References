@@ -23,7 +23,7 @@ class StapleOption : public Aspose::Page::XPS::XpsMetadata::Option
 | [Add](./add/)(const System::ArrayPtr\<System::SharedPtr\<Staple::IStapleOptionItem\>\>\&) | Adds an array of [IStapleOptionItem](../istapleoptionitem/) instances to the feature. |
 | [SetAngle](./setangle/)(int32_t) | Sets an *Angle* scored property value. |
 | [SetSheetCapacity](./setsheetcapacity/)(int32_t) | Sets an *SheetCapacity* scored property value. |
-| [StapleOption](./stapleoption/)(System::String, const System::ArrayPtr\<System::SharedPtr\<Staple::IStapleOptionItem\>\>\&) | Creates a new instance. |
+| [StapleOption](./stapleoption/)(const System::String\&, const System::ArrayPtr\<System::SharedPtr\<Staple::IStapleOptionItem\>\>\&) | Creates a new instance. |
 ## Fields
 
 | Field | Description |

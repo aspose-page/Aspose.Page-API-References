@@ -20,7 +20,7 @@ class JobID : public Aspose::Page::XPS::XpsMetadata::IDProperty
 
 | Method | Description |
 | --- | --- |
-| [JobID](./jobid/)(System::String) | Creates a new instance. |
+| [JobID](./jobid/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [IDProperty](../idproperty/)

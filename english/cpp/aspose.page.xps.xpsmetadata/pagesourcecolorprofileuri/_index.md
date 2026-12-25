@@ -23,7 +23,7 @@ class PageSourceColorProfileURI : public Aspose::Page::XPS::XpsMetadata::StringP
 
 | Method | Description |
 | --- | --- |
-| [PageSourceColorProfileURI](./pagesourcecolorprofileuri/)(System::String) | Creates a new instance. |
+| [PageSourceColorProfileURI](./pagesourcecolorprofileuri/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [StringParameterInit](../stringparameterinit/)

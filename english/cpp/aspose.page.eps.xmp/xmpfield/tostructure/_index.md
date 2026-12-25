@@ -26,6 +26,5 @@ The tructure.
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmpField](../)
-* Class [XmpField](../)
 * Namespace [Aspose::Page::EPS::XMP](../../)
 * Library [Aspose.Page for C++](../../../)

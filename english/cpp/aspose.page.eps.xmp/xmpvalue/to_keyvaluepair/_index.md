@@ -13,13 +13,13 @@ url: /cpp/aspose.page.eps.xmp/xmpvalue/to_keyvaluepair/
 Converts [XmpValue](../) to named value.
 
 ```cpp
-static System::Collections::Generic::KeyValuePair<System::String, System::SharedPtr<XmpValue>> Aspose::Page::EPS::XMP::XmpValue::to_KeyValuePair(System::SharedPtr<XmpValue> value)
+static System::Collections::Generic::KeyValuePair<System::String, System::SharedPtr<XmpValue>> Aspose::Page::EPS::XMP::XmpValue::to_KeyValuePair(const System::SharedPtr<XmpValue> &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::SharedPtr\<XmpValue\> | Value to convert. |
+| value | const System::SharedPtr\<XmpValue\>\& | Value to convert. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ XmlValue.
 * Class [KeyValuePair](../../../system.collections.generic/keyvaluepair/)
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmpValue](../)
 * Class [XmpValue](../)
 * Namespace [Aspose::Page::EPS::XMP](../../)
 * Library [Aspose.Page for C++](../../../)

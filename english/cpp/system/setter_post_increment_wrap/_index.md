@@ -4,7 +4,7 @@ linktitle: setter_post_increment_wrap
 second_title: Aspose.Page for C++
 description: 'System::setter_post_increment_wrap method. Translator translates C#''s post-increment expressions targeting instance''s property that has setter and getter defined, into invocation of this function (overload for const getter) in C++.'
 type: docs
-weight: 37900
+weight: 40000
 url: /cpp/system/setter_post_increment_wrap/
 ---
 ## System::setter_post_increment_wrap(Host *const, T(HostConstGet::*)() const, void(HostSet::*)(T)) method
@@ -36,7 +36,6 @@ The value of the property before incrementing
 
 ## See Also
 
-* Enum [UriComponents](../uricomponents/)
 * Namespace [System](../)
 * Library [Aspose.Page for C++](../../)
 ## System::setter_post_increment_wrap(Host *const, T(HostGet::*)(), void(HostSet::*)(T)) method
@@ -68,7 +67,6 @@ The value of the property before incrementing
 
 ## See Also
 
-* Enum [UriComponents](../uricomponents/)
 * Namespace [System](../)
 * Library [Aspose.Page for C++](../../)
 ## System::setter_post_increment_wrap(T(*)(), void(*)(T)) method

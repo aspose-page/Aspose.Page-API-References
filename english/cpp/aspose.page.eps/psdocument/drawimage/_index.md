@@ -7,19 +7,19 @@ type: docs
 weight: 1300
 url: /cpp/aspose.page.eps/psdocument/drawimage/
 ---
-## PsDocument::DrawImage(System::SharedPtr\<System::Drawing::Bitmap\>) method
+## PsDocument::DrawImage(const System::SharedPtr\<System::Drawing::Bitmap\>\&) method
 
 
 Draw image.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::DrawImage(System::SharedPtr<System::Drawing::Bitmap> image)
+void Aspose::Page::EPS::PsDocument::DrawImage(const System::SharedPtr<System::Drawing::Bitmap> &image)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| image | System::SharedPtr\<System::Drawing::Bitmap\> | The image to draw. |
+| image | const System::SharedPtr\<System::Drawing::Bitmap\>\& | The image to draw. |
 
 ## See Also
 
@@ -28,20 +28,20 @@ void Aspose::Page::EPS::PsDocument::DrawImage(System::SharedPtr<System::Drawing:
 * Class [PsDocument](../)
 * Namespace [Aspose::Page::EPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## PsDocument::DrawImage(System::SharedPtr\<System::Drawing::Bitmap\>, System::SharedPtr\<System::Drawing::Drawing2D::Matrix\>, System::Drawing::Color) method
+## PsDocument::DrawImage(const System::SharedPtr\<System::Drawing::Bitmap\>\&, const System::SharedPtr\<System::Drawing::Drawing2D::Matrix\>\&, System::Drawing::Color) method
 
 
 Draw transformed image with background.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::DrawImage(System::SharedPtr<System::Drawing::Bitmap> image, System::SharedPtr<System::Drawing::Drawing2D::Matrix> transform, System::Drawing::Color bkg)
+void Aspose::Page::EPS::PsDocument::DrawImage(const System::SharedPtr<System::Drawing::Bitmap> &image, const System::SharedPtr<System::Drawing::Drawing2D::Matrix> &transform, System::Drawing::Color bkg)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| image | System::SharedPtr\<System::Drawing::Bitmap\> | The image to draw. |
-| transform | System::SharedPtr\<System::Drawing::Drawing2D::Matrix\> | The matrix to transform image. |
+| image | const System::SharedPtr\<System::Drawing::Bitmap\>\& | The image to draw. |
+| transform | const System::SharedPtr\<System::Drawing::Drawing2D::Matrix\>\& | The matrix to transform image. |
 | bkg | System::Drawing::Color | Background for image. |
 
 ## See Also

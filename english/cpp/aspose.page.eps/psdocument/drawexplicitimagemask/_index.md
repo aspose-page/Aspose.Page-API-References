@@ -13,15 +13,15 @@ url: /cpp/aspose.page.eps/psdocument/drawexplicitimagemask/
 Draw masked image.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::DrawExplicitImageMask(System::SharedPtr<System::Drawing::Bitmap> image24bpp, System::SharedPtr<System::Drawing::Bitmap> alphaMask1bpp, System::SharedPtr<System::Drawing::Drawing2D::Matrix> transform)
+void Aspose::Page::EPS::PsDocument::DrawExplicitImageMask(const System::SharedPtr<System::Drawing::Bitmap> &image24bpp, const System::SharedPtr<System::Drawing::Bitmap> &alphaMask1bpp, const System::SharedPtr<System::Drawing::Drawing2D::Matrix> &transform)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| image24bpp | System::SharedPtr\<System::Drawing::Bitmap\> | The image to draw. Must be in 24bpp RGB image format |
-| alphaMask1bpp | System::SharedPtr\<System::Drawing::Bitmap\> | The image mask. Must be in 1bpp image format. |
-| transform | System::SharedPtr\<System::Drawing::Drawing2D::Matrix\> | The matrix to transform image. |
+| image24bpp | const System::SharedPtr\<System::Drawing::Bitmap\>\& | The image to draw. Must be in 24bpp RGB image format |
+| alphaMask1bpp | const System::SharedPtr\<System::Drawing::Bitmap\>\& | The image mask. Must be in 1bpp image format. |
+| transform | const System::SharedPtr\<System::Drawing::Drawing2D::Matrix\>\& | The matrix to transform image. |
 
 ## See Also
 

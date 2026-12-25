@@ -21,7 +21,7 @@ class XpsHyperlinkElement : public Aspose::Page::XPS::XpsModel::XpsElement
 | Method | Description |
 | --- | --- |
 | [get_HyperlinkTarget](./get_hyperlinktarget/)() const | Returns/sets hyperlink target object. |
-| [set_HyperlinkTarget](./set_hyperlinktarget/)(System::SharedPtr\<XpsHyperlinkTarget\>) | Returns/sets hyperlink target object. |
+| [set_HyperlinkTarget](./set_hyperlinktarget/)(const System::SharedPtr\<XpsHyperlinkTarget\>\&) | Returns/sets hyperlink target object. |
 ## See Also
 
 * Class [XpsElement](../xpselement/)

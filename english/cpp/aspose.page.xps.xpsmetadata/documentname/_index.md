@@ -20,7 +20,7 @@ class DocumentName : public Aspose::Page::XPS::XpsMetadata::NameProperty
 
 | Method | Description |
 | --- | --- |
-| [DocumentName](./documentname/)(System::String) | Creates a new instance. |
+| [DocumentName](./documentname/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [NameProperty](../nameproperty/)

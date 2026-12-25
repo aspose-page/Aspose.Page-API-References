@@ -21,20 +21,20 @@ Aspose::Page::XPS::XpsDocument::XpsDocument()
 * Class [XpsDocument](../)
 * Namespace [Aspose::Page::XPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## XpsDocument::XpsDocument(System::SharedPtr\<System::IO::Stream\>, System::SharedPtr\<LoadOptions\>) constructor
+## XpsDocument::XpsDocument(const System::SharedPtr\<System::IO::Stream\>\&, const System::SharedPtr\<LoadOptions\>\&) constructor
 
 
 Loads an existing document stored in the *stream*  as [XPS](../../) document.
 
 ```cpp
-Aspose::Page::XPS::XpsDocument::XpsDocument(System::SharedPtr<System::IO::Stream> stream, System::SharedPtr<LoadOptions> options)
+Aspose::Page::XPS::XpsDocument::XpsDocument(const System::SharedPtr<System::IO::Stream> &stream, const System::SharedPtr<LoadOptions> &options)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | System::SharedPtr\<System::IO::Stream\> | [Document](../../../aspose.page/document/) stream. |
-| options | System::SharedPtr\<LoadOptions\> | [Document](../../../aspose.page/document/) loading options. |
+| stream | const System::SharedPtr\<System::IO::Stream\>\& | [Document](../../../aspose.page/document/) stream. |
+| options | const System::SharedPtr\<LoadOptions\>\& | [Document](../../../aspose.page/document/) loading options. |
 
 ## See Also
 
@@ -44,19 +44,19 @@ Aspose::Page::XPS::XpsDocument::XpsDocument(System::SharedPtr<System::IO::Stream
 * Class [XpsDocument](../)
 * Namespace [Aspose::Page::XPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## XpsDocument::XpsDocument(System::String) constructor
+## XpsDocument::XpsDocument(const System::String\&) constructor
 
 
 Opens an existing [XPS](../../) document located at the *path* .
 
 ```cpp
-Aspose::Page::XPS::XpsDocument::XpsDocument(System::String path)
+Aspose::Page::XPS::XpsDocument::XpsDocument(const System::String &path)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| path | System::String | Location of the document. |
+| path | const System::String\& | Location of the document. |
 
 ## See Also
 
@@ -64,20 +64,20 @@ Aspose::Page::XPS::XpsDocument::XpsDocument(System::String path)
 * Class [XpsDocument](../)
 * Namespace [Aspose::Page::XPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## XpsDocument::XpsDocument(System::String, System::SharedPtr\<LoadOptions\>) constructor
+## XpsDocument::XpsDocument(const System::String\&, const System::SharedPtr\<LoadOptions\>\&) constructor
 
 
 Opens an existing document located at the *path*  as [XPS](../../) document.
 
 ```cpp
-Aspose::Page::XPS::XpsDocument::XpsDocument(System::String path, System::SharedPtr<LoadOptions> options)
+Aspose::Page::XPS::XpsDocument::XpsDocument(const System::String &path, const System::SharedPtr<LoadOptions> &options)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| path | System::String | Location of the document. |
-| options | System::SharedPtr\<LoadOptions\> | [Document](../../../aspose.page/document/) loading options. |
+| path | const System::String\& | Location of the document. |
+| options | const System::SharedPtr\<LoadOptions\>\& | [Document](../../../aspose.page/document/) loading options. |
 
 ## See Also
 

@@ -4,7 +4,7 @@ linktitle: System::Net::Cache
 second_title: Aspose.Page for C++
 description: 'How to use System::Net::Cache namespace in C++.'
 type: docs
-weight: 4300
+weight: 4500
 url: /cpp/system.net.cache/
 ---
 

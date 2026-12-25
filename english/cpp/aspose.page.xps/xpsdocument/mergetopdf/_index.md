@@ -7,21 +7,21 @@ type: docs
 weight: 4800
 url: /cpp/aspose.page.xps/xpsdocument/mergetopdf/
 ---
-## XpsDocument::MergeToPdf(System::ArrayPtr\<System::String\>, System::SharedPtr\<System::IO::Stream\>, System::SharedPtr\<Presentation::Pdf::PdfSaveOptions\>) method
+## XpsDocument::MergeToPdf(const System::ArrayPtr\<System::String\>\&, const System::SharedPtr\<System::IO::Stream\>\&, const System::SharedPtr\<Presentation::Pdf::PdfSaveOptions\>\&) method
 
 
 Merging [XPS](../../) documents to PDF using the [Device](../) instance.
 
 ```cpp
-void Aspose::Page::XPS::XpsDocument::MergeToPdf(System::ArrayPtr<System::String> filesForMerge, System::SharedPtr<System::IO::Stream> pdfStream, System::SharedPtr<Presentation::Pdf::PdfSaveOptions> options)
+void Aspose::Page::XPS::XpsDocument::MergeToPdf(const System::ArrayPtr<System::String> &filesForMerge, const System::SharedPtr<System::IO::Stream> &pdfStream, const System::SharedPtr<Presentation::Pdf::PdfSaveOptions> &options)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filesForMerge | System::ArrayPtr\<System::String\> | [XPS](../../) files for merging with this document to an output device. |
-| pdfStream | System::SharedPtr\<System::IO::Stream\> | An output PDF stream. |
-| options | System::SharedPtr\<Presentation::Pdf::PdfSaveOptions\> | [Document](../../../aspose.page/document/) saving options. |
+| filesForMerge | const System::ArrayPtr\<System::String\>\& | [XPS](../../) files for merging with this document to an output device. |
+| pdfStream | const System::SharedPtr\<System::IO::Stream\>\& | An output PDF stream. |
+| options | const System::SharedPtr\<Presentation::Pdf::PdfSaveOptions\>\& | [Document](../../../aspose.page/document/) saving options. |
 
 ## See Also
 
@@ -33,21 +33,21 @@ void Aspose::Page::XPS::XpsDocument::MergeToPdf(System::ArrayPtr<System::String>
 * Class [XpsDocument](../)
 * Namespace [Aspose::Page::XPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## XpsDocument::MergeToPdf(System::ArrayPtr\<System::String\>, System::String, System::SharedPtr\<Presentation::Pdf::PdfSaveOptions\>) method
+## XpsDocument::MergeToPdf(const System::ArrayPtr\<System::String\>\&, const System::String\&, const System::SharedPtr\<Presentation::Pdf::PdfSaveOptions\>\&) method
 
 
 Merging [XPS](../../) documents to PDF using the [Device](../) instance.
 
 ```cpp
-void Aspose::Page::XPS::XpsDocument::MergeToPdf(System::ArrayPtr<System::String> filesForMerge, System::String outPdfFilePath, System::SharedPtr<Presentation::Pdf::PdfSaveOptions> options)
+void Aspose::Page::XPS::XpsDocument::MergeToPdf(const System::ArrayPtr<System::String> &filesForMerge, const System::String &outPdfFilePath, const System::SharedPtr<Presentation::Pdf::PdfSaveOptions> &options)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filesForMerge | System::ArrayPtr\<System::String\> | [XPS](../../) files for merging with this document to an output device. |
-| outPdfFilePath | System::String | An output PDF file path. |
-| options | System::SharedPtr\<Presentation::Pdf::PdfSaveOptions\> | [Document](../../../aspose.page/document/) saving options. |
+| filesForMerge | const System::ArrayPtr\<System::String\>\& | [XPS](../../) files for merging with this document to an output device. |
+| outPdfFilePath | const System::String\& | An output PDF file path. |
+| options | const System::SharedPtr\<Presentation::Pdf::PdfSaveOptions\>\& | [Document](../../../aspose.page/document/) saving options. |
 
 ## See Also
 

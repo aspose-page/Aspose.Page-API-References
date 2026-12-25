@@ -13,7 +13,7 @@ url: /cpp/aspose.page.plugins/psconverteroptions/set_additionalfontsfolders/
 Specifies additional folders where converter should find fonts for input document. Default folder are standard fonts folder where OS finds fonts for internal needs.
 
 ```cpp
-void Aspose::Page::Plugins::PsConverterOptions::set_AdditionalFontsFolders(System::ArrayPtr<System::String> value)
+void Aspose::Page::Plugins::PsConverterOptions::set_AdditionalFontsFolders(const System::ArrayPtr<System::String> &value)
 ```
 
 ## See Also

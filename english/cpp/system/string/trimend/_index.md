@@ -4,7 +4,7 @@ linktitle: TrimEnd
 second_title: Aspose.Page for C++
 description: 'System::String::TrimEnd method. Removes all whitespace characters from end of the string in C++.'
 type: docs
-weight: 5900
+weight: 6000
 url: /cpp/system/string/trimend/
 ---
 ## String::TrimEnd() const method
@@ -23,7 +23,6 @@ String System::String::TrimEnd() const
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)
@@ -48,7 +47,6 @@ Removal result.
 ## See Also
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)
 ## String::TrimEnd(const ArrayPtr\<char_t\>\&) const method
@@ -71,7 +69,6 @@ String System::String::TrimEnd(const ArrayPtr<char_t> &anyOf) const
 
 ## See Also
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -96,7 +93,6 @@ String System::String::TrimEnd(const String &anyOf) const
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)

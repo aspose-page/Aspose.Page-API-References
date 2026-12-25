@@ -4,7 +4,7 @@ linktitle: operator==
 second_title: Aspose.Page for C++
 description: 'System::String::operator== method. Equality comparison operator in C++.'
 type: docs
-weight: 3200
+weight: 3300
 url: /cpp/system/string/operator==/
 ---
 ## String::operator==(const String\&) const method
@@ -27,7 +27,6 @@ true if both strings are null or both are not null and match, false otherwise.
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)

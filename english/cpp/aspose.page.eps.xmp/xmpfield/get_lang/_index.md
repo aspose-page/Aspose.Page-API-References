@@ -20,6 +20,5 @@ static System::SharedPtr<XmpField> Aspose::Page::EPS::XMP::XmpField::get_Lang()
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmpField](../)
-* Class [XmpField](../)
 * Namespace [Aspose::Page::EPS::XMP](../../)
 * Library [Aspose.Page for C++](../../../)

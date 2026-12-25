@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/documenturi/documenturi/
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::DocumentURI::DocumentURI(System::String documentURI)
+Aspose::Page::XPS::XpsMetadata::DocumentURI::DocumentURI(const System::String &documentURI)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| documentURI | System::String | The document URI. |
+| documentURI | const System::String\& | The document URI. |
 
 ## See Also
 

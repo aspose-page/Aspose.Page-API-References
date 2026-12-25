@@ -4,7 +4,7 @@ linktitle: CompareOrdinal
 second_title: Aspose.Page for C++
 description: 'System::String::CompareOrdinal method. Less-equal-greater-compares two strings using ordinal mode in C++.'
 type: docs
-weight: 6300
+weight: 6400
 url: /cpp/system/string/compareordinal/
 ---
 ## String::CompareOrdinal(const String\&, const String\&) method
@@ -28,7 +28,6 @@ Negative value if first substring is less then second, zero if they match, posit
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)
@@ -56,7 +55,6 @@ Negative value if first substring is less then second, zero if they match, posit
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)

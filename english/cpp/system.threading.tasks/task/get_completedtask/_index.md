@@ -4,13 +4,13 @@ linktitle: get_CompletedTask
 second_title: Aspose.Page for C++
 description: 'System::Threading::Tasks::Task::get_CompletedTask method. Gets a completed task (singleton) in C++.'
 type: docs
-weight: 2400
+weight: 2700
 url: /cpp/system.threading.tasks/task/get_completedtask/
 ---
 ## Task::get_CompletedTask method
 
 
-Gets a completed task (singleton)
+Gets a completed task (singleton).
 
 ```cpp
 static const TaskPtr & System::Threading::Tasks::Task::get_CompletedTask()

@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/joburi/joburi/
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::JobURI::JobURI(System::String jobURI)
+Aspose::Page::XPS::XpsMetadata::JobURI::JobURI(const System::String &jobURI)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| jobURI | System::String | The job URI. |
+| jobURI | const System::String\& | The job URI. |
 
 ## See Also
 

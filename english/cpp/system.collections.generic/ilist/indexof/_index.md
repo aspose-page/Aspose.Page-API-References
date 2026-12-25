@@ -4,7 +4,7 @@ linktitle: IndexOf
 second_title: Aspose.Page for C++
 description: 'System::Collections::Generic::IList::IndexOf method. Gets index of first appearance of item in container in C++.'
 type: docs
-weight: 400
+weight: 500
 url: /cpp/system.collections.generic/ilist/indexof/
 ---
 ## IList::IndexOf method
@@ -23,7 +23,7 @@ virtual int System::Collections::Generic::IList<T>::IndexOf(const T &item) const
 
 ### ReturnValue
 
-Index of first appearance of item in container or -1 if not found.
+[Index](../../../system/index/) of first appearance of item in container or -1 if not found.
 
 ## See Also
 

@@ -21,11 +21,11 @@ class Size : public System::Object,
 
 | Method | Description |
 | --- | --- |
-| [Clone](./clone/)() | Clones this [Aspose.Page.Drawing.Size](./). |
+| [Clone](./clone/)() const | Clones this [Aspose.Page.Drawing.Size](./). |
 | [Equals](./equals/)(System::SharedPtr\<System::Object\>) override | Tests to see whether the specified object is a [T:Aspose::Page::Drawing::Size](../) with the same dimensions as this [T:Aspose::Page::Drawing::Size](../). |
-| [get_Height](./get_height/)() | Gets the vertical component of this [T:Aspose::Page::Drawing::Size](../). |
-| [get_IsEmpty](./get_isempty/)() | Tests whether this [T:Aspose::Page::Drawing::Size](../) has width and height of 0. |
-| [get_Width](./get_width/)() | Gets the horizontal component of this [T:Aspose::Page::Drawing::Size](../). |
+| [get_Height](./get_height/)() const | Gets the vertical component of this [T:Aspose::Page::Drawing::Size](../). |
+| [get_IsEmpty](./get_isempty/)() const | Tests whether this [T:Aspose::Page::Drawing::Size](../) has width and height of 0. |
+| [get_Width](./get_width/)() const | Gets the horizontal component of this [T:Aspose::Page::Drawing::Size](../). |
 | [GetHashCode](./gethashcode/)() const override | Returns a hash code for this [T:Aspose::Page::Drawing::Size](../) structure. |
 | [set_Height](./set_height/)(int32_t) | Sets the vertical component of this [T:Aspose::Page::Drawing::Size](../). |
 | [set_Width](./set_width/)(int32_t) | Sets the horizontal component of this [T:Aspose::Page::Drawing::Size](../). |

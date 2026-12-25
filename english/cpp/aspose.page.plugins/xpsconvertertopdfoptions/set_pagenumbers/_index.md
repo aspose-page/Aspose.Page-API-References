@@ -13,7 +13,7 @@ url: /cpp/aspose.page.plugins/xpsconvertertopdfoptions/set_pagenumbers/
 Gets/sets the array of numbers of pages in [XPS](../../../aspose.page.xps/) document to convert. If not set all pages will be converted.
 
 ```cpp
-void Aspose::Page::Plugins::XpsConverterToPdfOptions::set_PageNumbers(System::ArrayPtr<int32_t> value)
+void Aspose::Page::Plugins::XpsConverterToPdfOptions::set_PageNumbers(const System::ArrayPtr<int32_t> &value)
 ```
 
 ## See Also

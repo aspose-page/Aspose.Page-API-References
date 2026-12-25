@@ -23,7 +23,7 @@ class PageWatermarkTextText : public Aspose::Page::XPS::XpsMetadata::StringParam
 
 | Method | Description |
 | --- | --- |
-| [PageWatermarkTextText](./pagewatermarktexttext/)(System::String) | Creates a new instance. |
+| [PageWatermarkTextText](./pagewatermarktexttext/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [StringParameterInit](../stringparameterinit/)

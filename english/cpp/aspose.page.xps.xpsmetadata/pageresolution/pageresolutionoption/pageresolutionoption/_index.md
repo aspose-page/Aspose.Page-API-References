@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/pageresolution/pageresolutionoption/pagere
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::PageResolution::PageResolutionOption::PageResolutionOption(System::String optionName, const System::ArrayPtr<System::SharedPtr<PageResolution::IPageResolutionOptionItem>> &items)
+Aspose::Page::XPS::XpsMetadata::PageResolution::PageResolutionOption::PageResolutionOption(const System::String &optionName, const System::ArrayPtr<System::SharedPtr<PageResolution::IPageResolutionOptionItem>> &items)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| optionName | System::String | An options name. |
+| optionName | const System::String\& | An options name. |
 | items | const System::ArrayPtr\<System::SharedPtr\<PageResolution::IPageResolutionOptionItem\>\>\& | An arbitrary array of [IPageResolutionOptionItem](../../ipageresolutionoptionitem/) instances. |
 
 ## See Also

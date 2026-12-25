@@ -13,7 +13,7 @@ url: /cpp/aspose.page.drawing/size/get_width/
 Gets the horizontal component of this [T:Aspose::Page::Drawing::Size](../).
 
 ```cpp
-int32_t Aspose::Page::Drawing::Size::get_Width()
+int32_t Aspose::Page::Drawing::Size::get_Width() const
 ```
 
 

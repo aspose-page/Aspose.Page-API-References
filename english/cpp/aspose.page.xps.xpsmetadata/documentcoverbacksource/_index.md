@@ -22,7 +22,7 @@ class DocumentCoverBackSource : public Aspose::Page::XPS::XpsMetadata::StringPar
 
 | Method | Description |
 | --- | --- |
-| [DocumentCoverBackSource](./documentcoverbacksource/)(System::String) | Creates a new instance. |
+| [DocumentCoverBackSource](./documentcoverbacksource/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [StringParameterInit](../stringparameterinit/)

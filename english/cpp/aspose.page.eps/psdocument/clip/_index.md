@@ -13,13 +13,13 @@ url: /cpp/aspose.page.eps/psdocument/clip/
 Adds clip to current graphics state.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::Clip(System::SharedPtr<System::Drawing::Drawing2D::GraphicsPath> s)
+void Aspose::Page::EPS::PsDocument::Clip(const System::SharedPtr<System::Drawing::Drawing2D::GraphicsPath> &s)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| s | System::SharedPtr\<System::Drawing::Drawing2D::GraphicsPath\> | The clipping path. |
+| s | const System::SharedPtr\<System::Drawing::Drawing2D::GraphicsPath\>\& | The clipping path. |
 
 ## See Also
 

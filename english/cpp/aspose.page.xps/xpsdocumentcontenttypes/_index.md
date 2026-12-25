@@ -20,7 +20,7 @@ class XpsDocumentContentTypes
 
 | Method | Description |
 | --- | --- |
-| static [Get](./get/)(System::String) |  |
+| static [Get](./get/)(const System::String\&) |  |
 | [XpsDocumentContentTypes](./xpsdocumentcontenttypes/)() |  |
 ## Fields
 

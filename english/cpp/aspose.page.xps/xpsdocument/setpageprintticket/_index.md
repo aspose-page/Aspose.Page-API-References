@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps/xpsdocument/setpageprintticket/
 Links the *printTicket*  to the page indexed by *pageIndex*  in the document indexed by *documentIndex* .
 
 ```cpp
-void Aspose::Page::XPS::XpsDocument::SetPagePrintTicket(int32_t documentIndex, int32_t pageIndex, System::SharedPtr<XpsMetadata::PagePrintTicket> printTicket)
+void Aspose::Page::XPS::XpsDocument::SetPagePrintTicket(int32_t documentIndex, int32_t pageIndex, const System::SharedPtr<XpsMetadata::PagePrintTicket> &printTicket)
 ```
 
 
@@ -21,7 +21,7 @@ void Aspose::Page::XPS::XpsDocument::SetPagePrintTicket(int32_t documentIndex, i
 | --- | --- | --- |
 | documentIndex | int32_t | Index of the document. |
 | pageIndex | int32_t | Index of the page to link the print ticket to. |
-| printTicket | System::SharedPtr\<XpsMetadata::PagePrintTicket\> | The print ticket to link. |
+| printTicket | const System::SharedPtr\<XpsMetadata::PagePrintTicket\>\& | The print ticket to link. |
 
 ## See Also
 

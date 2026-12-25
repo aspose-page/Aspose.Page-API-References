@@ -24,6 +24,5 @@ Current [DateTimeOffset](../) object converted to UTC-time.
 ## See Also
 
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)

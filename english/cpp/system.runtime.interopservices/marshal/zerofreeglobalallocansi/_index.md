@@ -4,7 +4,7 @@ linktitle: ZeroFreeGlobalAllocAnsi
 second_title: Aspose.Page for C++
 description: 'System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocAnsi method. Frees unmanaged string pointer that was allocated using the SecureStringToGlobalAllocAnsi method in C++.'
 type: docs
-weight: 2100
+weight: 2400
 url: /cpp/system.runtime.interopservices/marshal/zerofreeglobalallocansi/
 ---
 ## Marshal::ZeroFreeGlobalAllocAnsi method

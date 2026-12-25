@@ -4,22 +4,18 @@ linktitle: System::IO::Compression
 second_title: Aspose.Page for C++
 description: 'How to use System::IO::Compression namespace in C++.'
 type: docs
-weight: 4000
+weight: 4200
 url: /cpp/system.io.compression/
 ---
 
 
 
-## Enums
-
-| Enum | Description |
-| --- | --- |
-| [CompressionLevel](./compressionlevel/) | Specifies values that indicate whether a compression operation emphasizes speed or compression size. |
 ## Typedefs
 
 | Typedef | Description |
 | --- | --- |
 | [BrotliStream](./brotlistream/) | An alias for **Aspose::Brotli::BrotliStream**. |
+| [CompressionLevel](./compressionlevel/) | An alias for **Aspose::Zip::CompressionLevel** enum. |
 | [CompressionMode](./compressionmode/) | An alias for **Aspose::Zip::CompressionMode** enum. |
 | [DeflateStream](./deflatestream/) | An alias for **Aspose::Zip::DeflateStream**. |
 | [GZipStream](./gzipstream/) | An alias for **Aspose::Zip::GZipStream**. |

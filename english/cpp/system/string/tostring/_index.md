@@ -4,7 +4,7 @@ linktitle: ToString
 second_title: Aspose.Page for C++
 description: 'System::String::ToString method. Wrapper for handling String class in contexts where ToString() is being called on value type objects in C++.'
 type: docs
-weight: 5100
+weight: 5200
 url: /cpp/system/string/tostring/
 ---
 ## String::ToString() const method
@@ -24,7 +24,6 @@ Copy of current string. It is considered a null string if current string is a nu
 ## See Also
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)
 ## String::ToString(const SharedPtr\<IFormatProvider\>\&) const method
@@ -43,7 +42,6 @@ Copy of current string. It is considered a null string if current string is a nu
 
 ## See Also
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Class [String](../)

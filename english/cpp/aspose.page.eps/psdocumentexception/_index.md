@@ -13,7 +13,7 @@ url: /cpp/aspose.page.eps/psdocumentexception/
 
 
 ```cpp
-using Aspose::Page::EPS::PsDocumentException =  System::ExceptionWrapper<Details_PsDocumentException>
+using Aspose::Page::EPS::PsDocumentException = System::ExceptionWrapper<Details_PsDocumentException>
 ```
 
 ## See Also

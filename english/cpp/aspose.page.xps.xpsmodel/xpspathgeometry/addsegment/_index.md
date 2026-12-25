@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmodel/xpspathgeometry/addsegment/
 Adds a path segment to the list of child segments of the last pah figure.
 
 ```cpp
-System::SharedPtr<XpsPathSegment> Aspose::Page::XPS::XpsModel::XpsPathGeometry::AddSegment(System::SharedPtr<XpsPathSegment> segment)
+System::SharedPtr<XpsPathSegment> Aspose::Page::XPS::XpsModel::XpsPathGeometry::AddSegment(const System::SharedPtr<XpsPathSegment> &segment)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| segment | System::SharedPtr\<XpsPathSegment\> | The path segment to be added. |
+| segment | const System::SharedPtr\<XpsPathSegment\>\& | The path segment to be added. |
 
 ### ReturnValue
 

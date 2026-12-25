@@ -20,7 +20,6 @@ System::SharedPtr<System::Collections::Generic::List<System::SharedPtr<XpsPathFi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [List](../../../system.collections.generic/list/)
-* Class [XpsPathFigure](../../xpspathfigure/)
 * Class [XpsPathGeometry](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/pagedestinationcolorprofileembedded/pagede
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::PageDestinationColorProfileEmbedded::PageDestinationColorProfileEmbedded(System::String value)
+Aspose::Page::XPS::XpsMetadata::PageDestinationColorProfileEmbedded::PageDestinationColorProfileEmbedded(const System::String &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::String | The parameter value. |
+| value | const System::String\& | The parameter value. |
 
 ## See Also
 

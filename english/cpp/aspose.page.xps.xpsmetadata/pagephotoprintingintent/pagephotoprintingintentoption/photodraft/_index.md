@@ -10,7 +10,7 @@ url: /cpp/aspose.page.xps.xpsmetadata/pagephotoprintingintent/pagephotoprintingi
 ## PhotoDraft field
 
 
-Draft Quality Photoprinting (Quick, low ink volume print for proofing purposes)
+Draft Quality Photoprinting (Quick, low ink volume print for proofing purposes).
 
 ```cpp
 static System::SharedPtr<PagePhotoPrintingIntent::PagePhotoPrintingIntentOption> Aspose::Page::XPS::XpsMetadata::PagePhotoPrintingIntent::PagePhotoPrintingIntentOption::PhotoDraft

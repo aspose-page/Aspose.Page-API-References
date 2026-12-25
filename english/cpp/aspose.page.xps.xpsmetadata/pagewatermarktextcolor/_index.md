@@ -23,7 +23,7 @@ class PageWatermarkTextColor : public Aspose::Page::XPS::XpsMetadata::StringPara
 
 | Method | Description |
 | --- | --- |
-| [PageWatermarkTextColor](./pagewatermarktextcolor/)(System::String) | Creates a new instance. |
+| [PageWatermarkTextColor](./pagewatermarktextcolor/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [StringParameterInit](../stringparameterinit/)

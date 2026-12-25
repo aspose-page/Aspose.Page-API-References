@@ -20,7 +20,7 @@ class ImageFormatExtensions
 
 | Method | Description |
 | --- | --- |
-| static [FromNativeValue](./fromnativevalue/)(System::SharedPtr\<System::Drawing::Imaging::ImageFormat\>) |  |
+| static [FromNativeValue](./fromnativevalue/)(const System::SharedPtr\<System::Drawing::Imaging::ImageFormat\>\&) |  |
 | static [GetNativeValue](./getnativevalue/)(ImageFormat) |  |
 | [ImageFormatExtensions](./imageformatextensions/)() |  |
 ## See Also

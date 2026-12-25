@@ -25,6 +25,5 @@ Clone of this transformation matrix.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XpsMatrix](../)
-* Class [XpsMatrix](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

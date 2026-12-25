@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps/xpsutils/convertbox/
 Convert rectangular box.
 
 ```cpp
-static System::Drawing::RectangleF Aspose::Page::XPS::XpsUtils::ConvertBox(System::String value)
+static System::Drawing::RectangleF Aspose::Page::XPS::XpsUtils::ConvertBox(const System::String &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::String | The string representation of box |
+| value | const System::String\& | The string representation of box |
 
 ### ReturnValue
 

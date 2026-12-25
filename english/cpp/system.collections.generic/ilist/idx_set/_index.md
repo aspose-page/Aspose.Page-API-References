@@ -4,7 +4,7 @@ linktitle: idx_set
 second_title: Aspose.Page for C++
 description: 'System::Collections::Generic::IList::idx_set method. Sets element at specified index in C++.'
 type: docs
-weight: 300
+weight: 400
 url: /cpp/system.collections.generic/ilist/idx_set/
 ---
 ## IList::idx_set method
@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::IList<T>::idx_set(int index, T value)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of element to set. |
+| index | int | [Index](../../../system/index/) of element to set. |
 | value | T | Value to set to selected element. |
 
 ## See Also

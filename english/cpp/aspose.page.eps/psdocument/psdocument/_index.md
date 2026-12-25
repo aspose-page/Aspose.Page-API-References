@@ -21,19 +21,19 @@ Aspose::Page::EPS::PsDocument::PsDocument()
 * Class [PsDocument](../)
 * Namespace [Aspose::Page::EPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## PsDocument::PsDocument(System::SharedPtr\<System::IO::Stream\>) constructor
+## PsDocument::PsDocument(const System::SharedPtr\<System::IO::Stream\>\&) constructor
 
 
 Initializes [PsDocument](../) with a stream of PS/EPS file.
 
 ```cpp
-Aspose::Page::EPS::PsDocument::PsDocument(System::SharedPtr<System::IO::Stream> inPsStream)
+Aspose::Page::EPS::PsDocument::PsDocument(const System::SharedPtr<System::IO::Stream> &inPsStream)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| inPsStream | System::SharedPtr\<System::IO::Stream\> | Input stream of PS/EPS file. |
+| inPsStream | const System::SharedPtr\<System::IO::Stream\>\& | Input stream of PS/EPS file. |
 
 ## See Also
 
@@ -42,20 +42,20 @@ Aspose::Page::EPS::PsDocument::PsDocument(System::SharedPtr<System::IO::Stream> 
 * Class [PsDocument](../)
 * Namespace [Aspose::Page::EPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## PsDocument::PsDocument(System::SharedPtr\<System::IO::Stream\>, System::SharedPtr\<Device::PsSaveOptions\>) constructor
+## PsDocument::PsDocument(const System::SharedPtr\<System::IO::Stream\>\&, const System::SharedPtr\<Device::PsSaveOptions\>\&) constructor
 
 
 Initializes empty [PsDocument](../) with initialized page.
 
 ```cpp
-Aspose::Page::EPS::PsDocument::PsDocument(System::SharedPtr<System::IO::Stream> outPsStream, System::SharedPtr<Device::PsSaveOptions> options)
+Aspose::Page::EPS::PsDocument::PsDocument(const System::SharedPtr<System::IO::Stream> &outPsStream, const System::SharedPtr<Device::PsSaveOptions> &options)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| outPsStream | System::SharedPtr\<System::IO::Stream\> | Stream where to save PS/EPS file. |
-| options | System::SharedPtr\<Device::PsSaveOptions\> | A set of parameters controlling saving of PostScript file. |
+| outPsStream | const System::SharedPtr\<System::IO::Stream\>\& | Stream where to save PS/EPS file. |
+| options | const System::SharedPtr\<Device::PsSaveOptions\>\& | A set of parameters controlling saving of PostScript file. |
 
 ## See Also
 
@@ -65,20 +65,20 @@ Aspose::Page::EPS::PsDocument::PsDocument(System::SharedPtr<System::IO::Stream> 
 * Class [PsDocument](../)
 * Namespace [Aspose::Page::EPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## PsDocument::PsDocument(System::SharedPtr\<System::IO::Stream\>, System::SharedPtr\<Device::PsSaveOptions\>, bool) constructor
+## PsDocument::PsDocument(const System::SharedPtr\<System::IO::Stream\>\&, const System::SharedPtr\<Device::PsSaveOptions\>\&, bool) constructor
 
 
 Initializes empty [PsDocument](../).
 
 ```cpp
-Aspose::Page::EPS::PsDocument::PsDocument(System::SharedPtr<System::IO::Stream> outPsStream, System::SharedPtr<Device::PsSaveOptions> options, bool multipaged)
+Aspose::Page::EPS::PsDocument::PsDocument(const System::SharedPtr<System::IO::Stream> &outPsStream, const System::SharedPtr<Device::PsSaveOptions> &options, bool multipaged)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| outPsStream | System::SharedPtr\<System::IO::Stream\> | Stream where to save PS/EPS file. |
-| options | System::SharedPtr\<Device::PsSaveOptions\> | A set of parameters controlling saving of PostScript file. |
+| outPsStream | const System::SharedPtr\<System::IO::Stream\>\& | Stream where to save PS/EPS file. |
+| options | const System::SharedPtr\<Device::PsSaveOptions\>\& | A set of parameters controlling saving of PostScript file. |
 | multipaged | bool | If false page will not be initialized. In this case page initialization should be performed via explicit "openPage(width, height) call. |
 
 ## See Also
@@ -89,20 +89,20 @@ Aspose::Page::EPS::PsDocument::PsDocument(System::SharedPtr<System::IO::Stream> 
 * Class [PsDocument](../)
 * Namespace [Aspose::Page::EPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## PsDocument::PsDocument(System::SharedPtr\<System::IO::Stream\>, System::SharedPtr\<Device::PsSaveOptions\>, int32_t) constructor
+## PsDocument::PsDocument(const System::SharedPtr\<System::IO::Stream\>\&, const System::SharedPtr\<Device::PsSaveOptions\>\&, int32_t) constructor
 
 
 Initializes empty [PsDocument](../) when the number of [Postscript](../../../aspose.page.eps.postscript/) document pages is known in advance.
 
 ```cpp
-Aspose::Page::EPS::PsDocument::PsDocument(System::SharedPtr<System::IO::Stream> outPsStream, System::SharedPtr<Device::PsSaveOptions> options, int32_t numberOfPages)
+Aspose::Page::EPS::PsDocument::PsDocument(const System::SharedPtr<System::IO::Stream> &outPsStream, const System::SharedPtr<Device::PsSaveOptions> &options, int32_t numberOfPages)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| outPsStream | System::SharedPtr\<System::IO::Stream\> | Stream where to save PS/EPS file. |
-| options | System::SharedPtr\<Device::PsSaveOptions\> | A set of parameters controlling saving of PostScript file. |
+| outPsStream | const System::SharedPtr\<System::IO::Stream\>\& | Stream where to save PS/EPS file. |
+| options | const System::SharedPtr\<Device::PsSaveOptions\>\& | A set of parameters controlling saving of PostScript file. |
 | numberOfPages | int32_t | The number of pages in the PostScript document. |
 
 ## See Also
@@ -113,20 +113,20 @@ Aspose::Page::EPS::PsDocument::PsDocument(System::SharedPtr<System::IO::Stream> 
 * Class [PsDocument](../)
 * Namespace [Aspose::Page::EPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## PsDocument::PsDocument(System::String, System::SharedPtr\<Device::PsSaveOptions\>) constructor
+## PsDocument::PsDocument(const System::String\&, const System::SharedPtr\<Device::PsSaveOptions\>\&) constructor
 
 
 Initializes empty [PsDocument](../) with initialized page.
 
 ```cpp
-Aspose::Page::EPS::PsDocument::PsDocument(System::String outPsFilePath, System::SharedPtr<Device::PsSaveOptions> options)
+Aspose::Page::EPS::PsDocument::PsDocument(const System::String &outPsFilePath, const System::SharedPtr<Device::PsSaveOptions> &options)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| outPsFilePath | System::String | The output PS/EPS file path. |
-| options | System::SharedPtr\<Device::PsSaveOptions\> | A set of parameters controlling saving of PostScript file. |
+| outPsFilePath | const System::String\& | The output PS/EPS file path. |
+| options | const System::SharedPtr\<Device::PsSaveOptions\>\& | A set of parameters controlling saving of PostScript file. |
 
 ## See Also
 
@@ -136,20 +136,20 @@ Aspose::Page::EPS::PsDocument::PsDocument(System::String outPsFilePath, System::
 * Class [PsDocument](../)
 * Namespace [Aspose::Page::EPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## PsDocument::PsDocument(System::String, System::SharedPtr\<Device::PsSaveOptions\>, bool) constructor
+## PsDocument::PsDocument(const System::String\&, const System::SharedPtr\<Device::PsSaveOptions\>\&, bool) constructor
 
 
 Initializes empty [PsDocument](../).
 
 ```cpp
-Aspose::Page::EPS::PsDocument::PsDocument(System::String outPsFilePath, System::SharedPtr<Device::PsSaveOptions> options, bool multipaged)
+Aspose::Page::EPS::PsDocument::PsDocument(const System::String &outPsFilePath, const System::SharedPtr<Device::PsSaveOptions> &options, bool multipaged)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| outPsFilePath | System::String | The output PS/EPS file path. |
-| options | System::SharedPtr\<Device::PsSaveOptions\> | A set of parameters controlling saving of PostScript file. |
+| outPsFilePath | const System::String\& | The output PS/EPS file path. |
+| options | const System::SharedPtr\<Device::PsSaveOptions\>\& | A set of parameters controlling saving of PostScript file. |
 | multipaged | bool | If false page will not be initialized. In this case page initialization should be performed via explicit "openPage(width, height) call. |
 
 ## See Also
@@ -160,20 +160,20 @@ Aspose::Page::EPS::PsDocument::PsDocument(System::String outPsFilePath, System::
 * Class [PsDocument](../)
 * Namespace [Aspose::Page::EPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## PsDocument::PsDocument(System::String, System::SharedPtr\<Device::PsSaveOptions\>, int32_t) constructor
+## PsDocument::PsDocument(const System::String\&, const System::SharedPtr\<Device::PsSaveOptions\>\&, int32_t) constructor
 
 
 Initializes empty [PsDocument](../) when the number of [Postscript](../../../aspose.page.eps.postscript/) document pages is known in advance.
 
 ```cpp
-Aspose::Page::EPS::PsDocument::PsDocument(System::String outPsFilePath, System::SharedPtr<Device::PsSaveOptions> options, int32_t numberOfPages)
+Aspose::Page::EPS::PsDocument::PsDocument(const System::String &outPsFilePath, const System::SharedPtr<Device::PsSaveOptions> &options, int32_t numberOfPages)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| outPsFilePath | System::String | The output PS/EPS file path. |
-| options | System::SharedPtr\<Device::PsSaveOptions\> | A set of parameters controlling saving of PostScript file. |
+| outPsFilePath | const System::String\& | The output PS/EPS file path. |
+| options | const System::SharedPtr\<Device::PsSaveOptions\>\& | A set of parameters controlling saving of PostScript file. |
 | numberOfPages | int32_t | The number of pages in the PostScript document. |
 
 ## See Also
@@ -184,19 +184,19 @@ Aspose::Page::EPS::PsDocument::PsDocument(System::String outPsFilePath, System::
 * Class [PsDocument](../)
 * Namespace [Aspose::Page::EPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## PsDocument::PsDocument(System::String) constructor
+## PsDocument::PsDocument(const System::String\&) constructor
 
 
 Initializes [PsDocument](../) with an input PS/EPS file.
 
 ```cpp
-Aspose::Page::EPS::PsDocument::PsDocument(System::String psFilePath)
+Aspose::Page::EPS::PsDocument::PsDocument(const System::String &psFilePath)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| psFilePath | System::String | PS/EPS file path. |
+| psFilePath | const System::String\& | PS/EPS file path. |
 
 ## See Also
 

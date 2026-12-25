@@ -13,7 +13,7 @@ url: /cpp/aspose.page.eps.device/pssaveoptions/set_margins/
 The margins of the page.
 
 ```cpp
-void Aspose::Page::EPS::Device::PsSaveOptions::set_Margins(System::SharedPtr<Aspose::Page::Margins> value)
+void Aspose::Page::EPS::Device::PsSaveOptions::set_Margins(const System::SharedPtr<Aspose::Page::Margins> &value)
 ```
 
 ## See Also

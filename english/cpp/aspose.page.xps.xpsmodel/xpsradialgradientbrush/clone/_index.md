@@ -25,6 +25,5 @@ Clone of this radial graduent brush.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XpsRadialGradientBrush](../)
-* Class [XpsRadialGradientBrush](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

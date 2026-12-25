@@ -23,7 +23,7 @@ class PageBlendColorSpaceICCProfileURI : public Aspose::Page::XPS::XpsMetadata::
 
 | Method | Description |
 | --- | --- |
-| [PageBlendColorSpaceICCProfileURI](./pageblendcolorspaceiccprofileuri/)(System::String) | Creates a new instance. |
+| [PageBlendColorSpaceICCProfileURI](./pageblendcolorspaceiccprofileuri/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [StringParameterInit](../stringparameterinit/)

@@ -13,14 +13,14 @@ url: /cpp/aspose.page.xps.xpsmetadata/parameterinit/parameterinit/
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::ParameterInit::ParameterInit(System::String name, System::SharedPtr<Aspose::Page::XPS::XpsMetadata::Value> value)
+Aspose::Page::XPS::XpsMetadata::ParameterInit::ParameterInit(const System::String &name, const System::SharedPtr<Aspose::Page::XPS::XpsMetadata::Value> &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | System::String | A parameter name. |
-| value | System::SharedPtr\<Aspose::Page::XPS::XpsMetadata::Value\> | A parameter value. |
+| name | const System::String\& | A parameter name. |
+| value | const System::SharedPtr\<Aspose::Page::XPS::XpsMetadata::Value\>\& | A parameter value. |
 
 ## See Also
 

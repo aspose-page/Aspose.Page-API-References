@@ -4,7 +4,7 @@ linktitle: TieTuple
 second_title: Aspose.Page for C++
 description: 'System::TieTuple method. Creates tuple bound to some values in C++.'
 type: docs
-weight: 40000
+weight: 42100
 url: /cpp/system/tietuple/
 ---
 ## System::TieTuple method

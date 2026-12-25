@@ -13,13 +13,13 @@ url: /cpp/aspose.page.eps/psdocument/draw/
 Draw an arbitrary path.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::Draw(System::SharedPtr<System::Drawing::Drawing2D::GraphicsPath> shape)
+void Aspose::Page::EPS::PsDocument::Draw(const System::SharedPtr<System::Drawing::Drawing2D::GraphicsPath> &shape)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| shape | System::SharedPtr\<System::Drawing::Drawing2D::GraphicsPath\> | The path to draw. |
+| shape | const System::SharedPtr\<System::Drawing::Drawing2D::GraphicsPath\>\& | The path to draw. |
 
 ## See Also
 

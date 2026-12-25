@@ -13,13 +13,13 @@ url: /cpp/aspose.page.font/drfont/gettextsizepoints/
 Returns measurement text box of the text in points.
 
 ```cpp
-System::Drawing::SizeF Aspose::Page::Font::DrFont::GetTextSizePoints(System::String text)
+System::Drawing::SizeF Aspose::Page::Font::DrFont::GetTextSizePoints(const System::String &text)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| text | System::String | The text to calculate. |
+| text | const System::String\& | The text to calculate. |
 
 ### ReturnValue
 

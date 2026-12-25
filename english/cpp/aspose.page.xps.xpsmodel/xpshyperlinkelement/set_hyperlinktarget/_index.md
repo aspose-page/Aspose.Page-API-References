@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.xpsmodel/xpshyperlinkelement/set_hyperlinktarget/
 Returns/sets hyperlink target object.
 
 ```cpp
-void Aspose::Page::XPS::XpsModel::XpsHyperlinkElement::set_HyperlinkTarget(System::SharedPtr<XpsHyperlinkTarget> value)
+void Aspose::Page::XPS::XpsModel::XpsHyperlinkElement::set_HyperlinkTarget(const System::SharedPtr<XpsHyperlinkTarget> &value)
 ```
 
 ## See Also

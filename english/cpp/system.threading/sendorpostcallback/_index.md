@@ -4,7 +4,7 @@ linktitle: SendOrPostCallback
 second_title: Aspose.Page for C++
 description: 'How to use System::Threading::SendOrPostCallback typedef in C++.'
 type: docs
-weight: 2200
+weight: 2500
 url: /cpp/system.threading/sendorpostcallback/
 ---
 ## SendOrPostCallback typedef
@@ -13,7 +13,7 @@ url: /cpp/system.threading/sendorpostcallback/
 
 
 ```cpp
-using System::Threading::SendOrPostCallback =  System::MulticastDelegate<void(System::SharedPtr<Object>)>
+using System::Threading::SendOrPostCallback = System::MulticastDelegate<void(System::SharedPtr<Object>)>
 ```
 
 ## See Also

@@ -7,19 +7,19 @@ type: docs
 weight: 100
 url: /cpp/aspose.page.xps.xpsmetadata/jobdevicelanguage/jobdevicelanguageoption/jobdevicelanguageoption/
 ---
-## JobDeviceLanguageOption::JobDeviceLanguageOption(System::SharedPtr\<JobDeviceLanguage::JobDeviceLanguageOption\>) constructor
+## JobDeviceLanguageOption::JobDeviceLanguageOption(const System::SharedPtr\<JobDeviceLanguage::JobDeviceLanguageOption\>\&) constructor
 
 
 Clones this option instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::JobDeviceLanguage::JobDeviceLanguageOption::JobDeviceLanguageOption(System::SharedPtr<JobDeviceLanguage::JobDeviceLanguageOption> option)
+Aspose::Page::XPS::XpsMetadata::JobDeviceLanguage::JobDeviceLanguageOption::JobDeviceLanguageOption(const System::SharedPtr<JobDeviceLanguage::JobDeviceLanguageOption> &option)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| option | System::SharedPtr\<JobDeviceLanguage::JobDeviceLanguageOption\> | An instance to clone. |
+| option | const System::SharedPtr\<JobDeviceLanguage::JobDeviceLanguageOption\>\& | An instance to clone. |
 
 ## See Also
 
@@ -29,19 +29,19 @@ Aspose::Page::XPS::XpsMetadata::JobDeviceLanguage::JobDeviceLanguageOption::JobD
 * Class [JobDeviceLanguage](../../)
 * Namespace [Aspose::Page::XPS::XpsMetadata](../../../)
 * Library [Aspose.Page for C++](../../../../)
-## JobDeviceLanguageOption::JobDeviceLanguageOption(System::String, const System::ArrayPtr\<System::SharedPtr\<JobDeviceLanguage::IJobDeviceLanguageOptionItem\>\>\&) constructor
+## JobDeviceLanguageOption::JobDeviceLanguageOption(const System::String\&, const System::ArrayPtr\<System::SharedPtr\<JobDeviceLanguage::IJobDeviceLanguageOptionItem\>\>\&) constructor
 
 
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::JobDeviceLanguage::JobDeviceLanguageOption::JobDeviceLanguageOption(System::String name, const System::ArrayPtr<System::SharedPtr<JobDeviceLanguage::IJobDeviceLanguageOptionItem>> &items)
+Aspose::Page::XPS::XpsMetadata::JobDeviceLanguage::JobDeviceLanguageOption::JobDeviceLanguageOption(const System::String &name, const System::ArrayPtr<System::SharedPtr<JobDeviceLanguage::IJobDeviceLanguageOptionItem>> &items)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | System::String | An option name. |
+| name | const System::String\& | An option name. |
 | items | const System::ArrayPtr\<System::SharedPtr\<JobDeviceLanguage::IJobDeviceLanguageOptionItem\>\>\& | An arbitrary array of [IJobDeviceLanguageOptionItem](../../ijobdevicelanguageoptionitem/) instances. |
 
 ## See Also

@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmodel/xpscanvas/addpath/
 Adds a new path to this canvas's child list.
 
 ```cpp
-System::SharedPtr<XpsPath> Aspose::Page::XPS::XpsModel::XpsCanvas::AddPath(System::SharedPtr<XpsPathGeometry> data)
+System::SharedPtr<XpsPath> Aspose::Page::XPS::XpsModel::XpsCanvas::AddPath(const System::SharedPtr<XpsPathGeometry> &data)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| data | System::SharedPtr\<XpsPathGeometry\> | The geometry of the path. |
+| data | const System::SharedPtr\<XpsPathGeometry\>\& | The geometry of the path. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Added path.
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XpsPath](../../xpspath/)
 * Class [XpsPathGeometry](../../xpspathgeometry/)
 * Class [XpsCanvas](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)

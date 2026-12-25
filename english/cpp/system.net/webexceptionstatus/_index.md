@@ -4,7 +4,7 @@ linktitle: WebExceptionStatus
 second_title: Aspose.Page for C++
 description: 'System::Net::WebExceptionStatus enum. Enumerates the status codes of the WebException class in C++.'
 type: docs
-weight: 4900
+weight: 5000
 url: /cpp/system.net/webexceptionstatus/
 ---
 ## WebExceptionStatus enum

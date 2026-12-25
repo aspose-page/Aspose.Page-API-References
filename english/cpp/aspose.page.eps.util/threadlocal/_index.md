@@ -30,7 +30,7 @@ template<typename T>class ThreadLocal : public System::IDisposable
 | [set_Value](./set_value/)(T) |  |
 | [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | [ThreadLocal](./threadlocal/)(Factory) |  |
-| static [to_T](./to_t/)(System::SharedPtr\<ThreadLocal\<T\>\>) |  |
+| static [to_T](./to_t/)(const System::SharedPtr\<ThreadLocal\<T\>\>\&) |  |
 ## Typedefs
 
 | Typedef | Description |

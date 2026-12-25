@@ -2,15 +2,34 @@
 title: Aspose::Page::EPS::PageConstants::GetSize method
 linktitle: GetSize
 second_title: Aspose.Page for C++
-description: 'Aspose::Page::EPS::PageConstants::GetSize method. Calculates page size in "Portrait" page orientation in C++.'
+description: 'Aspose::Page::EPS::PageConstants::GetSize method. Calculates page size in given page orientation 
+ in C++.'
 type: docs
 weight: 700
 url: /cpp/aspose.page.eps/pageconstants/getsize/
 ---
+## PageConstants::GetSize(const Drawing::Size\&, const System::String\&) method
+
+
+Calculates page size in given page orientation 
+.
+
+```cpp
+static Drawing::Size Aspose::Page::EPS::PageConstants::GetSize(const Drawing::Size &size, const System::String &orientation)
+```
+
+## See Also
+
+* Class [Size](../../../aspose.page.drawing/size/)
+* Class [String](../../../system/string/)
+* Class [PageConstants](../)
+* Namespace [Aspose::Page::EPS](../../)
+* Library [Aspose.Page for C++](../../../)
 ## PageConstants::GetSize(const System::String\&) method
 
 
-Calculates page size in "Portrait" page orientation
+Calculates page size in "Portrait" page orientation 
+.
 
 ```cpp
 static Drawing::Size Aspose::Page::EPS::PageConstants::GetSize(const System::String &size)
@@ -26,26 +45,11 @@ static Drawing::Size Aspose::Page::EPS::PageConstants::GetSize(const System::Str
 ## PageConstants::GetSize(const System::String\&, const System::String\&) method
 
 
-Calculates page size in given page orientation
+Calculates page size in given page orientation 
+.
 
 ```cpp
 static Drawing::Size Aspose::Page::EPS::PageConstants::GetSize(const System::String &size, const System::String &orientation)
-```
-
-## See Also
-
-* Class [Size](../../../aspose.page.drawing/size/)
-* Class [String](../../../system/string/)
-* Class [PageConstants](../)
-* Namespace [Aspose::Page::EPS](../../)
-* Library [Aspose.Page for C++](../../../)
-## PageConstants::GetSize(Drawing::Size, System::String) method
-
-
-Calculates page size in given page orientation
-
-```cpp
-static Drawing::Size Aspose::Page::EPS::PageConstants::GetSize(Drawing::Size size, System::String orientation)
 ```
 
 ## See Also

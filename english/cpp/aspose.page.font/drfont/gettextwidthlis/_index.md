@@ -13,13 +13,13 @@ url: /cpp/aspose.page.font/drfont/gettextwidthlis/
 Gets the text width lis.
 
 ```cpp
-int32_t Aspose::Page::Font::DrFont::GetTextWidthLis(System::String text)
+int32_t Aspose::Page::Font::DrFont::GetTextWidthLis(const System::String &text)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| text | System::String | The text to calculate. |
+| text | const System::String\& | The text to calculate. |
 
 ### ReturnValue
 

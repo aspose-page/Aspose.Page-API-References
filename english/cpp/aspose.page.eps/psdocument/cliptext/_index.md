@@ -13,14 +13,14 @@ url: /cpp/aspose.page.eps/psdocument/cliptext/
 Adds clip from an outline of given text in given font.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::ClipText(System::String text, System::SharedPtr<System::Drawing::Font> font, float x, float y)
+void Aspose::Page::EPS::PsDocument::ClipText(const System::String &text, const System::SharedPtr<System::Drawing::Font> &font, float x, float y)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| text | System::String | The text. |
-| font | System::SharedPtr\<System::Drawing::Font\> | The font. |
+| text | const System::String\& | The text. |
+| font | const System::SharedPtr\<System::Drawing::Font\>\& | The font. |
 | x | float | An X coordinate of the text position. |
 | y | float | An Y coordinate of the text position. |
 

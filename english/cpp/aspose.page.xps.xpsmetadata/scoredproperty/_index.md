@@ -22,8 +22,8 @@ class ScoredProperty : public Aspose::Page::XPS::XpsMetadata::CompositePrintTick
 
 | Method | Description |
 | --- | --- |
-| [ScoredProperty](./scoredproperty/)(System::String, System::SharedPtr\<ParameterRef\>) | Creates a new instance. |
-| [ScoredProperty](./scoredproperty/)(System::String, System::SharedPtr\<Value\>, const System::ArrayPtr\<System::SharedPtr\<IScoredPropertyItem\>\>\&) | Creates a new instance. |
+| [ScoredProperty](./scoredproperty/)(const System::String\&, const System::SharedPtr\<ParameterRef\>\&) | Creates a new instance. |
+| [ScoredProperty](./scoredproperty/)(const System::String\&, const System::SharedPtr\<Value\>\&, const System::ArrayPtr\<System::SharedPtr\<IScoredPropertyItem\>\>\&) | Creates a new instance. |
 ## See Also
 
 * Class [CompositePrintTicketElement](../compositeprintticketelement/)

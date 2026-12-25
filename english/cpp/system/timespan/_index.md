@@ -4,7 +4,7 @@ linktitle: TimeSpan
 second_title: Aspose.Page for C++
 description: 'System::TimeSpan class. Represents a time interval. This type should be allocated on stack and passed to functions by value or by reference. Never use System::SmartPtr class to manage objects of this type in C++.'
 type: docs
-weight: 6100
+weight: 7000
 url: /cpp/system/timespan/
 ---
 ## TimeSpan class

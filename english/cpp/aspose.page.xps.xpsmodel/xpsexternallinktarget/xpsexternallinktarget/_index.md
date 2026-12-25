@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmodel/xpsexternallinktarget/xpsexternallinktarget/
 Creates the new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsModel::XpsExternalLinkTarget::XpsExternalLinkTarget(System::String targetUri)
+Aspose::Page::XPS::XpsModel::XpsExternalLinkTarget::XpsExternalLinkTarget(const System::String &targetUri)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| targetUri | System::String | The external target URI. |
+| targetUri | const System::String\& | The external target URI. |
 
 ## See Also
 

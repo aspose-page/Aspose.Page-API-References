@@ -7,19 +7,19 @@ type: docs
 weight: 100
 url: /cpp/aspose.page.xps.xpsmetadata/pagewatermark/pagewatermarkoption/pagewatermarkoption/
 ---
-## PageWatermarkOption::PageWatermarkOption(System::SharedPtr\<PageWatermark::PageWatermarkOption\>) constructor
+## PageWatermarkOption::PageWatermarkOption(const System::SharedPtr\<PageWatermark::PageWatermarkOption\>\&) constructor
 
 
 Clones this option instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::PageWatermark::PageWatermarkOption::PageWatermarkOption(System::SharedPtr<PageWatermark::PageWatermarkOption> option)
+Aspose::Page::XPS::XpsMetadata::PageWatermark::PageWatermarkOption::PageWatermarkOption(const System::SharedPtr<PageWatermark::PageWatermarkOption> &option)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| option | System::SharedPtr\<PageWatermark::PageWatermarkOption\> | An instance to clone. |
+| option | const System::SharedPtr\<PageWatermark::PageWatermarkOption\>\& | An instance to clone. |
 
 ## See Also
 
@@ -29,19 +29,19 @@ Aspose::Page::XPS::XpsMetadata::PageWatermark::PageWatermarkOption::PageWatermar
 * Class [PageWatermark](../../)
 * Namespace [Aspose::Page::XPS::XpsMetadata](../../../)
 * Library [Aspose.Page for C++](../../../../)
-## PageWatermarkOption::PageWatermarkOption(System::String, const System::ArrayPtr\<System::SharedPtr\<PageWatermark::IPageWatermarkOptionItem\>\>\&) constructor
+## PageWatermarkOption::PageWatermarkOption(const System::String\&, const System::ArrayPtr\<System::SharedPtr\<PageWatermark::IPageWatermarkOptionItem\>\>\&) constructor
 
 
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::PageWatermark::PageWatermarkOption::PageWatermarkOption(System::String optionName, const System::ArrayPtr<System::SharedPtr<PageWatermark::IPageWatermarkOptionItem>> &items)
+Aspose::Page::XPS::XpsMetadata::PageWatermark::PageWatermarkOption::PageWatermarkOption(const System::String &optionName, const System::ArrayPtr<System::SharedPtr<PageWatermark::IPageWatermarkOptionItem>> &items)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| optionName | System::String | An options name. |
+| optionName | const System::String\& | An options name. |
 | items | const System::ArrayPtr\<System::SharedPtr\<PageWatermark::IPageWatermarkOptionItem\>\>\& | An arbitrary array of [IPageWatermarkOptionItem](../../ipagewatermarkoptionitem/) instances. |
 
 ## See Also

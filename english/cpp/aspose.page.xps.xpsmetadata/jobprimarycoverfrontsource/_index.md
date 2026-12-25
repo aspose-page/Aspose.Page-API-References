@@ -21,7 +21,7 @@ class JobPrimaryCoverFrontSource : public Aspose::Page::XPS::XpsMetadata::String
 
 | Method | Description |
 | --- | --- |
-| [JobPrimaryCoverFrontSource](./jobprimarycoverfrontsource/)(System::String) | Creates a new instance. |
+| [JobPrimaryCoverFrontSource](./jobprimarycoverfrontsource/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [StringParameterInit](../stringparameterinit/)

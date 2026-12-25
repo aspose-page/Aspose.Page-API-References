@@ -7,6 +7,33 @@ type: docs
 weight: 1000
 url: /cpp/aspose.page.xps.features.eventbasedmodifications/pageapi/creategradientstop/
 ---
+## PageAPI::CreateGradientStop(const System::SharedPtr\<XpsModel::XpsColor\>\&, float) method
+
+
+Creates a new gradient stop.
+
+```cpp
+System::SharedPtr<XpsModel::XpsGradientStop> Aspose::Page::XPS::Features::EventBasedModifications::PageAPI::CreateGradientStop(const System::SharedPtr<XpsModel::XpsColor> &color, float offset)
+```
+
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| color | const System::SharedPtr\<XpsModel::XpsColor\>\& | The gradient stop color. |
+| offset | float | The gradient offset. |
+
+### ReturnValue
+
+New gradient stop.
+
+## See Also
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [XpsGradientStop](../../../aspose.page.xps.xpsmodel/xpsgradientstop/)
+* Class [XpsColor](../../../aspose.page.xps.xpsmodel/xpscolor/)
+* Class [PageAPI](../)
+* Namespace [Aspose::Page::XPS::Features::EventBasedModifications](../../)
+* Library [Aspose.Page for C++](../../../)
 ## PageAPI::CreateGradientStop(System::Drawing::Color, float) method
 
 
@@ -31,33 +58,6 @@ New gradient stop.
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XpsGradientStop](../../../aspose.page.xps.xpsmodel/xpsgradientstop/)
 * Class [Color](../../../system.drawing/color/)
-* Class [PageAPI](../)
-* Namespace [Aspose::Page::XPS::Features::EventBasedModifications](../../)
-* Library [Aspose.Page for C++](../../../)
-## PageAPI::CreateGradientStop(System::SharedPtr\<XpsModel::XpsColor\>, float) method
-
-
-Creates a new gradient stop.
-
-```cpp
-System::SharedPtr<XpsModel::XpsGradientStop> Aspose::Page::XPS::Features::EventBasedModifications::PageAPI::CreateGradientStop(System::SharedPtr<XpsModel::XpsColor> color, float offset)
-```
-
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| color | System::SharedPtr\<XpsModel::XpsColor\> | The gradient stop color. |
-| offset | float | The gradient offset. |
-
-### ReturnValue
-
-New gradient stop.
-
-## See Also
-
-* Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XpsGradientStop](../../../aspose.page.xps.xpsmodel/xpsgradientstop/)
-* Class [XpsColor](../../../aspose.page.xps.xpsmodel/xpscolor/)
 * Class [PageAPI](../)
 * Namespace [Aspose::Page::XPS::Features::EventBasedModifications](../../)
 * Library [Aspose.Page for C++](../../../)

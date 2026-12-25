@@ -25,6 +25,5 @@ Clone of this image brush.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XpsImageBrush](../)
-* Class [XpsImageBrush](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

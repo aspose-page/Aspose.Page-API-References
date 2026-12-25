@@ -4,7 +4,7 @@ linktitle: Insert
 second_title: Aspose.Page for C++
 description: 'System::Text::StringBuilder::Insert method. Inserts characters into builder''s fixed position in C++.'
 type: docs
-weight: 1200
+weight: 1300
 url: /cpp/system.text/stringbuilder/insert/
 ---
 ## StringBuilder::Insert(int, const System::ArrayPtr\<char_t\>\&, int, int) method
@@ -30,7 +30,6 @@ This pointer.
 
 ## See Also
 
-* Class [StringBuilder](../)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -57,7 +56,6 @@ This pointer.
 ## See Also
 
 * Class [StringBuilder](../)
-* Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Page for C++](../../../)
 ## StringBuilder::Insert(int, const String\&) method
@@ -81,7 +79,6 @@ This pointer.
 
 ## See Also
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -112,7 +109,6 @@ This pointer.
 ## See Also
 
 * Class [StringBuilder](../)
-* Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Page for C++](../../../)
 ## StringBuilder::Insert(int32_t, const String\&, int32_t) method
@@ -137,7 +133,6 @@ This pointer.
 
 ## See Also
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

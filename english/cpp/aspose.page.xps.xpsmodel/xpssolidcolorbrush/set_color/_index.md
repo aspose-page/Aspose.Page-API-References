@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.xpsmodel/xpssolidcolorbrush/set_color/
 Returns/sets the color for filled elements.
 
 ```cpp
-void Aspose::Page::XPS::XpsModel::XpsSolidColorBrush::set_Color(System::SharedPtr<XpsColor> value)
+void Aspose::Page::XPS::XpsModel::XpsSolidColorBrush::set_Color(const System::SharedPtr<XpsColor> &value)
 ```
 
 ## See Also

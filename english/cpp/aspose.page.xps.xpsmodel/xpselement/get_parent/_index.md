@@ -20,6 +20,5 @@ const System::SharedPtr<XpsElement> & Aspose::Page::XPS::XpsModel::XpsElement::g
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XpsElement](../)
-* Class [XpsElement](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

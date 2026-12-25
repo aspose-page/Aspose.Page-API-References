@@ -41,12 +41,12 @@ class DrFont : public System::Object
 | [GetCharWidthLis](./getcharwidthlis/)(char16_t) | Gets the char width lis. |
 | [GetCharWidthPoints](./getcharwidthpoints/)(char16_t) | Returns width of the character (points). |
 | [GetHashCode](./gethashcode/)() const override | Returns a hash code for this instance. |
-| [GetTextSizePoints](./gettextsizepoints/)(System::String) | Returns measurement text box of the text in points. |
-| [GetTextWidthLis](./gettextwidthlis/)(System::String) | Gets the text width lis. |
-| [GetTextWidthPoints](./gettextwidthpoints/)(System::String) | Gets the text width points. |
-| [GetTextWidthPoints](./gettextwidthpoints/)(System::String, int32_t, int32_t) | Gets the text width points. |
-| static [IsPoorlyRenderedByGdiPlus](./ispoorlyrenderedbygdiplus/)(System::String) | Returns True for "Microsoft Sans Serif" font. This one is poorly rendered by GDI+. See Test286 and Gemini-6959. |
-| [Replace](./replace/)(System::SharedPtr\<DrFont\>) | Replace font content. |
+| [GetTextSizePoints](./gettextsizepoints/)(const System::String\&) | Returns measurement text box of the text in points. |
+| [GetTextWidthLis](./gettextwidthlis/)(const System::String\&) | Gets the text width lis. |
+| [GetTextWidthPoints](./gettextwidthpoints/)(const System::String\&) | Gets the text width points. |
+| [GetTextWidthPoints](./gettextwidthpoints/)(const System::String\&, int32_t, int32_t) | Gets the text width points. |
+| static [IsPoorlyRenderedByGdiPlus](./ispoorlyrenderedbygdiplus/)(const System::String\&) | Returns True for "Microsoft Sans Serif" font. This one is poorly rendered by GDI+. See Test286 and Gemini-6959. |
+| [Replace](./replace/)(const System::SharedPtr\<DrFont\>\&) | Replace font content. |
 | [set_SizePoints](./set_sizepoints/)(float) | Gets size of this font (points). |
 | [set_StyleEx](./set_styleex/)(int16_t) | This property contains additional information about font's style. |
 ## See Also

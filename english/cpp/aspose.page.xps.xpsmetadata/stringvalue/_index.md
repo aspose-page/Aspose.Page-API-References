@@ -20,7 +20,7 @@ class StringValue : public Aspose::Page::XPS::XpsMetadata::Value
 
 | Method | Description |
 | --- | --- |
-| [StringValue](./stringvalue/)(System::String) | Creates a new instance. |
+| [StringValue](./stringvalue/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [Value](../value/)

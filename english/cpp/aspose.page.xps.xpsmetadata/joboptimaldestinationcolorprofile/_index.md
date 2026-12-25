@@ -24,7 +24,7 @@ class JobOptimalDestinationColorProfile : public Aspose::Page::XPS::XpsMetadata:
 
 | Method | Description |
 | --- | --- |
-| [JobOptimalDestinationColorProfile](./joboptimaldestinationcolorprofile/)(System::SharedPtr\<JobOptimalDestinationColorProfile::Profile\>, System::String, System::String) | Creates a new instance. |
+| [JobOptimalDestinationColorProfile](./joboptimaldestinationcolorprofile/)(const System::SharedPtr\<JobOptimalDestinationColorProfile::Profile\>\&, const System::String\&, const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [Property](../property/)

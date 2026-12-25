@@ -20,7 +20,7 @@ class PageMediaColorOption : public Aspose::Page::XPS::XpsMetadata::Option
 
 | Method | Description |
 | --- | --- |
-| static [Custom](./custom/)(System::String) | Specifies a custom page color. |
+| static [Custom](./custom/)(const System::String\&) | Specifies a custom page color. |
 ## Fields
 
 | Field | Description |

@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.xpsmodel/xpspath/set_fill/
 Returns/sets the brush used to paint the geometry specified by the Data property of the path.
 
 ```cpp
-void Aspose::Page::XPS::XpsModel::XpsPath::set_Fill(System::SharedPtr<XpsBrush> value)
+void Aspose::Page::XPS::XpsModel::XpsPath::set_Fill(const System::SharedPtr<XpsBrush> &value)
 ```
 
 ## See Also

@@ -20,10 +20,10 @@ class PagePhotoPrintingIntentOption : public Aspose::Page::XPS::XpsMetadata::Opt
 
 | Field | Description |
 | --- | --- |
-| static [None](./none/) | No Photoprinting Intent (Allows the application to specify no intent resolution. [PrintTicket](../../printticket/) settings should not be altered) |
-| static [PhotoBest](./photobest/) | Best Quality Photoprinting (Provided mostly for marketing reasons; utilizes the highest capabilities of the device) |
-| static [PhotoDraft](./photodraft/) | Draft Quality Photoprinting (Quick, low ink volume print for proofing purposes) |
-| static [PhotoStandard](./photostandard/) | Standard Quality Photoprinting (OEM suggested settings for standard photo-printing) |
+| static [None](./none/) | No Photoprinting Intent (Allows the application to specify no intent resolution. [PrintTicket](../../printticket/) settings should not be altered). |
+| static [PhotoBest](./photobest/) | Best Quality Photoprinting (Provided mostly for marketing reasons; utilizes the highest capabilities of the device). |
+| static [PhotoDraft](./photodraft/) | Draft Quality Photoprinting (Quick, low ink volume print for proofing purposes). |
+| static [PhotoStandard](./photostandard/) | Standard Quality Photoprinting (OEM suggested settings for standard photo-printing). |
 ## See Also
 
 * Class [Option](../../option/)

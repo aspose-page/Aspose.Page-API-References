@@ -20,7 +20,7 @@ class BindingOption : public Aspose::Page::XPS::XpsMetadata::Option
 
 | Method | Description |
 | --- | --- |
-| [BindingOption](./bindingoption/)(System::String, const System::ArrayPtr\<System::SharedPtr\<JobBindAllDocuments::IBindingOptionItem\>\>\&) | Creates a new instance. |
+| [BindingOption](./bindingoption/)(const System::String\&, const System::ArrayPtr\<System::SharedPtr\<JobBindAllDocuments::IBindingOptionItem\>\>\&) | Creates a new instance. |
 ## Fields
 
 | Field | Description |

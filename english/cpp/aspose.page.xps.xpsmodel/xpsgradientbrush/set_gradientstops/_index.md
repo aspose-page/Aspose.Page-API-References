@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.xpsmodel/xpsgradientbrush/set_gradientstops/
 Returns/sets list of gradient stops that comprise the gradient.
 
 ```cpp
-void Aspose::Page::XPS::XpsModel::XpsGradientBrush::set_GradientStops(System::SharedPtr<System::Collections::Generic::List<System::SharedPtr<XpsGradientStop>>> value)
+void Aspose::Page::XPS::XpsModel::XpsGradientBrush::set_GradientStops(const System::SharedPtr<System::Collections::Generic::List<System::SharedPtr<XpsGradientStop>>> &value)
 ```
 
 ## See Also

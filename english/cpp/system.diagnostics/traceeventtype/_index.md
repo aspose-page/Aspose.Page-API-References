@@ -4,7 +4,7 @@ linktitle: TraceEventType
 second_title: Aspose.Page for C++
 description: 'System::Diagnostics::TraceEventType enum. Identifies the type of event that has caused the trace in C++.'
 type: docs
-weight: 1000
+weight: 1100
 url: /cpp/system.diagnostics/traceeventtype/
 ---
 ## TraceEventType enum

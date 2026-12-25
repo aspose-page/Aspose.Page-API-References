@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.presentation.pdf/pdfsaveoptions/set_encryptiondetails/
 Sets a encryption details. If not set, then no encryption will be performed.
 
 ```cpp
-void Aspose::Page::XPS::Presentation::Pdf::PdfSaveOptions::set_EncryptionDetails(System::SharedPtr<PdfEncryptionDetails> value)
+void Aspose::Page::XPS::Presentation::Pdf::PdfSaveOptions::set_EncryptionDetails(const System::SharedPtr<PdfEncryptionDetails> &value)
 ```
 
 ## See Also

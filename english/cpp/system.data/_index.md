@@ -4,7 +4,7 @@ linktitle: System::Data
 second_title: Aspose.Page for C++
 description: 'How to use System::Data namespace in C++.'
 type: docs
-weight: 2900
+weight: 3100
 url: /cpp/system.data/
 ---
 

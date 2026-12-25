@@ -4,7 +4,7 @@ linktitle: ExternalException
 second_title: Aspose.Page for C++
 description: 'How to use System::Runtime::InteropServices::ExternalException typedef in C++.'
 type: docs
-weight: 400
+weight: 700
 url: /cpp/system.runtime.interopservices/externalexception/
 ---
 ## ExternalException typedef
@@ -13,7 +13,7 @@ url: /cpp/system.runtime.interopservices/externalexception/
 
 
 ```cpp
-using System::Runtime::InteropServices::ExternalException =  System::ExceptionWrapper<Details_ExternalException>
+using System::Runtime::InteropServices::ExternalException = System::ExceptionWrapper<Details_ExternalException>
 ```
 
 ## See Also

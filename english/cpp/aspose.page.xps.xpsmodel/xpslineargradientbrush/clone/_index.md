@@ -25,6 +25,5 @@ Clone of this linear gradient brush.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XpsLinearGradientBrush](../)
-* Class [XpsLinearGradientBrush](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

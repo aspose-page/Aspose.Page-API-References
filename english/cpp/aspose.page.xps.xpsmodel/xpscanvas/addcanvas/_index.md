@@ -25,6 +25,5 @@ Added canvas.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XpsCanvas](../)
-* Class [XpsCanvas](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.features.eventbasedmodifications/pageapi/createpolylin
 Creates a new polygonal drawing containing an arbitrary number of individual vertices.
 
 ```cpp
-System::SharedPtr<XpsModel::XpsPolyLineSegment> Aspose::Page::XPS::Features::EventBasedModifications::PageAPI::CreatePolyLineSegment(System::ArrayPtr<System::Drawing::PointF> points, bool isStroked=true)
+System::SharedPtr<XpsModel::XpsPolyLineSegment> Aspose::Page::XPS::Features::EventBasedModifications::PageAPI::CreatePolyLineSegment(const System::ArrayPtr<System::Drawing::PointF> &points, bool isStroked=true)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| points | System::ArrayPtr\<System::Drawing::PointF\> | A set of coordinates for the multiple segments that define the poly line segment. |
+| points | const System::ArrayPtr\<System::Drawing::PointF\>\& | A set of coordinates for the multiple segments that define the poly line segment. |
 | isStroked | bool | Specifies whether the stroke for this segment of the path is drawn. |
 
 ### ReturnValue

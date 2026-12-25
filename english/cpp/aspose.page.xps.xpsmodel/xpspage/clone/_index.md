@@ -25,6 +25,5 @@ Clone of this page.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XpsPage](../)
-* Class [XpsPage](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

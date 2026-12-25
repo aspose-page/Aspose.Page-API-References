@@ -19,6 +19,5 @@ IdnMapping & System::Globalization::IdnMapping::operator=(const IdnMapping &)=de
 ## See Also
 
 * Class [IdnMapping](../)
-* Class [IdnMapping](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Page for C++](../../../)

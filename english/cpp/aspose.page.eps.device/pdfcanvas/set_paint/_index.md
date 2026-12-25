@@ -13,7 +13,7 @@ url: /cpp/aspose.page.eps.device/pdfcanvas/set_paint/
 
 
 ```cpp
-void Aspose::Page::EPS::Device::PdfCanvas::set_Paint(System::SharedPtr<System::Drawing::Brush> value)
+void Aspose::Page::EPS::Device::PdfCanvas::set_Paint(const System::SharedPtr<System::Drawing::Brush> &value)
 ```
 
 ## See Also

@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.xpsmodel/xpsglyphs/set_unicodestring/
 Returns/sets the string of text rendered by the Glyphs element. The text is specified as Unicode code points.
 
 ```cpp
-void Aspose::Page::XPS::XpsModel::XpsGlyphs::set_UnicodeString(System::String value)
+void Aspose::Page::XPS::XpsModel::XpsGlyphs::set_UnicodeString(const System::String &value)
 ```
 
 ## See Also

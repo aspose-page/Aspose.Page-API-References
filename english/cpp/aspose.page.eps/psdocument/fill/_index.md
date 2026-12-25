@@ -13,13 +13,13 @@ url: /cpp/aspose.page.eps/psdocument/fill/
 Fill an arbitrary path.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::Fill(System::SharedPtr<System::Drawing::Drawing2D::GraphicsPath> shape)
+void Aspose::Page::EPS::PsDocument::Fill(const System::SharedPtr<System::Drawing::Drawing2D::GraphicsPath> &shape)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| shape | System::SharedPtr\<System::Drawing::Drawing2D::GraphicsPath\> | The path to fill. |
+| shape | const System::SharedPtr\<System::Drawing::Drawing2D::GraphicsPath\>\& | The path to fill. |
 
 ## See Also
 

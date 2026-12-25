@@ -23,7 +23,7 @@ class PageSourceColorProfileEmbedded : public Aspose::Page::XPS::XpsMetadata::St
 
 | Method | Description |
 | --- | --- |
-| [PageSourceColorProfileEmbedded](./pagesourcecolorprofileembedded/)(System::String) | Creates a new instance. |
+| [PageSourceColorProfileEmbedded](./pagesourcecolorprofileembedded/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [StringParameterInit](../stringparameterinit/)

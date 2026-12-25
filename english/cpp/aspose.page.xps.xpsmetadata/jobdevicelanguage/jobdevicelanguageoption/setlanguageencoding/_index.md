@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/jobdevicelanguage/jobdevicelanguageoption/
 Sets the **LanguageEncoding** scored property value.
 
 ```cpp
-System::SharedPtr<JobDeviceLanguage::JobDeviceLanguageOption> Aspose::Page::XPS::XpsMetadata::JobDeviceLanguage::JobDeviceLanguageOption::SetLanguageEncoding(System::String languageEncoding)
+System::SharedPtr<JobDeviceLanguage::JobDeviceLanguageOption> Aspose::Page::XPS::XpsMetadata::JobDeviceLanguage::JobDeviceLanguageOption::SetLanguageEncoding(const System::String &languageEncoding)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| languageEncoding | System::String | The  scored property value. |
+| languageEncoding | const System::String\& | The  scored property value. |
 
 ### ReturnValue
 

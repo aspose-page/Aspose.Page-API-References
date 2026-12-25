@@ -13,7 +13,7 @@ url: /cpp/aspose.page.eps.xmp/xmpmetadata/get_syncroot/
 Gets collection synchronization object.
 
 ```cpp
-System::SharedPtr<System::Object> Aspose::Page::EPS::XMP::XmpMetadata::get_SyncRoot() const
+System::SharedPtr<System::Object> Aspose::Page::EPS::XMP::XmpMetadata::get_SyncRoot()
 ```
 
 ## See Also

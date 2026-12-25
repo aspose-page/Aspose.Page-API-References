@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.presentation.xps/tiffdatareader/istiff/
 Documentation for the format is in Aspose.Words\Doc.
 
 ```cpp
-static bool Aspose::Page::XPS::Presentation::Xps::TiffDataReader::IsTiff(System::ArrayPtr<uint8_t> data)
+static bool Aspose::Page::XPS::Presentation::Xps::TiffDataReader::IsTiff(const System::ArrayPtr<uint8_t> &data)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| data | System::ArrayPtr\<uint8_t\> | The file data. |
+| data | const System::ArrayPtr\<uint8_t\>\& | The file data. |
 
 ### ReturnValue
 

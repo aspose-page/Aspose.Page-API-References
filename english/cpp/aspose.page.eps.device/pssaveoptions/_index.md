@@ -31,8 +31,8 @@ class PsSaveOptions : public Aspose::Page::SaveOptions
 | [PsSaveOptions](./pssaveoptions/)(bool) | Initializes a new instance of the [PsSaveOptions](./) class with default values for flag [Debug](../) (false). |
 | [set_BackgroundColor](./set_backgroundcolor/)(System::Nullable\<System::Drawing::Color\>) | The background color. |
 | [set_EmbedFonts](./set_embedfonts/)(bool) | Indicates whether to embed used fonts in PS document. |
-| [set_EmbedFontsAs](./set_embedfontsas/)(System::String) | A type of font in which to embed fonts in PS document. |
-| [set_Margins](./set_margins/)(System::SharedPtr\<Aspose::Page::Margins\>) | The margins of the page. |
+| [set_EmbedFontsAs](./set_embedfontsas/)(const System::String\&) | A type of font in which to embed fonts in PS document. |
+| [set_Margins](./set_margins/)(const System::SharedPtr\<Aspose::Page::Margins\>\&) | The margins of the page. |
 | [set_PageSize](./set_pagesize/)(Aspose::Page::Drawing::Size) | The size of the page. |
 | [set_SaveFormat](./set_saveformat/)(PsSaveFormat) | The save format of resulting file. |
 | [set_Transparent](./set_transparent/)(bool) | Indicates if background is transparent. |

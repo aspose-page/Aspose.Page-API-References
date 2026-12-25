@@ -13,18 +13,17 @@ url: /cpp/aspose.page.font/drfont/replace/
 Replace font content.
 
 ```cpp
-void Aspose::Page::Font::DrFont::Replace(System::SharedPtr<DrFont> font)
+void Aspose::Page::Font::DrFont::Replace(const System::SharedPtr<DrFont> &font)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| font | System::SharedPtr\<DrFont\> | The source font. |
+| font | const System::SharedPtr\<DrFont\>\& | The source font. |
 
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DrFont](../)
 * Class [DrFont](../)
 * Namespace [Aspose::Page::Font](../../)
 * Library [Aspose.Page for C++](../../../)

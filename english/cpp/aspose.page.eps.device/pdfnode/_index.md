@@ -22,7 +22,7 @@ class PdfNode : public System::Object
 | --- | --- |
 | [get_Parent](./get_parent/)() const |  |
 | [PdfNode](./pdfnode/)(PdfNodeType) |  |
-| [set_Parent](./set_parent/)(System::SharedPtr\<PdfNode\>) |  |
+| [set_Parent](./set_parent/)(const System::SharedPtr\<PdfNode\>\&) |  |
 ## See Also
 
 * Class [Object](../../system/object/)

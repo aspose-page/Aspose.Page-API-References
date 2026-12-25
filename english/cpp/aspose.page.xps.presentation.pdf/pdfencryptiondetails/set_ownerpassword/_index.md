@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.presentation.pdf/pdfencryptiondetails/set_ownerpasswor
 Sets the Owner password.
 
 ```cpp
-void Aspose::Page::XPS::Presentation::Pdf::PdfEncryptionDetails::set_OwnerPassword(System::String value)
+void Aspose::Page::XPS::Presentation::Pdf::PdfEncryptionDetails::set_OwnerPassword(const System::String &value)
 ```
 
 ## Remarks

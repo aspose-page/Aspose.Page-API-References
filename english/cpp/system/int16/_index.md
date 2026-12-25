@@ -4,7 +4,7 @@ linktitle: Int16
 second_title: Aspose.Page for C++
 description: 'System::Int16 class. Contains methods to work with the 16-bit integer in C++.'
 type: docs
-weight: 4000
+weight: 4400
 url: /cpp/system/int16/
 ---
 ## Int16 class

@@ -4,7 +4,7 @@ linktitle: ThreadStart
 second_title: Aspose.Page for C++
 description: 'System::Threading::ThreadStart typedef. Thread function with no parameters in C++.'
 type: docs
-weight: 2300
+weight: 2600
 url: /cpp/system.threading/threadstart/
 ---
 ## ThreadStart typedef
@@ -13,7 +13,7 @@ url: /cpp/system.threading/threadstart/
 [Thread](../thread/) function with no parameters.
 
 ```cpp
-using System::Threading::ThreadStart =  System::MulticastDelegate<void()>
+using System::Threading::ThreadStart = System::MulticastDelegate<void()>
 ```
 
 ## See Also

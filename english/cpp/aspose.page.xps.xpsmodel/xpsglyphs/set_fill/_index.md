@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.xpsmodel/xpsglyphs/set_fill/
 Returns/sets the brush used to fill the shape of the rendered glyphs.
 
 ```cpp
-void Aspose::Page::XPS::XpsModel::XpsGlyphs::set_Fill(System::SharedPtr<XpsBrush> value)
+void Aspose::Page::XPS::XpsModel::XpsGlyphs::set_Fill(const System::SharedPtr<XpsBrush> &value)
 ```
 
 ## See Also
