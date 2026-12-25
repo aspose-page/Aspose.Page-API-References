@@ -2,6 +2,8 @@
 title: Aspose.Page Product family
 additionalTitle: Aspose API References
 type: docs
+layout: family
+family: page
 weight: 10
 description: "Aspose.Page is easy-to-use APIs for developing converters, viewers, and processing self-hosted and cloud applications for popular Page formats XPS, PS, and EPS."
 url: /productfamily/home/
