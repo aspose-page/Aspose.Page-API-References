@@ -35,7 +35,7 @@ class PdfSaveOptions : public Aspose::Page::SaveOptions,
 | [get_TextCompression](./get_textcompression/)() const | Specifies at which level in the document outline to display [ApsBookmark](../) objects. 0 - not displayed. 1 at first level and so on. Default is 0. |
 | [PdfSaveOptions](./pdfsaveoptions/)() | Creates new instance of options. |
 | [set_BatchSize](./set_batchsize/)(int32_t) override | Specifies the size of a portion of pages to pass from node to node. |
-| [set_EncryptionDetails](./set_encryptiondetails/)(System::SharedPtr\<PdfEncryptionDetails\>) | Sets a encryption details. If not set, then no encryption will be performed. |
+| [set_EncryptionDetails](./set_encryptiondetails/)(const System::SharedPtr\<PdfEncryptionDetails\>\&) | Sets a encryption details. If not set, then no encryption will be performed. |
 | [set_ImageCompression](./set_imagecompression/)(PdfImageCompression) | Specifies compression type to be used for all images in the document. Default is [PdfImageCompression::Auto](../pdfimagecompression/). |
 | [set_OutlineTreeExpansionLevel](./set_outlinetreeexpansionlevel/)(int32_t) | Specifies up to what level the document outline should be expanded when the PDF file is opened in a viewer. 1 - only the first level outline items are shown, 2 - only the first and second level outline items are shown, and so on. Default is 1. |
 | [set_OutlineTreeHeight](./set_outlinetreeheight/)(int32_t) | Specifies the height of the document outline tree to save. 0 - the outline tree will not be converted, 1 - only the first level outline items will be converted, ans so on. Default is 10. |

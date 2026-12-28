@@ -10,7 +10,7 @@ url: /cpp/aspose.page.eps.device/pdfdevice/transform/
 ## PdfDevice::Transform method
 
 
-Transforms the current transformation matrix. Calls writeTransform(Transform)
+Transforms the current transformation matrix. Calls writeTransform(Transform).
 
 ```cpp
 void Aspose::Page::EPS::Device::PdfDevice::Transform(System::SharedPtr<System::Drawing::Drawing2D::Matrix> transform) override

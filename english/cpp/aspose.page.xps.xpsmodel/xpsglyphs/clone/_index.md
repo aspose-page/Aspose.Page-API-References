@@ -25,6 +25,5 @@ Clone of this glyphs.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XpsGlyphs](../)
-* Class [XpsGlyphs](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

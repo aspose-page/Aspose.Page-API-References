@@ -7,20 +7,20 @@ type: docs
 weight: 1700
 url: /cpp/aspose.page.eps/psdocument/drawpolyline/
 ---
-## PsDocument::DrawPolyline(System::ArrayPtr\<double\>, System::ArrayPtr\<double\>, int32_t) method
+## PsDocument::DrawPolyline(const System::ArrayPtr\<double\>\&, const System::ArrayPtr\<double\>\&, int32_t) method
 
 
 Draws a polyline.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::DrawPolyline(System::ArrayPtr<double> xPoints, System::ArrayPtr<double> yPoints, int32_t nPoints)
+void Aspose::Page::EPS::PsDocument::DrawPolyline(const System::ArrayPtr<double> &xPoints, const System::ArrayPtr<double> &yPoints, int32_t nPoints)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| xPoints | System::ArrayPtr\<double\> | X coordinates of points. |
-| yPoints | System::ArrayPtr\<double\> | Y coordinate of points. |
+| xPoints | const System::ArrayPtr\<double\>\& | X coordinates of points. |
+| yPoints | const System::ArrayPtr\<double\>\& | Y coordinate of points. |
 | nPoints | int32_t | The number of points. |
 
 ## See Also
@@ -29,20 +29,20 @@ void Aspose::Page::EPS::PsDocument::DrawPolyline(System::ArrayPtr<double> xPoint
 * Class [PsDocument](../)
 * Namespace [Aspose::Page::EPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## PsDocument::DrawPolyline(System::ArrayPtr\<int32_t\>, System::ArrayPtr\<int32_t\>, int32_t) method
+## PsDocument::DrawPolyline(const System::ArrayPtr\<int32_t\>\&, const System::ArrayPtr\<int32_t\>\&, int32_t) method
 
 
 Draws a polyline.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::DrawPolyline(System::ArrayPtr<int32_t> xPoints, System::ArrayPtr<int32_t> yPoints, int32_t nPoints)
+void Aspose::Page::EPS::PsDocument::DrawPolyline(const System::ArrayPtr<int32_t> &xPoints, const System::ArrayPtr<int32_t> &yPoints, int32_t nPoints)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| xPoints | System::ArrayPtr\<int32_t\> | X coordinates of points. |
-| yPoints | System::ArrayPtr\<int32_t\> | Y coordinate of points. |
+| xPoints | const System::ArrayPtr\<int32_t\>\& | X coordinates of points. |
+| yPoints | const System::ArrayPtr\<int32_t\>\& | Y coordinate of points. |
 | nPoints | int32_t | The number of points. |
 
 ## See Also

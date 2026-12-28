@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/jobdevicelanguage/jobdevicelanguageoption/
 Sets the **LanguageLevel** scored property value.
 
 ```cpp
-System::SharedPtr<JobDeviceLanguage::JobDeviceLanguageOption> Aspose::Page::XPS::XpsMetadata::JobDeviceLanguage::JobDeviceLanguageOption::SetLanguageLevel(System::String languageLevel)
+System::SharedPtr<JobDeviceLanguage::JobDeviceLanguageOption> Aspose::Page::XPS::XpsMetadata::JobDeviceLanguage::JobDeviceLanguageOption::SetLanguageLevel(const System::String &languageLevel)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| languageLevel | System::String | The  scored property value. |
+| languageLevel | const System::String\& | The  scored property value. |
 
 ### ReturnValue
 

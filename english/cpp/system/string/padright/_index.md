@@ -4,7 +4,7 @@ linktitle: PadRight
 second_title: Aspose.Page for C++
 description: 'System::String::PadRight method. Adds padding on the right of original string in C++.'
 type: docs
-weight: 3600
+weight: 3700
 url: /cpp/system/string/padright/
 ---
 ## String::PadRight method
@@ -28,7 +28,6 @@ String System::String::PadRight(int totalWidth, char_t c=u' ') const
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)

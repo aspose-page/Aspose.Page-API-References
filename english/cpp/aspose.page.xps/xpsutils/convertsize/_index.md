@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps/xpsutils/convertsize/
 Convert size.
 
 ```cpp
-static System::Drawing::SizeF Aspose::Page::XPS::XpsUtils::ConvertSize(System::String value)
+static System::Drawing::SizeF Aspose::Page::XPS::XpsUtils::ConvertSize(const System::String &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::String | The string representation of size |
+| value | const System::String\& | The string representation of size |
 
 ### ReturnValue
 

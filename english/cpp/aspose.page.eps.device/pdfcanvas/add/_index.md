@@ -13,13 +13,12 @@ url: /cpp/aspose.page.eps.device/pdfcanvas/add/
 
 
 ```cpp
-void Aspose::Page::EPS::Device::PdfCanvas::Add(System::SharedPtr<PdfNode> node)
+void Aspose::Page::EPS::Device::PdfCanvas::Add(const System::SharedPtr<PdfNode> &node)
 ```
 
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [PdfNode](../../pdfnode/)
 * Class [PdfCanvas](../)
 * Namespace [Aspose::Page::EPS::Device](../../)
 * Library [Aspose.Page for C++](../../../)

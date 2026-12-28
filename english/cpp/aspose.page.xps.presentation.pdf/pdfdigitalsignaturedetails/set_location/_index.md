@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.presentation.pdf/pdfdigitalsignaturedetails/set_locati
 Location of signing.
 
 ```cpp
-void Aspose::Page::XPS::Presentation::Pdf::PdfDigitalSignatureDetails::set_Location(System::String value)
+void Aspose::Page::XPS::Presentation::Pdf::PdfDigitalSignatureDetails::set_Location(const System::String &value)
 ```
 
 ## Remarks

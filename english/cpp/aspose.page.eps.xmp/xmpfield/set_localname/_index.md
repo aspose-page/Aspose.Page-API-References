@@ -13,7 +13,7 @@ url: /cpp/aspose.page.eps.xmp/xmpfield/set_localname/
 Sets the name of the local.
 
 ```cpp
-void Aspose::Page::EPS::XMP::XmpField::set_LocalName(System::String value)
+void Aspose::Page::EPS::XMP::XmpField::set_LocalName(const System::String &value)
 ```
 
 ## Remarks

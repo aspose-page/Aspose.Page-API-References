@@ -4,7 +4,7 @@ linktitle: get_CurrentId
 second_title: Aspose.Page for C++
 description: 'How to use get_CurrentId method of System::Threading::Tasks::Task class in C++.'
 type: docs
-weight: 2500
+weight: 2800
 url: /cpp/system.threading.tasks/task/get_currentid/
 ---
 ## Task::get_CurrentId method

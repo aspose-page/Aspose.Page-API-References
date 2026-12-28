@@ -4,7 +4,7 @@ linktitle: String
 second_title: Aspose.Page for C++
 description: 'System::String class. String class used across the library. Is a substitute for C# System.String when translating code. For optimization reasons, isn''t considered an Object subclass. This type should be allocated on stack and passed to functions by value or by reference. Never use System::SmartPtr class to manage objects of this type in C++.'
 type: docs
-weight: 5800
+weight: 6700
 url: /cpp/system/string/
 ---
 ## String class
@@ -101,7 +101,9 @@ class String
 | [LastIndexOfAny](./lastindexofany/)(const ArrayPtr\<char_t\>\&) const | Looks for any of passed characters through whole string backwardly. Compares last string character to all characters in anyOf, then compares previous one and so on. Returns index of the first match found. |
 | [LastIndexOfAny](./lastindexofany/)(const ArrayPtr\<char_t\>\&, int32_t) const | Looks for any of passed characters through substring backwardly. Compares last string character to all characters in anyOf, then compares previous one and so on. Returns index of the first match found. |
 | [LastIndexOfAny](./lastindexofany/)(const ArrayPtr\<char_t\>\&, int32_t, int32_t) const | Looks for any of passed characters through substring backwardly. Compares last string character to all characters in anyOf, then compares previous one and so on. Returns index of the first match found. |
+| [Normalize](./normalize/)() const | Normalizes unicode string using normalization form Unicode C. |
 | [Normalize](./normalize/)(System::Text::NormalizationForm) const | Normalizes unicode string using normalization form specified. |
+| [operator ReadOnlySpan< char16_t >](./operatorreadonlyspan_char16_t_/)() const | Converts string to read only span. |
 | [operator!=](./operator!=/)(const String\&) const | Non-equality comparison operator. |
 | [operator!=](./operator!=/)(std::nullptr_t) const | Checks if string is not null. Applies same logic as [IsNull()](./isnull/) call. |
 | [operator+](./operator+/)(const String\&) const | [String](./) concatenation operator. |
@@ -111,8 +113,8 @@ class String
 | [operator+](./operator+/)(uint32_t) const | Adds unsigned integer value string representation to the end of the string. |
 | [operator+](./operator+/)(double) const | Adds floating point value string representation to the end of the string. |
 | [operator+](./operator+/)(int64_t) const | Adds integer value string representation to the end of the string. |
-| [operator+](./operator+/)(const T\&) const | Adds reference type object string representation to the end of the string. |
-| [operator+](./operator+/)(const T\&) const | Adds reference type object string representation to the end of the string. |
+| [operator+](./operator+/)(const T\&) const | Adds value type object string representation to the end of the string. |
+| [operator+](./operator+/)(const T\&) const | Adds value type object string representation to the end of the string. |
 | [operator+](./operator+/)(T) const | Adds boolean value string representation to the end of the string. |
 | [operator+=](./operator+=/)(char_t) | Concatenation assignment operator. |
 | [operator+=](./operator+=/)(const String\&) | Concatenation assignment operator. |
@@ -159,6 +161,7 @@ class String
 | explicit [String](./string/)(T\&, typename std::enable_if\<IsStringLiteral\<T, char\>::value\>::type *) | Constructs string based on string literal. Considers literal a null-terminated string in UTF8, calculates target string length based on literal size. |
 | explicit [String](./string/)(const T\&, typename std::enable_if\<IsStringPointer\<T, char\>::value\>::type *) | Constructs string based on character string pointer. Treats pointed string as null-terminated in UTF8, calculates target string length based on null character. |
 | [String](./string/)(const char16_t *, int) | Constructs string from character string pointer and explicit length. |
+| [String](./string/)(const ReadOnlySpan\<char16_t\>\&) | Initializes a new instance of the [System.String](./) class to the Unicode characters indicated in the specified read-only span. |
 | [String](./string/)(const char *, int) | Constructs string from character string pointer and explicit length. |
 | [String](./string/)(const char16_t *, int, int) | Constructs string from character string pointer from starting position using length. |
 | explicit [String](./string/)(const char16_t, int) | Fill constructor. |

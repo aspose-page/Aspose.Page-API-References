@@ -7,20 +7,20 @@ type: docs
 weight: 5800
 url: /cpp/aspose.page.xps/xpsdocument/saveasps/
 ---
-## XpsDocument::SaveAsPs(System::SharedPtr\<System::IO::Stream\>, System::SharedPtr\<EPS::Device::PsSaveOptions\>) method
+## XpsDocument::SaveAsPs(const System::SharedPtr\<System::IO::Stream\>\&, const System::SharedPtr\<EPS::Device::PsSaveOptions\>\&) method
 
 
 Saves the document in PS format.
 
 ```cpp
-void Aspose::Page::XPS::XpsDocument::SaveAsPs(System::SharedPtr<System::IO::Stream> stream, System::SharedPtr<EPS::Device::PsSaveOptions> options)
+void Aspose::Page::XPS::XpsDocument::SaveAsPs(const System::SharedPtr<System::IO::Stream> &stream, const System::SharedPtr<EPS::Device::PsSaveOptions> &options)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | System::SharedPtr\<System::IO::Stream\> | The stream to write the output PS file to. |
-| options | System::SharedPtr\<EPS::Device::PsSaveOptions\> | Options for saving the document in PS format. |
+| stream | const System::SharedPtr\<System::IO::Stream\>\& | The stream to write the output PS file to. |
+| options | const System::SharedPtr\<EPS::Device::PsSaveOptions\>\& | Options for saving the document in PS format. |
 
 ## See Also
 
@@ -30,20 +30,20 @@ void Aspose::Page::XPS::XpsDocument::SaveAsPs(System::SharedPtr<System::IO::Stre
 * Class [XpsDocument](../)
 * Namespace [Aspose::Page::XPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## XpsDocument::SaveAsPs(System::String, System::SharedPtr\<EPS::Device::PsSaveOptions\>) method
+## XpsDocument::SaveAsPs(const System::String\&, const System::SharedPtr\<EPS::Device::PsSaveOptions\>\&) method
 
 
 Saves the document in PS format.
 
 ```cpp
-void Aspose::Page::XPS::XpsDocument::SaveAsPs(System::String outPsFilePath, System::SharedPtr<EPS::Device::PsSaveOptions> options)
+void Aspose::Page::XPS::XpsDocument::SaveAsPs(const System::String &outPsFilePath, const System::SharedPtr<EPS::Device::PsSaveOptions> &options)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| outPsFilePath | System::String | An output PS file path. |
-| options | System::SharedPtr\<EPS::Device::PsSaveOptions\> | Options for saving the document in PS format. |
+| outPsFilePath | const System::String\& | An output PS file path. |
+| options | const System::SharedPtr\<EPS::Device::PsSaveOptions\>\& | Options for saving the document in PS format. |
 
 ## See Also
 

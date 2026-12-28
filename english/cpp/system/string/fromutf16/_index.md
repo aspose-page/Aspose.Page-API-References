@@ -4,7 +4,7 @@ linktitle: FromUtf16
 second_title: Aspose.Page for C++
 description: 'System::String::FromUtf16 method. Creates String from utf16 string in C++.'
 type: docs
-weight: 6800
+weight: 6900
 url: /cpp/system/string/fromutf16/
 ---
 ## String::FromUtf16 method
@@ -27,7 +27,6 @@ static String System::String::FromUtf16(const std::u16string &u16str)
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)

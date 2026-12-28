@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.xpsmodel/xpselement/virtualized_iterator/
 Virtualized type.
 
 ```cpp
-using Aspose::Page::XPS::XpsModel::XpsElement::virtualized_iterator =  typename iterator_holder_type::virtualized_iterator
+using Aspose::Page::XPS::XpsModel::XpsElement::virtualized_iterator = typename iterator_holder_type::virtualized_iterator
 ```
 
 ## See Also

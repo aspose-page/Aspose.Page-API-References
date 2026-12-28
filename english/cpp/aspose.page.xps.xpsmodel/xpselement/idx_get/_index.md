@@ -28,7 +28,6 @@ Child element at *i*  position.
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XpsContentElement](../../xpscontentelement/)
 * Class [XpsElement](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

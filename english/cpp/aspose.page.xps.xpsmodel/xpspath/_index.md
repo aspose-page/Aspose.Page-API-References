@@ -32,10 +32,10 @@ class XpsPath : public Aspose::Page::XPS::XpsModel::XpsContentElement
 | [get_StrokeMiterLimit](./get_strokemiterlimit/)() const | Returns/sets the ratio between the maximum miter length and half of the stroke thickness. This value is significant only if the **StrokeLineJoin** attribute specifies **Miter**. |
 | [get_StrokeStartLineCap](./get_strokestartlinecap/)() const | Returns/sets the value defining the shape of the beginning of the first dash in a stroke. |
 | [get_StrokeThickness](./get_strokethickness/)() const | Returns/sets the thickness of a stroke, in units of the effective coordinate space (includes the path's render transform). The stroke is drawn on top of the boundary of the geometry specified by the Path element’s Data property. Half of the StrokeThickness extends outside of the geometry specified by the Data property and the other half extends inside of the geometry. |
-| [set_Data](./set_data/)(System::SharedPtr\<XpsPathGeometry\>) | Returns/sets the geometry of the path. |
-| [set_Fill](./set_fill/)(System::SharedPtr\<XpsBrush\>) | Returns/sets the brush used to paint the geometry specified by the Data property of the path. |
-| [set_Stroke](./set_stroke/)(System::SharedPtr\<XpsBrush\>) | Returns/sets the brush used to draw the stroke. |
-| [set_StrokeDashArray](./set_strokedasharray/)(System::ArrayPtr\<float\>) | Returns/sets the array specifying the length of dashes and gaps of the outline stroke. |
+| [set_Data](./set_data/)(const System::SharedPtr\<XpsPathGeometry\>\&) | Returns/sets the geometry of the path. |
+| [set_Fill](./set_fill/)(const System::SharedPtr\<XpsBrush\>\&) | Returns/sets the brush used to paint the geometry specified by the Data property of the path. |
+| [set_Stroke](./set_stroke/)(const System::SharedPtr\<XpsBrush\>\&) | Returns/sets the brush used to draw the stroke. |
+| [set_StrokeDashArray](./set_strokedasharray/)(const System::ArrayPtr\<float\>\&) | Returns/sets the array specifying the length of dashes and gaps of the outline stroke. |
 | [set_StrokeDashCap](./set_strokedashcap/)(XpsDashCap) | Returns/sets the value specifying how the ends of each dash are drawn. |
 | [set_StrokeDashOffset](./set_strokedashoffset/)(float) | Returns/sets the start point for repeating the dash array pattern. If this value is omitted, the dash array aligns with the origin of the stroke. |
 | [set_StrokeEndLineCap](./set_strokeendlinecap/)(XpsLineCap) | Returns/sets the value defining the shape of the end of the last dash in a stroke. |

@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.presentation.pdf/pdfdigitalsignaturedetails/set_certif
 Certificate to sign with.
 
 ```cpp
-void Aspose::Page::XPS::Presentation::Pdf::PdfDigitalSignatureDetails::set_Certificate(System::SharedPtr<System::Security::Cryptography::X509Certificates::X509Certificate2> value)
+void Aspose::Page::XPS::Presentation::Pdf::PdfDigitalSignatureDetails::set_Certificate(const System::SharedPtr<System::Security::Cryptography::X509Certificates::X509Certificate2> &value)
 ```
 
 ## Remarks

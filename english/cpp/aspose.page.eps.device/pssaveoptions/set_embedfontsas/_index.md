@@ -13,7 +13,7 @@ url: /cpp/aspose.page.eps.device/pssaveoptions/set_embedfontsas/
 A type of font in which to embed fonts in PS document.
 
 ```cpp
-void Aspose::Page::EPS::Device::PsSaveOptions::set_EmbedFontsAs(System::String value)
+void Aspose::Page::EPS::Device::PsSaveOptions::set_EmbedFontsAs(const System::String &value)
 ```
 
 ## See Also

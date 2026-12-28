@@ -7,19 +7,19 @@ type: docs
 weight: 2400
 url: /cpp/aspose.page.font/drfont/gettextwidthpoints/
 ---
-## DrFont::GetTextWidthPoints(System::String) method
+## DrFont::GetTextWidthPoints(const System::String\&) method
 
 
 Gets the text width points.
 
 ```cpp
-float Aspose::Page::Font::DrFont::GetTextWidthPoints(System::String text)
+float Aspose::Page::Font::DrFont::GetTextWidthPoints(const System::String &text)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| text | System::String | The text to calculate. |
+| text | const System::String\& | The text to calculate. |
 
 ### ReturnValue
 
@@ -31,19 +31,19 @@ Returns width
 * Class [DrFont](../)
 * Namespace [Aspose::Page::Font](../../)
 * Library [Aspose.Page for C++](../../../)
-## DrFont::GetTextWidthPoints(System::String, int32_t, int32_t) method
+## DrFont::GetTextWidthPoints(const System::String\&, int32_t, int32_t) method
 
 
 Gets the text width points.
 
 ```cpp
-float Aspose::Page::Font::DrFont::GetTextWidthPoints(System::String text, int32_t startIndex, int32_t charCount)
+float Aspose::Page::Font::DrFont::GetTextWidthPoints(const System::String &text, int32_t startIndex, int32_t charCount)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| text | System::String | The text to calculate. |
+| text | const System::String\& | The text to calculate. |
 | startIndex | int32_t | The start index. |
 | charCount | int32_t | The char count. |
 

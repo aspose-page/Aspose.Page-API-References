@@ -13,7 +13,7 @@ url: /cpp/aspose.page.eps/binaryheader/write/
 
 
 ```cpp
-void Aspose::Page::EPS::BinaryHeader::Write(System::SharedPtr<System::IO::Stream> stream)
+void Aspose::Page::EPS::BinaryHeader::Write(const System::SharedPtr<System::IO::Stream> &stream)
 ```
 
 ## See Also

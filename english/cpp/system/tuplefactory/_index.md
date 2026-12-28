@@ -4,7 +4,7 @@ linktitle: TupleFactory
 second_title: Aspose.Page for C++
 description: 'System::TupleFactory class. Provides static methods for creating tuple objects in C++.'
 type: docs
-weight: 6500
+weight: 7400
 url: /cpp/system/tuplefactory/
 ---
 ## TupleFactory class

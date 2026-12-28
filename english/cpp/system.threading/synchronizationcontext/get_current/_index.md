@@ -4,7 +4,7 @@ linktitle: get_Current
 second_title: Aspose.Page for C++
 description: 'System::Threading::SynchronizationContext::get_Current method. Gets the synchronization context for the current thread in C++.'
 type: docs
-weight: 200
+weight: 400
 url: /cpp/system.threading/synchronizationcontext/get_current/
 ---
 ## SynchronizationContext::get_Current method
@@ -29,7 +29,6 @@ Returns null if no synchronization context has been set for the current thread.
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SynchronizationContext](../)
 * Class [SynchronizationContext](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Page for C++](../../../)

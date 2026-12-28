@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/pagesourcecolorprofileembedded/pagesourcec
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::PageSourceColorProfileEmbedded::PageSourceColorProfileEmbedded(System::String value)
+Aspose::Page::XPS::XpsMetadata::PageSourceColorProfileEmbedded::PageSourceColorProfileEmbedded(const System::String &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::String | The parameter value. |
+| value | const System::String\& | The parameter value. |
 
 ## See Also
 

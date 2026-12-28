@@ -4,7 +4,7 @@ linktitle: Equals< double, double >
 second_title: Aspose.Page for C++
 description: 'System::Equals< double, double > method. Specialization for double-precision floating point values in C++.'
 type: docs
-weight: 18300
+weight: 19900
 url: /cpp/system/equals_double,double_/
 ---
 ## System::Equals< double, double > method

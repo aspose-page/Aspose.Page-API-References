@@ -26,12 +26,12 @@ class XpsGlyphMapping : public System::Object
 | [get_UOffset](./get_uoffset/)() const |  |
 | [get_VOffset](./get_voffset/)() const |  |
 | [ToString](./tostring/)() const override | Analog of C# Object.ToString() method. Enables converting custom objects to string. |
-| [XpsGlyphMapping](./xpsglyphmapping/)(System::SharedPtr\<XpsGlyphsClusterMap\>, float, float, float) |  |
+| [XpsGlyphMapping](./xpsglyphmapping/)(const System::SharedPtr\<XpsGlyphsClusterMap\>\&, float, float, float) |  |
 | [XpsGlyphMapping](./xpsglyphmapping/)(float, float, float) |  |
 | [XpsGlyphMapping](./xpsglyphmapping/)(float, float) |  |
 | [XpsGlyphMapping](./xpsglyphmapping/)(float) |  |
-| [XpsGlyphMapping](./xpsglyphmapping/)(System::SharedPtr\<XpsGlyphsClusterMap\>, float) |  |
-| [XpsGlyphMapping](./xpsglyphmapping/)(System::SharedPtr\<XpsGlyphsClusterMap\>) |  |
+| [XpsGlyphMapping](./xpsglyphmapping/)(const System::SharedPtr\<XpsGlyphsClusterMap\>\&, float) |  |
+| [XpsGlyphMapping](./xpsglyphmapping/)(const System::SharedPtr\<XpsGlyphsClusterMap\>\&) |  |
 ## Fields
 
 | Field | Description |

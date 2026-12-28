@@ -19,6 +19,5 @@ System::IO::STDIOStreamWrapperBase<T, typename>::STDIOStreamWrapperBase(const ST
 ## See Also
 
 * Class [STDIOStreamWrapperBase](../)
-* Class [STDIOStreamWrapperBase](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Page for C++](../../../)

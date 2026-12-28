@@ -23,8 +23,8 @@ class PageMediaSizeOption : public Aspose::Page::XPS::XpsMetadata::Option,
 | --- | --- |
 | [Add](./add/)(const System::ArrayPtr\<System::SharedPtr\<PageMediaSize::IPageMediaSizeOptionItem\>\>\&) | Adds items to the options. |
 | [Clone](./clone/)() | Clones this option instance. The shortcut to the cloneing constructor. |
-| [PageMediaSizeOption](./pagemediasizeoption/)(System::String, const System::ArrayPtr\<System::SharedPtr\<PageMediaSize::IPageMediaSizeOptionItem\>\>\&) | Creates a new instance. |
-| [PageMediaSizeOption](./pagemediasizeoption/)(System::SharedPtr\<PageMediaSize::PageMediaSizeOption\>) | Clones this option instance. |
+| [PageMediaSizeOption](./pagemediasizeoption/)(const System::String\&, const System::ArrayPtr\<System::SharedPtr\<PageMediaSize::IPageMediaSizeOptionItem\>\>\&) | Creates a new instance. |
+| [PageMediaSizeOption](./pagemediasizeoption/)(const System::SharedPtr\<PageMediaSize::PageMediaSizeOption\>\&) | Clones this option instance. |
 | [SetMediaSizeHeight](./setmediasizeheight/)(int32_t) | Adds the **MediaSizeWidth** scored property value. |
 | [SetMediaSizeWidth](./setmediasizewidth/)(int32_t) | Adds the **MediaSizeWidth** scored property value. |
 ## Fields

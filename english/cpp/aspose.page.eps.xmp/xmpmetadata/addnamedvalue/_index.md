@@ -13,15 +13,15 @@ url: /cpp/aspose.page.eps.xmp/xmpmetadata/addnamedvalue/
 Adds named value into a structure.
 
 ```cpp
-void Aspose::Page::EPS::XMP::XmpMetadata::AddNamedValue(System::String structureKey, System::String valueKey, System::SharedPtr<XmpValue> value)
+void Aspose::Page::EPS::XMP::XmpMetadata::AddNamedValue(const System::String &structureKey, const System::String &valueKey, const System::SharedPtr<XmpValue> &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| structureKey | System::String | Key of the structure to search in the dictionary. |
-| valueKey | System::String | Name of the value to add into the struture. |
-| value | System::SharedPtr\<XmpValue\> | Value to add into the struture. |
+| structureKey | const System::String\& | Key of the structure to search in the dictionary. |
+| valueKey | const System::String\& | Name of the value to add into the struture. |
+| value | const System::SharedPtr\<XmpValue\>\& | Value to add into the struture. |
 
 ## See Also
 

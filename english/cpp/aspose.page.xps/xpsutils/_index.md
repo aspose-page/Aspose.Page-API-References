@@ -20,9 +20,9 @@ class XpsUtils : public System::Object
 
 | Method | Description |
 | --- | --- |
-| static [ConvertBox](./convertbox/)(System::String) | Convert rectangular box. |
-| static [ConvertPoint](./convertpoint/)(System::String) | Convert point. |
-| static [ConvertSize](./convertsize/)(System::String) | Convert size. |
+| static [ConvertBox](./convertbox/)(const System::String\&) | Convert rectangular box. |
+| static [ConvertPoint](./convertpoint/)(const System::String\&) | Convert point. |
+| static [ConvertSize](./convertsize/)(const System::String\&) | Convert size. |
 | static [get_RestrictionMessage](./get_restrictionmessage/)() |  |
 ## See Also
 

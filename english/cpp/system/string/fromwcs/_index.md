@@ -4,7 +4,7 @@ linktitle: FromWCS
 second_title: Aspose.Page for C++
 description: 'System::String::FromWCS method. Creates String from widestring in C++.'
 type: docs
-weight: 7100
+weight: 7200
 url: /cpp/system/string/fromwcs/
 ---
 ## String::FromWCS method
@@ -27,7 +27,6 @@ static String System::String::FromWCS(const std::wstring &wcs)
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)

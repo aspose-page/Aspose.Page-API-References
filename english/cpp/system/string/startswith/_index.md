@@ -4,7 +4,7 @@ linktitle: StartsWith
 second_title: Aspose.Page for C++
 description: 'System::String::StartsWith method. Checks if string begins with specified substring in C++.'
 type: docs
-weight: 4400
+weight: 4500
 url: /cpp/system/string/startswith/
 ---
 ## String::StartsWith(const String\&) const method
@@ -27,7 +27,6 @@ true if string starts with specified substring, false otherwise.
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)
@@ -53,7 +52,6 @@ true if string starts with specified substring, false otherwise.
 
 ## See Also
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)
@@ -80,7 +78,6 @@ true if string starts with specified substring, false otherwise.
 
 ## See Also
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

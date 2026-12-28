@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/pagewatermarktexttext/pagewatermarktexttex
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::PageWatermarkTextText::PageWatermarkTextText(System::String value)
+Aspose::Page::XPS::XpsMetadata::PageWatermarkTextText::PageWatermarkTextText(const System::String &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::String | The parameter value. |
+| value | const System::String\& | The parameter value. |
 
 ## See Also
 

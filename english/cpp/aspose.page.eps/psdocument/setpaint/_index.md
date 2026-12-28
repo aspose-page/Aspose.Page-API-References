@@ -13,13 +13,13 @@ url: /cpp/aspose.page.eps/psdocument/setpaint/
 Sets paint in current graphics state.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::SetPaint(System::SharedPtr<System::Drawing::Brush> paint)
+void Aspose::Page::EPS::PsDocument::SetPaint(const System::SharedPtr<System::Drawing::Brush> &paint)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| paint | System::SharedPtr\<System::Drawing::Brush\> | The paint. It can be any subclass of [Brush](../) class existed in .NET platform. |
+| paint | const System::SharedPtr\<System::Drawing::Brush\>\& | The paint. It can be any subclass of [Brush](../) class existed in .NET platform. |
 
 ## See Also
 

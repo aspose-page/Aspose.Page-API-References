@@ -21,7 +21,7 @@ class ParameterInit : public Aspose::Page::XPS::XpsMetadata::PrintTicketElement,
 
 | Method | Description |
 | --- | --- |
-| [ParameterInit](./parameterinit/)(System::String, System::SharedPtr\<Aspose::Page::XPS::XpsMetadata::Value\>) | Creates a new instance. |
+| [ParameterInit](./parameterinit/)(const System::String\&, const System::SharedPtr\<Aspose::Page::XPS::XpsMetadata::Value\>\&) | Creates a new instance. |
 ## See Also
 
 * Class [PrintTicketElement](../printticketelement/)

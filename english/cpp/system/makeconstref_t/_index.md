@@ -4,7 +4,7 @@ linktitle: MakeConstRef_t
 second_title: Aspose.Page for C++
 description: 'System::MakeConstRef_t typedef. Helper type for MakeConstRef modifier in C++.'
 type: docs
-weight: 12300
+weight: 13700
 url: /cpp/system/makeconstref_t/
 ---
 ## MakeConstRef_t typedef
@@ -13,7 +13,7 @@ url: /cpp/system/makeconstref_t/
 Helper type for [MakeConstRef](../makeconstref/) modifier.
 
 ```cpp
-using System::MakeConstRef_t =  typename MakeConstRef<T>::type
+using System::MakeConstRef_t = typename MakeConstRef<T>::type
 ```
 
 ## See Also

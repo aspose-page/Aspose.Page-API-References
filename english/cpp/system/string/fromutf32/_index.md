@@ -4,7 +4,7 @@ linktitle: FromUtf32
 second_title: Aspose.Page for C++
 description: 'System::String::FromUtf32 method. Creates String from utf32 string in C++.'
 type: docs
-weight: 6900
+weight: 7000
 url: /cpp/system/string/fromutf32/
 ---
 ## String::FromUtf32 method
@@ -28,7 +28,6 @@ static String System::String::FromUtf32(const uint32_t *utf32, int32_t length)
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)

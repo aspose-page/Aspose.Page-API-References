@@ -22,7 +22,7 @@ class DocumentImpositionColor : public Aspose::Page::XPS::XpsMetadata::StringPar
 
 | Method | Description |
 | --- | --- |
-| [DocumentImpositionColor](./documentimpositioncolor/)(System::String) | Creates a new instance. |
+| [DocumentImpositionColor](./documentimpositioncolor/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [StringParameterInit](../stringparameterinit/)

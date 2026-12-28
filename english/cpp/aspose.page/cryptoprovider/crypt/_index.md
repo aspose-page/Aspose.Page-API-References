@@ -13,7 +13,7 @@ url: /cpp/aspose.page/cryptoprovider/crypt/
 
 
 ```cpp
-static System::SharedPtr<System::IO::MemoryStream> Aspose::Page::CryptoProvider::Crypt(System::SharedPtr<System::IO::FileStream> fsStream, bool encrypt=true)
+static System::SharedPtr<System::IO::MemoryStream> Aspose::Page::CryptoProvider::Crypt(const System::SharedPtr<System::IO::FileStream> &fsStream, bool encrypt=true)
 ```
 
 ## See Also

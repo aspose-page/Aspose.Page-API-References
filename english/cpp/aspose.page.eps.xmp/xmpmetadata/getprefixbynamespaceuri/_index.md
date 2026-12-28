@@ -13,13 +13,13 @@ url: /cpp/aspose.page.eps.xmp/xmpmetadata/getprefixbynamespaceuri/
 Returns prefix by namespace URI.
 
 ```cpp
-System::String Aspose::Page::EPS::XMP::XmpMetadata::GetPrefixByNamespaceUri(System::String namespaceUri)
+System::String Aspose::Page::EPS::XMP::XmpMetadata::GetPrefixByNamespaceUri(const System::String &namespaceUri)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| namespaceUri | System::String | Namespace URI. |
+| namespaceUri | const System::String\& | Namespace URI. |
 
 ### ReturnValue
 

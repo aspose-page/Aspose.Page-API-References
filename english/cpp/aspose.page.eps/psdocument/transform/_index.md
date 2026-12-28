@@ -13,13 +13,13 @@ url: /cpp/aspose.page.eps/psdocument/transform/
 Adds transformation to current graphics state (concatenates this matrix with current one).
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::Transform(System::SharedPtr<System::Drawing::Drawing2D::Matrix> matrix)
+void Aspose::Page::EPS::PsDocument::Transform(const System::SharedPtr<System::Drawing::Drawing2D::Matrix> &matrix)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| matrix | System::SharedPtr\<System::Drawing::Drawing2D::Matrix\> | The transformation. |
+| matrix | const System::SharedPtr\<System::Drawing::Drawing2D::Matrix\>\& | The transformation. |
 
 ## See Also
 

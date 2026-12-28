@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.xpsmodel/xpselement/iterator/
 Iterator type.
 
 ```cpp
-using Aspose::Page::XPS::XpsModel::XpsElement::iterator =  typename iterator_holder_type::iterator
+using Aspose::Page::XPS::XpsModel::XpsElement::iterator = typename iterator_holder_type::iterator
 ```
 
 ## See Also

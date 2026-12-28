@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps/xpsdocumentcontenttypes/get/
 
 
 ```cpp
-static System::String Aspose::Page::XPS::XpsDocumentContentTypes::Get(System::String name)
+static System::String Aspose::Page::XPS::XpsDocumentContentTypes::Get(const System::String &name)
 ```
 
 ## See Also

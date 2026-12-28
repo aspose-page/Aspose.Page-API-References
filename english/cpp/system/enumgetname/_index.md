@@ -4,7 +4,7 @@ linktitle: EnumGetName
 second_title: Aspose.Page for C++
 description: 'How to use EnumGetName method of  class in C++.'
 type: docs
-weight: 18000
+weight: 19600
 url: /cpp/system/enumgetname/
 ---
 ## System::EnumGetName(T) method

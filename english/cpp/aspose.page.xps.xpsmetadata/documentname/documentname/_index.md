@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/documentname/documentname/
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::DocumentName::DocumentName(System::String documentName)
+Aspose::Page::XPS::XpsMetadata::DocumentName::DocumentName(const System::String &documentName)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| documentName | System::String | The document name. |
+| documentName | const System::String\& | The document name. |
 
 ## See Also
 

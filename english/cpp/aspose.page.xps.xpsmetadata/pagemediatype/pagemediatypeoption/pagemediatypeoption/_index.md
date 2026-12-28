@@ -7,19 +7,19 @@ type: docs
 weight: 100
 url: /cpp/aspose.page.xps.xpsmetadata/pagemediatype/pagemediatypeoption/pagemediatypeoption/
 ---
-## PageMediaTypeOption::PageMediaTypeOption(System::SharedPtr\<PageMediaType::PageMediaTypeOption\>) constructor
+## PageMediaTypeOption::PageMediaTypeOption(const System::SharedPtr\<PageMediaType::PageMediaTypeOption\>\&) constructor
 
 
 Clones this option instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::PageMediaType::PageMediaTypeOption::PageMediaTypeOption(System::SharedPtr<PageMediaType::PageMediaTypeOption> option)
+Aspose::Page::XPS::XpsMetadata::PageMediaType::PageMediaTypeOption::PageMediaTypeOption(const System::SharedPtr<PageMediaType::PageMediaTypeOption> &option)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| option | System::SharedPtr\<PageMediaType::PageMediaTypeOption\> | An instance to clone. |
+| option | const System::SharedPtr\<PageMediaType::PageMediaTypeOption\>\& | An instance to clone. |
 
 ## See Also
 
@@ -29,19 +29,19 @@ Aspose::Page::XPS::XpsMetadata::PageMediaType::PageMediaTypeOption::PageMediaTyp
 * Class [PageMediaType](../../)
 * Namespace [Aspose::Page::XPS::XpsMetadata](../../../)
 * Library [Aspose.Page for C++](../../../../)
-## PageMediaTypeOption::PageMediaTypeOption(System::String, const System::ArrayPtr\<System::SharedPtr\<PageMediaType::IPageMediaTypeOptionItem\>\>\&) constructor
+## PageMediaTypeOption::PageMediaTypeOption(const System::String\&, const System::ArrayPtr\<System::SharedPtr\<PageMediaType::IPageMediaTypeOptionItem\>\>\&) constructor
 
 
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::PageMediaType::PageMediaTypeOption::PageMediaTypeOption(System::String optionName, const System::ArrayPtr<System::SharedPtr<PageMediaType::IPageMediaTypeOptionItem>> &items)
+Aspose::Page::XPS::XpsMetadata::PageMediaType::PageMediaTypeOption::PageMediaTypeOption(const System::String &optionName, const System::ArrayPtr<System::SharedPtr<PageMediaType::IPageMediaTypeOptionItem>> &items)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| optionName | System::String | An options name. |
+| optionName | const System::String\& | An options name. |
 | items | const System::ArrayPtr\<System::SharedPtr\<PageMediaType::IPageMediaTypeOptionItem\>\>\& | An arbitrary array of [IPageMediaTypeOptionItem](../../ipagemediatypeoptionitem/) instances. |
 
 ## See Also

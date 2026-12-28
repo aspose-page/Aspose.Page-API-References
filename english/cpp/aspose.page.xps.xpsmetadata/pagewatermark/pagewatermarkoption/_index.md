@@ -23,8 +23,8 @@ class PageWatermarkOption : public Aspose::Page::XPS::XpsMetadata::Option,
 | --- | --- |
 | [Add](./add/)(const System::ArrayPtr\<System::SharedPtr\<PageWatermark::IPageWatermarkOptionItem\>\>\&) | Adds an array of [IPageWatermarkOptionItem](../ipagewatermarkoptionitem/) instances to the option. |
 | [Clone](./clone/)() | Clones this option instance. The shortcut to the cloneing constructor. |
-| [PageWatermarkOption](./pagewatermarkoption/)(System::String, const System::ArrayPtr\<System::SharedPtr\<PageWatermark::IPageWatermarkOptionItem\>\>\&) | Creates a new instance. |
-| [PageWatermarkOption](./pagewatermarkoption/)(System::SharedPtr\<PageWatermark::PageWatermarkOption\>) | Clones this option instance. |
+| [PageWatermarkOption](./pagewatermarkoption/)(const System::String\&, const System::ArrayPtr\<System::SharedPtr\<PageWatermark::IPageWatermarkOptionItem\>\>\&) | Creates a new instance. |
+| [PageWatermarkOption](./pagewatermarkoption/)(const System::SharedPtr\<PageWatermark::PageWatermarkOption\>\&) | Clones this option instance. |
 ## Fields
 
 | Field | Description |

@@ -2,12 +2,26 @@
 title: System::ValueTuple::Equals method
 linktitle: Equals
 second_title: Aspose.Page for C++
-description: 'System::ValueTuple::Equals method. Determines if the current and the specified objects are identical in C++.'
+description: 'How to use Equals method of System::ValueTuple class in C++.'
 type: docs
 weight: 200
 url: /cpp/system/valuetuple/equals/
 ---
-## ValueTuple::Equals method
+## ValueTuple::Equals(const ValueTuple\&) const method
+
+
+
+
+```cpp
+bool System::ValueTuple<Args>::Equals(const ValueTuple &other) const
+```
+
+## See Also
+
+* Class [ValueTuple](../)
+* Namespace [System](../../)
+* Library [Aspose.Page for C++](../../../)
+## ValueTuple::Equals(SharedPtr\<Object\>) method
 
 
 Determines if the current and the specified objects are identical.

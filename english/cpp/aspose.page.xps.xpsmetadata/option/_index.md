@@ -22,9 +22,9 @@ class Option : public Aspose::Page::XPS::XpsMetadata::CompositePrintTicketElemen
 | Method | Description |
 | --- | --- |
 | [Add](./add/)(const System::ArrayPtr\<System::SharedPtr\<IOptionItem\>\>\&) | Adds a list of items to the end of this option's item list. Each one must be a [ScoredProperty](../scoredproperty/) or [Property](../property/) instance. |
-| [Option](./option/)(System::String, const System::ArrayPtr\<System::SharedPtr\<IOptionItem\>\>\&) | Creates a new [PrintTicket](../printticket/) option instance. |
+| [Option](./option/)(const System::String\&, const System::ArrayPtr\<System::SharedPtr\<IOptionItem\>\>\&) | Creates a new [PrintTicket](../printticket/) option instance. |
 | [Option](./option/)(const System::ArrayPtr\<System::SharedPtr\<IOptionItem\>\>\&) | Creates a new [PrintTicket](../printticket/) option instance. |
-| [Option](./option/)(System::SharedPtr\<Option\>) | Creates a clone option instance. |
+| [Option](./option/)(const System::SharedPtr\<Option\>\&) | Creates a clone option instance. |
 ## See Also
 
 * Class [CompositePrintTicketElement](../compositeprintticketelement/)

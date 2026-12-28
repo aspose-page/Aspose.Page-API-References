@@ -25,6 +25,5 @@ Clone of this path geometry.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XpsPathGeometry](../)
-* Class [XpsPathGeometry](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

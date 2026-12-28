@@ -20,8 +20,8 @@ class HyperlinkCollector
 
 | Method | Description |
 | --- | --- |
-| static [CollectHyperlinks](./collecthyperlinks/)(System::SharedPtr\<XpsDocument\>) | Collects [XPS](../../aspose.page.xps/) elements with hyperlinks of all types. |
-| static [CollectHyperlinks](./collecthyperlinks/)(System::SharedPtr\<XpsDocument\>) | Collects [XPS](../../aspose.page.xps/) elements with hyperlinks of a certain type. |
+| static [CollectHyperlinks](./collecthyperlinks/)(const System::SharedPtr\<XpsDocument\>\&) | Collects [XPS](../../aspose.page.xps/) elements with hyperlinks of all types. |
+| static [CollectHyperlinks](./collecthyperlinks/)(const System::SharedPtr\<XpsDocument\>\&) | Collects [XPS](../../aspose.page.xps/) elements with hyperlinks of a certain type. |
 | [HyperlinkCollector](./hyperlinkcollector/)() |  |
 ## See Also
 

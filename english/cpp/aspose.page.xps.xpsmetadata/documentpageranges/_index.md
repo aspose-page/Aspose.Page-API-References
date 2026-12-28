@@ -22,7 +22,7 @@ class DocumentPageRanges : public Aspose::Page::XPS::XpsMetadata::StringParamete
 
 | Method | Description |
 | --- | --- |
-| [DocumentPageRanges](./documentpageranges/)(System::String) | Creates a new instance. |
+| [DocumentPageRanges](./documentpageranges/)(const System::String\&) | Creates a new instance. |
 ## Remarks
 
 

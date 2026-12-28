@@ -13,7 +13,7 @@ url: /cpp/aspose.page.drawing/size/get_isempty/
 Tests whether this [T:Aspose::Page::Drawing::Size](../) has width and height of 0.
 
 ```cpp
-bool Aspose::Page::Drawing::Size::get_IsEmpty()
+bool Aspose::Page::Drawing::Size::get_IsEmpty() const
 ```
 
 

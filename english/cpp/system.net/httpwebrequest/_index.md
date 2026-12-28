@@ -4,7 +4,7 @@ linktitle: HttpWebRequest
 second_title: Aspose.Page for C++
 description: 'System::Net::HttpWebRequest class. Represents the HTTP web request. Objects of this class should only be allocated using System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++.'
 type: docs
-weight: 2000
+weight: 2100
 url: /cpp/system.net/httpwebrequest/
 ---
 ## HttpWebRequest class
@@ -21,8 +21,8 @@ class HttpWebRequest : public System::Net::WebRequest
 | Method | Description |
 | --- | --- |
 | [Abort](./abort/)() override | Aborts the current request. |
-| virtual [AddRange](./addrange/)(int32_t) | Adds the 'Range' header to the current request. |
-| virtual [AddRange](./addrange/)(System::String, int32_t, int32_t) | Adds the 'Range' header to the current request. |
+| virtual [AddRange](./addrange/)(int32_t) | Adds the '[Range](../../system/range/)' header to the current request. |
+| virtual [AddRange](./addrange/)(System::String, int32_t, int32_t) | Adds the '[Range](../../system/range/)' header to the current request. |
 | [BeginGetRequestStream](./begingetrequeststream/)(AsyncCallback, System::SharedPtr\<Object\>) override | Initiates an asynchronous operation to get a stream for writing data to the resource. |
 | [BeginGetResponse](./begingetresponse/)(AsyncCallback, System::SharedPtr\<Object\>) override | Initiates an asynchronous request for the resource. |
 | [EndGetRequestStream](./endgetrequeststream/)(System::SharedPtr\<IAsyncResult\>) override | Waits until the specified asynchronous operation to get a stream completes. |

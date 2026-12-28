@@ -13,14 +13,14 @@ url: /cpp/aspose.page.xps.presentation.pdf/pdfencryptiondetails/pdfencryptiondet
 Initializes a new instance of the [PdfEncryptionDetailsCore](../) class.
 
 ```cpp
-Aspose::Page::XPS::Presentation::Pdf::PdfEncryptionDetails::PdfEncryptionDetails(System::String userPassword, System::String ownerPassword, int32_t permissions, PdfEncryptionAlgorithm encryptionAlgorithm)
+Aspose::Page::XPS::Presentation::Pdf::PdfEncryptionDetails::PdfEncryptionDetails(const System::String &userPassword, const System::String &ownerPassword, int32_t permissions, PdfEncryptionAlgorithm encryptionAlgorithm)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| userPassword | System::String | The user password. |
-| ownerPassword | System::String | The owner password. |
+| userPassword | const System::String\& | The user password. |
+| ownerPassword | const System::String\& | The owner password. |
 | permissions | int32_t | The permissions. |
 | encryptionAlgorithm | PdfEncryptionAlgorithm | The encryption algorithm. |
 

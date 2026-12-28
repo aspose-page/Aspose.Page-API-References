@@ -26,6 +26,5 @@ Array value
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmpValue](../)
-* Class [XmpValue](../)
 * Namespace [Aspose::Page::EPS::XMP](../../)
 * Library [Aspose.Page for C++](../../../)

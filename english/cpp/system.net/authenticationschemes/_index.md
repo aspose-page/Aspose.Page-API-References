@@ -4,7 +4,7 @@ linktitle: AuthenticationSchemes
 second_title: Aspose.Page for C++
 description: 'System::Net::AuthenticationSchemes enum. Enumerates the authentication schemes in C++.'
 type: docs
-weight: 4100
+weight: 4200
 url: /cpp/system.net/authenticationschemes/
 ---
 ## AuthenticationSchemes enum

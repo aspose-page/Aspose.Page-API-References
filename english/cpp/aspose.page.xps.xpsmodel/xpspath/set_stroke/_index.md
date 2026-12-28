@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.xpsmodel/xpspath/set_stroke/
 Returns/sets the brush used to draw the stroke.
 
 ```cpp
-void Aspose::Page::XPS::XpsModel::XpsPath::set_Stroke(System::SharedPtr<XpsBrush> value)
+void Aspose::Page::XPS::XpsModel::XpsPath::set_Stroke(const System::SharedPtr<XpsBrush> &value)
 ```
 
 ## See Also

@@ -13,7 +13,7 @@ url: /cpp/aspose.page.drawing.imaging/imageformatextensions/fromnativevalue/
 
 
 ```cpp
-static ImageFormat Aspose::Page::Drawing::Imaging::ImageFormatExtensions::FromNativeValue(System::SharedPtr<System::Drawing::Imaging::ImageFormat> imageFormat)
+static ImageFormat Aspose::Page::Drawing::Imaging::ImageFormatExtensions::FromNativeValue(const System::SharedPtr<System::Drawing::Imaging::ImageFormat> &imageFormat)
 ```
 
 ## See Also

@@ -21,19 +21,19 @@ void Aspose::Page::EPS::PsDocument::Save()
 * Class [PsDocument](../)
 * Namespace [Aspose::Page::EPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## PsDocument::Save(System::SharedPtr\<System::IO::Stream\>) method
+## PsDocument::Save(const System::SharedPtr\<System::IO::Stream\>\&) method
 
 
 Saves given [PsDocument](../) to the stream. This method is used only after updating [XMP](../../../aspose.page.eps.xmp/) metadata. It saves initial [EPS](../../) file with updated existing metadata or new one created while calling GetMetadata method. In the last case all necessary PostScript code and [EPS](../../) comments are added.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::Save(System::SharedPtr<System::IO::Stream> epsStream)
+void Aspose::Page::EPS::PsDocument::Save(const System::SharedPtr<System::IO::Stream> &epsStream)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| epsStream | System::SharedPtr\<System::IO::Stream\> | Stream of output [EPS](../../) file. |
+| epsStream | const System::SharedPtr\<System::IO::Stream\>\& | Stream of output [EPS](../../) file. |
 
 ## See Also
 
@@ -42,19 +42,19 @@ void Aspose::Page::EPS::PsDocument::Save(System::SharedPtr<System::IO::Stream> e
 * Class [PsDocument](../)
 * Namespace [Aspose::Page::EPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## PsDocument::Save(System::String) method
+## PsDocument::Save(const System::String\&) method
 
 
 Saves given [PsDocument](../) as [EPS](../../) file. This method is used only after updating [XMP](../../../aspose.page.eps.xmp/) metadata. It saves initial [EPS](../../) file with updated existing metadata or new one created while calling GetMetadata method. In the last case all necessary PostScript code and [EPS](../../) comments are added.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::Save(System::String outEpsFilePath)
+void Aspose::Page::EPS::PsDocument::Save(const System::String &outEpsFilePath)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| outEpsFilePath | System::String | An output [EPS](../../) file path. |
+| outEpsFilePath | const System::String\& | An output [EPS](../../) file path. |
 
 ## See Also
 

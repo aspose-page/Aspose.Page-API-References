@@ -4,7 +4,7 @@ linktitle: ValueType
 second_title: Aspose.Page for C++
 description: 'System::Array::ValueType typedef. Alias for the type of the elements of the array in C++.'
 type: docs
-weight: 6700
+weight: 6900
 url: /cpp/system/array/valuetype/
 ---
 ## ValueType typedef
@@ -13,7 +13,7 @@ url: /cpp/system/array/valuetype/
 Alias for the type of the elements of the array.
 
 ```cpp
-using System::Array< T >::ValueType =  T
+using System::Array< T >::ValueType = T
 ```
 
 ## See Also

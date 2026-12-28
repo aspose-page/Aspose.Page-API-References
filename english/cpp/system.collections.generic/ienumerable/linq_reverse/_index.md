@@ -4,7 +4,7 @@ linktitle: LINQ_Reverse
 second_title: Aspose.Page for C++
 description: 'System::Collections::Generic::IEnumerable::LINQ_Reverse method. Inverts the order of the elements in a sequence in C++.'
 type: docs
-weight: 2500
+weight: 2700
 url: /cpp/system.collections.generic/ienumerable/linq_reverse/
 ---
 ## IEnumerable::LINQ_Reverse method

@@ -4,7 +4,7 @@ linktitle: TrimStart
 second_title: Aspose.Page for C++
 description: 'System::String::TrimStart method. Removes all whitespace characters from beginning of the string in C++.'
 type: docs
-weight: 6000
+weight: 6100
 url: /cpp/system/string/trimstart/
 ---
 ## String::TrimStart() const method
@@ -23,7 +23,6 @@ String System::String::TrimStart() const
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)
@@ -48,7 +47,6 @@ Removal result.
 ## See Also
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)
 ## String::TrimStart(const ArrayPtr\<char_t\>\&) const method
@@ -71,7 +69,6 @@ String System::String::TrimStart(const ArrayPtr<char_t> &anyOf) const
 
 ## See Also
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -96,7 +93,6 @@ String System::String::TrimStart(const String &anyOf) const
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)

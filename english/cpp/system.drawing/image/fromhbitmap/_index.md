@@ -4,7 +4,7 @@ linktitle: FromHbitmap
 second_title: Aspose.Page for C++
 description: 'System::Drawing::Image::FromHbitmap method. Constructs a Bitmap object from the specified GDI bitmap in C++.'
 type: docs
-weight: 2800
+weight: 3000
 url: /cpp/system.drawing/image/fromhbitmap/
 ---
 ## Image::FromHbitmap method
@@ -28,7 +28,6 @@ A shared pointer to the created [Bitmap](../../bitmap/) object
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Bitmap](../../bitmap/)
 * Class [Image](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Page for C++](../../../)

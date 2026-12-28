@@ -7,19 +7,19 @@ type: docs
 weight: 5400
 url: /cpp/aspose.page.xps/xpsdocument/save/
 ---
-## XpsDocument::Save(System::SharedPtr\<System::IO::Stream\>) method
+## XpsDocument::Save(const System::SharedPtr\<System::IO::Stream\>\&) method
 
 
 Saves [XPS](../../) document to stream.
 
 ```cpp
-void Aspose::Page::XPS::XpsDocument::Save(System::SharedPtr<System::IO::Stream> stream)
+void Aspose::Page::XPS::XpsDocument::Save(const System::SharedPtr<System::IO::Stream> &stream)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | System::SharedPtr\<System::IO::Stream\> | Stream [XPS](../../) document to be saved into. |
+| stream | const System::SharedPtr\<System::IO::Stream\>\& | Stream [XPS](../../) document to be saved into. |
 
 ## See Also
 
@@ -28,19 +28,19 @@ void Aspose::Page::XPS::XpsDocument::Save(System::SharedPtr<System::IO::Stream> 
 * Class [XpsDocument](../)
 * Namespace [Aspose::Page::XPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## XpsDocument::Save(System::String) method
+## XpsDocument::Save(const System::String\&) method
 
 
 Saves [XPS](../../) document to [XPS](../../) file located at the *path* .
 
 ```cpp
-void Aspose::Page::XPS::XpsDocument::Save(System::String path)
+void Aspose::Page::XPS::XpsDocument::Save(const System::String &path)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| path | System::String | Location of the document. |
+| path | const System::String\& | Location of the document. |
 
 ## See Also
 

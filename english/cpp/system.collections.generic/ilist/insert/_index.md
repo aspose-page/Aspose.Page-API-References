@@ -4,7 +4,7 @@ linktitle: Insert
 second_title: Aspose.Page for C++
 description: 'System::Collections::Generic::IList::Insert method. Inserts element into specified position, shifting other elements in C++.'
 type: docs
-weight: 500
+weight: 600
 url: /cpp/system.collections.generic/ilist/insert/
 ---
 ## IList::Insert method
@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::IList<T>::Insert(int index, const T &
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index to insert elements onto. |
+| index | int | [Index](../../../system/index/) to insert elements onto. |
 | item | const T\& | Item to insert at specified index. |
 
 ## See Also

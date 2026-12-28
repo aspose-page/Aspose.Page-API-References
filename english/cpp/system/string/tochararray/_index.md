@@ -4,7 +4,7 @@ linktitle: ToCharArray
 second_title: Aspose.Page for C++
 description: 'System::String::ToCharArray method. Converts string or substring to array of characters in C++.'
 type: docs
-weight: 4800
+weight: 4900
 url: /cpp/system/string/tochararray/
 ---
 ## String::ToCharArray method

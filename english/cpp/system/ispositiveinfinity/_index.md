@@ -4,7 +4,7 @@ linktitle: IsPositiveInfinity
 second_title: Aspose.Page for C++
 description: 'System::IsPositiveInfinity method. Determines if the specified value represents positive infinity in C++.'
 type: docs
-weight: 22900
+weight: 24800
 url: /cpp/system/ispositiveinfinity/
 ---
 ## System::IsPositiveInfinity method

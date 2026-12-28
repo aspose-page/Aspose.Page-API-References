@@ -32,20 +32,20 @@ bool Aspose::Page::XPS::XpsModel::XpsMatrix::Equals(System::SharedPtr<System::Ob
 * Class [XpsMatrix](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)
-## XpsMatrix::Equals(System::SharedPtr\<XpsMatrix\>, System::SharedPtr\<XpsMatrix\>) method
+## XpsMatrix::Equals(const System::SharedPtr\<XpsMatrix\>\&, const System::SharedPtr\<XpsMatrix\>\&) method
 
 
 The actual implementation.
 
 ```cpp
-static bool Aspose::Page::XPS::XpsModel::XpsMatrix::Equals(System::SharedPtr<XpsMatrix> a, System::SharedPtr<XpsMatrix> b)
+static bool Aspose::Page::XPS::XpsModel::XpsMatrix::Equals(const System::SharedPtr<XpsMatrix> &a, const System::SharedPtr<XpsMatrix> &b)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| a | System::SharedPtr\<XpsMatrix\> | The first matrix. |
-| b | System::SharedPtr\<XpsMatrix\> | The second matrix. |
+| a | const System::SharedPtr\<XpsMatrix\>\& | The first matrix. |
+| b | const System::SharedPtr\<XpsMatrix\>\& | The second matrix. |
 
 ### ReturnValue
 
@@ -54,7 +54,6 @@ static bool Aspose::Page::XPS::XpsModel::XpsMatrix::Equals(System::SharedPtr<Xps
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XpsMatrix](../)
 * Class [XpsMatrix](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.presentation/wdpnotsupportedexception/
 
 
 ```cpp
-using Aspose::Page::XPS::Presentation::WdpNotSupportedException =  System::ExceptionWrapper<Details_WdpNotSupportedException>
+using Aspose::Page::XPS::Presentation::WdpNotSupportedException = System::ExceptionWrapper<Details_WdpNotSupportedException>
 ```
 
 ## See Also

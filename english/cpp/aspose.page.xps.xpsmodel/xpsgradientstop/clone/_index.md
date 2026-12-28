@@ -25,6 +25,5 @@ Clone of this gradient stop.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XpsGradientStop](../)
-* Class [XpsGradientStop](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

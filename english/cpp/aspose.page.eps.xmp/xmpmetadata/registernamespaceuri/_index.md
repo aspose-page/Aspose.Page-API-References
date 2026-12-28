@@ -7,20 +7,20 @@ type: docs
 weight: 2100
 url: /cpp/aspose.page.eps.xmp/xmpmetadata/registernamespaceuri/
 ---
-## XmpMetadata::RegisterNamespaceUri(System::String, System::String) method
+## XmpMetadata::RegisterNamespaceUri(const System::String\&, const System::String\&) method
 
 
 Registers namespace URI.
 
 ```cpp
-void Aspose::Page::EPS::XMP::XmpMetadata::RegisterNamespaceUri(System::String prefix, System::String namespaceUri)
+void Aspose::Page::EPS::XMP::XmpMetadata::RegisterNamespaceUri(const System::String &prefix, const System::String &namespaceUri)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| prefix | System::String | The value of prefix. |
-| namespaceUri | System::String | The value of namespace URI. |
+| prefix | const System::String\& | The value of prefix. |
+| namespaceUri | const System::String\& | The value of namespace URI. |
 
 ## See Also
 
@@ -28,21 +28,21 @@ void Aspose::Page::EPS::XMP::XmpMetadata::RegisterNamespaceUri(System::String pr
 * Class [XmpMetadata](../)
 * Namespace [Aspose::Page::EPS::XMP](../../)
 * Library [Aspose.Page for C++](../../../)
-## XmpMetadata::RegisterNamespaceUri(System::String, System::String, System::String) method
+## XmpMetadata::RegisterNamespaceUri(const System::String\&, const System::String\&, const System::String\&) method
 
 
 Registers namespace URI.
 
 ```cpp
-void Aspose::Page::EPS::XMP::XmpMetadata::RegisterNamespaceUri(System::String prefix, System::String namespaceUri, System::String schemaDescription)
+void Aspose::Page::EPS::XMP::XmpMetadata::RegisterNamespaceUri(const System::String &prefix, const System::String &namespaceUri, const System::String &schemaDescription)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| prefix | System::String | The value of prefix. |
-| namespaceUri | System::String | The value of namespace URI. |
-| schemaDescription | System::String | The value of schema description. |
+| prefix | const System::String\& | The value of prefix. |
+| namespaceUri | const System::String\& | The value of namespace URI. |
+| schemaDescription | const System::String\& | The value of schema description. |
 
 ## See Also
 

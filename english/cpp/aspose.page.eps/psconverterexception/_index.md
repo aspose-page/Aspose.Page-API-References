@@ -13,7 +13,7 @@ url: /cpp/aspose.page.eps/psconverterexception/
 
 
 ```cpp
-using Aspose::Page::EPS::PsConverterException =  System::ExceptionWrapper<Details_PsConverterException>
+using Aspose::Page::EPS::PsConverterException = System::ExceptionWrapper<Details_PsConverterException>
 ```
 
 ## See Also

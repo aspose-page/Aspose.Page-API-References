@@ -4,7 +4,7 @@ linktitle: Span
 second_title: Aspose.Page for C++
 description: 'System::Span class. Represents a contiguous region of arbitrary memory similar to C++20''s std::span in C++.'
 type: docs
-weight: 5700
+weight: 6600
 url: /cpp/system/span/
 ---
 ## Span class

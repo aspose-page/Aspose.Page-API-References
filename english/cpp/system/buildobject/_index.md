@@ -4,7 +4,7 @@ linktitle: BuildObject
 second_title: Aspose.Page for C++
 description: 'System::BuildObject method. Build an object with shared ownership in C++.'
 type: docs
-weight: 15200
+weight: 16600
 url: /cpp/system/buildobject/
 ---
 ## System::BuildObject method

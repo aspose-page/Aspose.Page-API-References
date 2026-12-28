@@ -4,7 +4,7 @@ linktitle: TimerCallback
 second_title: Aspose.Page for C++
 description: 'System::Threading::TimerCallback typedef. Callback function to be called by timer in C++.'
 type: docs
-weight: 2400
+weight: 2700
 url: /cpp/system.threading/timercallback/
 ---
 ## TimerCallback typedef
@@ -13,7 +13,7 @@ url: /cpp/system.threading/timercallback/
 Callback function to be called by timer.
 
 ```cpp
-using System::Threading::TimerCallback =  System::MulticastDelegate<void(System::SharedPtr<System::Object>)>
+using System::Threading::TimerCallback = System::MulticastDelegate<void(System::SharedPtr<System::Object>)>
 ```
 
 ## See Also

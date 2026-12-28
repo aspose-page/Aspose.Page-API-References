@@ -13,7 +13,7 @@ url: /cpp/aspose.page.eps.xmp/xmpfield/set_prefix/
 Gets the prefix.
 
 ```cpp
-void Aspose::Page::EPS::XMP::XmpField::set_Prefix(System::String value)
+void Aspose::Page::EPS::XMP::XmpField::set_Prefix(const System::String &value)
 ```
 
 ## Remarks

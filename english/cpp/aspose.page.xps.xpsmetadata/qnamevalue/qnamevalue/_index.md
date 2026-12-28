@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/qnamevalue/qnamevalue/
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::QNameValue::QNameValue(System::String value)
+Aspose::Page::XPS::XpsMetadata::QNameValue::QNameValue(const System::String &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::String | A QName value. |
+| value | const System::String\& | A QName value. |
 
 ## See Also
 

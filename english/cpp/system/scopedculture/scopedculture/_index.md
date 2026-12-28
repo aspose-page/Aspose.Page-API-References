@@ -19,7 +19,6 @@ System::ScopedCulture::ScopedCulture(const ScopedCulture &)=delete
 ## See Also
 
 * Class [ScopedCulture](../)
-* Class [ScopedCulture](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)
 ## ScopedCulture::ScopedCulture(const String\&) constructor

@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.features.eventbasedmodifications/pageapi/addpath/
 Adds a new path to the page.
 
 ```cpp
-System::SharedPtr<XpsModel::XpsPath> Aspose::Page::XPS::Features::EventBasedModifications::PageAPI::AddPath(System::SharedPtr<XpsModel::XpsPathGeometry> data)
+System::SharedPtr<XpsModel::XpsPath> Aspose::Page::XPS::Features::EventBasedModifications::PageAPI::AddPath(const System::SharedPtr<XpsModel::XpsPathGeometry> &data)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| data | System::SharedPtr\<XpsModel::XpsPathGeometry\> | The geometry of the path. |
+| data | const System::SharedPtr\<XpsModel::XpsPathGeometry\>\& | The geometry of the path. |
 
 ### ReturnValue
 

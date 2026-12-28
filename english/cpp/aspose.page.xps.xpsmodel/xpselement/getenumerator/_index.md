@@ -25,7 +25,6 @@ Returns enumerator for the list.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IEnumerator](../../../system.collections.generic/ienumerator/)
-* Class [XpsContentElement](../../xpscontentelement/)
 * Class [XpsElement](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

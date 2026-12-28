@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmodel/xpspathgeometry/removesegment/
 Removes a path segment from the list of child segments of the last path figure.
 
 ```cpp
-System::SharedPtr<XpsPathSegment> Aspose::Page::XPS::XpsModel::XpsPathGeometry::RemoveSegment(System::SharedPtr<XpsPathSegment> segment)
+System::SharedPtr<XpsPathSegment> Aspose::Page::XPS::XpsModel::XpsPathGeometry::RemoveSegment(const System::SharedPtr<XpsPathSegment> &segment)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| segment | System::SharedPtr\<XpsPathSegment\> | The path segment to be removed. |
+| segment | const System::SharedPtr\<XpsPathSegment\>\& | The path segment to be removed. |
 
 ### ReturnValue
 

@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/integerparameterinit/integerparameterinit/
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::IntegerParameterInit::IntegerParameterInit(System::String name, int32_t value)
+Aspose::Page::XPS::XpsMetadata::IntegerParameterInit::IntegerParameterInit(const System::String &name, int32_t value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | System::String | The parameter name. |
+| name | const System::String\& | The parameter name. |
 | value | int32_t | The parameter value. |
 
 ## See Also

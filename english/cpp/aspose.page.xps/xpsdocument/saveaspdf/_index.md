@@ -7,20 +7,20 @@ type: docs
 weight: 5700
 url: /cpp/aspose.page.xps/xpsdocument/saveaspdf/
 ---
-## XpsDocument::SaveAsPdf(System::SharedPtr\<System::IO::Stream\>, System::SharedPtr\<Presentation::Pdf::PdfSaveOptions\>) method
+## XpsDocument::SaveAsPdf(const System::SharedPtr\<System::IO::Stream\>\&, const System::SharedPtr\<Presentation::Pdf::PdfSaveOptions\>\&) method
 
 
 Saves the document in PDF format.
 
 ```cpp
-void Aspose::Page::XPS::XpsDocument::SaveAsPdf(System::SharedPtr<System::IO::Stream> stream, System::SharedPtr<Presentation::Pdf::PdfSaveOptions> options)
+void Aspose::Page::XPS::XpsDocument::SaveAsPdf(const System::SharedPtr<System::IO::Stream> &stream, const System::SharedPtr<Presentation::Pdf::PdfSaveOptions> &options)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | System::SharedPtr\<System::IO::Stream\> | The stream to write the output PDF file to. |
-| options | System::SharedPtr\<Presentation::Pdf::PdfSaveOptions\> | Options for saving the document in PDF format. |
+| stream | const System::SharedPtr\<System::IO::Stream\>\& | The stream to write the output PDF file to. |
+| options | const System::SharedPtr\<Presentation::Pdf::PdfSaveOptions\>\& | Options for saving the document in PDF format. |
 
 ## See Also
 
@@ -30,20 +30,20 @@ void Aspose::Page::XPS::XpsDocument::SaveAsPdf(System::SharedPtr<System::IO::Str
 * Class [XpsDocument](../)
 * Namespace [Aspose::Page::XPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## XpsDocument::SaveAsPdf(System::String, System::SharedPtr\<Presentation::Pdf::PdfSaveOptions\>) method
+## XpsDocument::SaveAsPdf(const System::String\&, const System::SharedPtr\<Presentation::Pdf::PdfSaveOptions\>\&) method
 
 
 Saves the document in PDF format.
 
 ```cpp
-void Aspose::Page::XPS::XpsDocument::SaveAsPdf(System::String outPdfFilePath, System::SharedPtr<Presentation::Pdf::PdfSaveOptions> options)
+void Aspose::Page::XPS::XpsDocument::SaveAsPdf(const System::String &outPdfFilePath, const System::SharedPtr<Presentation::Pdf::PdfSaveOptions> &options)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| outPdfFilePath | System::String | An output PDF file path. |
-| options | System::SharedPtr\<Presentation::Pdf::PdfSaveOptions\> | Options for saving the document in PDF format. |
+| outPdfFilePath | const System::String\& | An output PDF file path. |
+| options | const System::SharedPtr\<Presentation::Pdf::PdfSaveOptions\>\& | Options for saving the document in PDF format. |
 
 ## See Also
 

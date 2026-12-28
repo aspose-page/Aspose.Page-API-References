@@ -4,7 +4,7 @@ linktitle: Void
 second_title: Aspose.Page for C++
 description: 'How to use System::Void class in C++.'
 type: docs
-weight: 7400
+weight: 8300
 url: /cpp/system/void/
 ---
 ## Void class

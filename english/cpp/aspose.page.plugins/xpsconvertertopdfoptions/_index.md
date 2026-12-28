@@ -22,7 +22,7 @@ class XpsConverterToPdfOptions : public Aspose::Page::Plugins::XpsConverterOptio
 | --- | --- |
 | [get_OperationName](./get_operationname/)() override | Returns operation name. |
 | [get_PageNumbers](./get_pagenumbers/)() const | Gets/sets the array of numbers of pages in [XPS](../../aspose.page.xps/) document to convert. If not set all pages will be converted. |
-| [set_PageNumbers](./set_pagenumbers/)(System::ArrayPtr\<int32_t\>) | Gets/sets the array of numbers of pages in [XPS](../../aspose.page.xps/) document to convert. If not set all pages will be converted. |
+| [set_PageNumbers](./set_pagenumbers/)(const System::ArrayPtr\<int32_t\>\&) | Gets/sets the array of numbers of pages in [XPS](../../aspose.page.xps/) document to convert. If not set all pages will be converted. |
 | [XpsConverterToPdfOptions](./xpsconvertertopdfoptions/)() | Initializes new instance of the [XpsConverterToPdfOptions](./) object with default options. |
 ## See Also
 

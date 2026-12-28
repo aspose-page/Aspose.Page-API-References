@@ -20,6 +20,5 @@ System::SharedPtr<PdfNode> Aspose::Page::EPS::Device::PdfNode::get_Parent() cons
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [PdfNode](../)
-* Class [PdfNode](../)
 * Namespace [Aspose::Page::EPS::Device](../../)
 * Library [Aspose.Page for C++](../../../)

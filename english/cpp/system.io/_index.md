@@ -4,7 +4,7 @@ linktitle: System::IO
 second_title: Aspose.Page for C++
 description: 'How to use System::IO namespace in C++.'
 type: docs
-weight: 3900
+weight: 4100
 url: /cpp/system.io/
 ---
 

@@ -4,7 +4,7 @@ linktitle: Replace
 second_title: Aspose.Page for C++
 description: 'System::String::Replace method. Replaces all occurrences of character in the string in C++.'
 type: docs
-weight: 4000
+weight: 4100
 url: /cpp/system/string/replace/
 ---
 ## String::Replace(char_t, char_t) const method
@@ -29,7 +29,6 @@ String System::String::Replace(char_t oldValue, char_t newValue) const
 ## See Also
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)
 ## String::Replace(const String\&, const String\&) const method
@@ -53,7 +52,6 @@ String System::String::Replace(const String &oldValue, const String &newValue) c
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)

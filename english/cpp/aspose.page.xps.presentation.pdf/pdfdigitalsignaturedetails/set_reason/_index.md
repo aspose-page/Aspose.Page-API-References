@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.presentation.pdf/pdfdigitalsignaturedetails/set_reason
 The reason of signing.
 
 ```cpp
-void Aspose::Page::XPS::Presentation::Pdf::PdfDigitalSignatureDetails::set_Reason(System::String value)
+void Aspose::Page::XPS::Presentation::Pdf::PdfDigitalSignatureDetails::set_Reason(const System::String &value)
 ```
 
 ## Remarks

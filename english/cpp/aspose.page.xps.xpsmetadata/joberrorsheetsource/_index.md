@@ -21,7 +21,7 @@ class JobErrorSheetSource : public Aspose::Page::XPS::XpsMetadata::StringParamet
 
 | Method | Description |
 | --- | --- |
-| [JobErrorSheetSource](./joberrorsheetsource/)(System::String) | Creates a new instance. |
+| [JobErrorSheetSource](./joberrorsheetsource/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [StringParameterInit](../stringparameterinit/)

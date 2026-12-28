@@ -4,7 +4,7 @@ linktitle: SetSynchronizationContext
 second_title: Aspose.Page for C++
 description: 'System::Threading::SynchronizationContext::SetSynchronizationContext method. Sets the synchronization context for the current thread in C++.'
 type: docs
-weight: 300
+weight: 500
 url: /cpp/system.threading/synchronizationcontext/setsynchronizationcontext/
 ---
 ## SynchronizationContext::SetSynchronizationContext method
@@ -29,7 +29,6 @@ Passing nullptr will clear the synchronization context for the current thread.
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SynchronizationContext](../)
 * Class [SynchronizationContext](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Page for C++](../../../)

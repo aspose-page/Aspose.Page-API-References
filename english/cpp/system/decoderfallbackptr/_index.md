@@ -4,7 +4,7 @@ linktitle: DecoderFallbackPtr
 second_title: Aspose.Page for C++
 description: 'System::DecoderFallbackPtr typedef. An alias for a smart pointer that points to an instance of System::Text::DecoderFallback class in C++.'
 type: docs
-weight: 10100
+weight: 11400
 url: /cpp/system/decoderfallbackptr/
 ---
 ## DecoderFallbackPtr typedef

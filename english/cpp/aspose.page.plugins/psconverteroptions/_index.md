@@ -32,7 +32,7 @@ class PsConverterOptions : public Aspose::Page::Plugins::IPluginOptions,
 | virtual [get_OperationName](./get_operationname/)() | Returns operation name. |
 | [get_SaveTargetsCollection](./get_savetargetscollection/)() override | Gets collection of added targets for saving operation results. |
 | [get_SupressErrors](./get_supresserrors/)() const | Specifies whether errors must be suppressed or not. If true suppressed errors are added to [Exceptions](../) list. If false the first error will terminate the program. |
-| [set_AdditionalFontsFolders](./set_additionalfontsfolders/)(System::ArrayPtr\<System::String\>) | Specifies additional folders where converter should find fonts for input document. Default folder are standard fonts folder where OS finds fonts for internal needs. |
+| [set_AdditionalFontsFolders](./set_additionalfontsfolders/)(const System::ArrayPtr\<System::String\>\&) | Specifies additional folders where converter should find fonts for input document. Default folder are standard fonts folder where OS finds fonts for internal needs. |
 | virtual [set_Debug](./set_debug/)(bool) | Specifies whether debug information must be printed to standard output stream or not. |
 | virtual [set_Exceptions](./set_exceptions/)(System::SharedPtr\<System::Collections::Generic::IList\<System::Exception\>\>) | Returns a list of suppressed conversion errors If [SuppressErrors](../) is true. |
 | [set_JpegQualityLevel](./set_jpegqualitylevel/)(int32_t) | The Quality category specifies the level of compression for an image. Available values are 0 to 100. The lower the number specified, the higher the compression and therefore the lower the quality of the image. 0 value results in lowest quality image, while 100 results in highest. |

@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/documentid/documentid/
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::DocumentID::DocumentID(System::String documentID)
+Aspose::Page::XPS::XpsMetadata::DocumentID::DocumentID(const System::String &documentID)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| documentID | System::String | The document ID. |
+| documentID | const System::String\& | The document ID. |
 
 ## See Also
 

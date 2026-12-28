@@ -20,12 +20,12 @@ int System::String::IndexOf(char_t c, int startIndex, int count) const
 | Parameter | Type | Description |
 | --- | --- | --- |
 | c | char_t | Character to look for. |
-| startIndex | int | Index to start lookup at. |
+| startIndex | int | [Index](../../index/) to start lookup at. |
 | count | int | Number of characters to look through. |
 
 ### ReturnValue
 
-Index of first character position since startIndex or -1 if not found.
+[Index](../../index/) of first character position since startIndex or -1 if not found.
 
 ## See Also
 
@@ -45,11 +45,11 @@ int System::String::IndexOf(char_t c, int startIndex=0) const
 | Parameter | Type | Description |
 | --- | --- | --- |
 | c | char_t | Character to look for. |
-| startIndex | int | Index to start lookup at. |
+| startIndex | int | [Index](../../index/) to start lookup at. |
 
 ### ReturnValue
 
-Index of first character position since startIndex or -1 if not found.
+[Index](../../index/) of first character position since startIndex or -1 if not found.
 
 ## See Also
 
@@ -74,11 +74,10 @@ int System::String::IndexOf(const String &str, int startIndex, int count) const
 
 ### ReturnValue
 
-Index of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)
@@ -100,11 +99,10 @@ int System::String::IndexOf(const String &str, int startIndex, System::StringCom
 
 ### ReturnValue
 
-Index of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## See Also
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -126,11 +124,10 @@ int System::String::IndexOf(const String &str, int startIndex=0) const
 
 ### ReturnValue
 
-Index of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)
@@ -151,11 +148,10 @@ int System::String::IndexOf(const String &str, System::StringComparison comparis
 
 ### ReturnValue
 
-Index of first found substring or -1 if not found. For empty lookup string, always returns 0.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns 0.
 
 ## See Also
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -179,11 +175,10 @@ int System::String::IndexOf(const String &value, int startIndex, int count, Syst
 
 ### ReturnValue
 
-Index of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## See Also
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

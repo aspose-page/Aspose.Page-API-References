@@ -29,40 +29,39 @@ Aspose::Page::XPS::XpsMetadata::Option::Option(const System::ArrayPtr<System::Sh
 * Class [Option](../)
 * Namespace [Aspose::Page::XPS::XpsMetadata](../../)
 * Library [Aspose.Page for C++](../../../)
-## Option::Option(System::SharedPtr\<Option\>) constructor
+## Option::Option(const System::SharedPtr\<Option\>\&) constructor
 
 
 Creates a clone option instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::Option::Option(System::SharedPtr<Option> option)
+Aspose::Page::XPS::XpsMetadata::Option::Option(const System::SharedPtr<Option> &option)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| option | System::SharedPtr\<Option\> | An option instance to clone. |
+| option | const System::SharedPtr\<Option\>\& | An option instance to clone. |
 
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Option](../)
-* Class [Option](../)
 * Namespace [Aspose::Page::XPS::XpsMetadata](../../)
 * Library [Aspose.Page for C++](../../../)
-## Option::Option(System::String, const System::ArrayPtr\<System::SharedPtr\<IOptionItem\>\>\&) constructor
+## Option::Option(const System::String\&, const System::ArrayPtr\<System::SharedPtr\<IOptionItem\>\>\&) constructor
 
 
 Creates a new [PrintTicket](../../printticket/) option instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::Option::Option(System::String name, const System::ArrayPtr<System::SharedPtr<IOptionItem>> &items)
+Aspose::Page::XPS::XpsMetadata::Option::Option(const System::String &name, const System::ArrayPtr<System::SharedPtr<IOptionItem>> &items)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | System::String | An arbitrary option name. |
+| name | const System::String\& | An arbitrary option name. |
 | items | const System::ArrayPtr\<System::SharedPtr\<IOptionItem\>\>\& | An arbitrary array of [IOptionItem](../../ioptionitem/) instances. Each one must be a [ScoredProperty](../../scoredproperty/) or a [Property](../../property/) instance. |
 
 ## See Also

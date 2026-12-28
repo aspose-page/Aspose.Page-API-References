@@ -25,6 +25,5 @@ Clone of this arc segment.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XpsArcSegment](../)
-* Class [XpsArcSegment](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

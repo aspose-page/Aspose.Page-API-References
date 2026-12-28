@@ -23,7 +23,7 @@ class PageDeviceColorSpaceProfileURI : public Aspose::Page::XPS::XpsMetadata::St
 
 | Method | Description |
 | --- | --- |
-| [PageDeviceColorSpaceProfileURI](./pagedevicecolorspaceprofileuri/)(System::String) | Creates a new instance. |
+| [PageDeviceColorSpaceProfileURI](./pagedevicecolorspaceprofileuri/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [StringParameterInit](../stringparameterinit/)

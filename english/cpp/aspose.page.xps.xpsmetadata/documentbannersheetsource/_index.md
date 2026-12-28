@@ -22,7 +22,7 @@ class DocumentBannerSheetSource : public Aspose::Page::XPS::XpsMetadata::StringP
 
 | Method | Description |
 | --- | --- |
-| [DocumentBannerSheetSource](./documentbannersheetsource/)(System::String) | Creates a new instance. |
+| [DocumentBannerSheetSource](./documentbannersheetsource/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [StringParameterInit](../stringparameterinit/)

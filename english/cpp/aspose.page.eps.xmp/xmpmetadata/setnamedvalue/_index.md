@@ -13,15 +13,15 @@ url: /cpp/aspose.page.eps.xmp/xmpmetadata/setnamedvalue/
 Sets named value into a structure. Previous named value, if already exists, will be replaced with new one.
 
 ```cpp
-void Aspose::Page::EPS::XMP::XmpMetadata::SetNamedValue(System::String structureKey, System::String valueKey, System::SharedPtr<XmpValue> value)
+void Aspose::Page::EPS::XMP::XmpMetadata::SetNamedValue(const System::String &structureKey, const System::String &valueKey, const System::SharedPtr<XmpValue> &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| structureKey | System::String | Key of the structure to search in the dictionary. |
-| valueKey | System::String | Name of the value to set into the struture. |
-| value | System::SharedPtr\<XmpValue\> | Value to set into the struture. |
+| structureKey | const System::String\& | Key of the structure to search in the dictionary. |
+| valueKey | const System::String\& | Name of the value to set into the struture. |
+| value | const System::SharedPtr\<XmpValue\>\& | Value to set into the struture. |
 
 ## See Also
 

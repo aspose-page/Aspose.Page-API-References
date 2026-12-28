@@ -7,20 +7,20 @@ type: docs
 weight: 900
 url: /cpp/aspose.page.eps/psdocument/cropeps/
 ---
-## PsDocument::CropEps(System::SharedPtr\<System::IO::Stream\>, System::ArrayPtr\<float\>) method
+## PsDocument::CropEps(const System::SharedPtr\<System::IO::Stream\>\&, const System::ArrayPtr\<float\>\&) method
 
 
 Crops given [PsDocument](../) as [EPS](../../) file. It saves initial [EPS](../../) file with updated existing %BoundingBox or new one will be created.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::CropEps(System::SharedPtr<System::IO::Stream> epsStream, System::ArrayPtr<float> cropBox)
+void Aspose::Page::EPS::PsDocument::CropEps(const System::SharedPtr<System::IO::Stream> &epsStream, const System::ArrayPtr<float> &cropBox)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| epsStream | System::SharedPtr\<System::IO::Stream\> | Stream of output [EPS](../../) file. |
-| cropBox | System::ArrayPtr\<float\> | The crop box (x0, y0, x, y). |
+| epsStream | const System::SharedPtr\<System::IO::Stream\>\& | Stream of output [EPS](../../) file. |
+| cropBox | const System::ArrayPtr\<float\>\& | The crop box (x0, y0, x, y). |
 
 ## See Also
 
@@ -30,20 +30,20 @@ void Aspose::Page::EPS::PsDocument::CropEps(System::SharedPtr<System::IO::Stream
 * Class [PsDocument](../)
 * Namespace [Aspose::Page::EPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## PsDocument::CropEps(System::String, System::ArrayPtr\<float\>) method
+## PsDocument::CropEps(const System::String\&, const System::ArrayPtr\<float\>\&) method
 
 
 Crops given [PsDocument](../) as [EPS](../../) file. It saves initial [EPS](../../) file with updated existing %BoundingBox or new one will be created.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::CropEps(System::String outEpsFilePath, System::ArrayPtr<float> cropBox)
+void Aspose::Page::EPS::PsDocument::CropEps(const System::String &outEpsFilePath, const System::ArrayPtr<float> &cropBox)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| outEpsFilePath | System::String | The output [EPS](../../) file path. |
-| cropBox | System::ArrayPtr\<float\> | The crop box (x0, y0, x, y). |
+| outEpsFilePath | const System::String\& | The output [EPS](../../) file path. |
+| cropBox | const System::ArrayPtr\<float\>\& | The crop box (x0, y0, x, y). |
 
 ## See Also
 

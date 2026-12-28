@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.xpsmodel/xpselement/iterator_holder_type/
 A collection type whose iterator types is used as iterator types in the current collection.
 
 ```cpp
-using Aspose::Page::XPS::XpsModel::XpsElement::iterator_holder_type =  System::Collections::Generic::List<System::SharedPtr<XpsContentElement>>
+using Aspose::Page::XPS::XpsModel::XpsElement::iterator_holder_type = System::Collections::Generic::List<System::SharedPtr<XpsContentElement>>
 ```
 
 ## See Also

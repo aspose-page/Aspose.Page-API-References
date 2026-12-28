@@ -13,13 +13,13 @@ url: /cpp/aspose.page/externalfontcache/createfontbyfamilyname/
 Fetches [DrFont](../) by font family name, size, style and font capitals.
 
 ```cpp
-static System::SharedPtr<System::Drawing::Font> Aspose::Page::ExternalFontCache::CreateFontByFamilyName(System::String familyName, float size, System::Drawing::FontStyle style)
+static System::SharedPtr<System::Drawing::Font> Aspose::Page::ExternalFontCache::CreateFontByFamilyName(const System::String &familyName, float size, System::Drawing::FontStyle style)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| familyName | System::String | [Font](../../../aspose.page.font/) family name. |
+| familyName | const System::String\& | [Font](../../../aspose.page.font/) family name. |
 | sizePoints | float | [Font](../../../aspose.page.font/) size in points (one point is 1/72 of inch). |
 | style | System::Drawing::FontStyle | [Font](../../../aspose.page.font/) style. |
 

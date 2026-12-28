@@ -4,7 +4,7 @@ linktitle: ToUpper
 second_title: Aspose.Page for C++
 description: 'System::String::ToUpper method. Converts all string''s characters to upper case in C++.'
 type: docs
-weight: 5400
+weight: 5500
 url: /cpp/system/string/toupper/
 ---
 ## String::ToUpper() const method
@@ -23,7 +23,6 @@ Converted string.
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)
@@ -47,7 +46,6 @@ Converted string.
 
 ## See Also
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)

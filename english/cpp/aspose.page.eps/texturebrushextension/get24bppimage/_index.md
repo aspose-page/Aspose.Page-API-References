@@ -13,7 +13,7 @@ url: /cpp/aspose.page.eps/texturebrushextension/get24bppimage/
 
 
 ```cpp
-static System::SharedPtr<System::Drawing::Bitmap> Aspose::Page::EPS::TextureBrushExtension::Get24bppImage(System::SharedPtr<System::Drawing::TextureBrush> brush)
+static System::SharedPtr<System::Drawing::Bitmap> Aspose::Page::EPS::TextureBrushExtension::Get24bppImage(const System::SharedPtr<System::Drawing::TextureBrush> &brush)
 ```
 
 ## See Also

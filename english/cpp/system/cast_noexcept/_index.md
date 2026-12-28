@@ -4,7 +4,7 @@ linktitle: Cast_noexcept
 second_title: Aspose.Page for C++
 description: 'System::Cast_noexcept method. Performs cast on SmartPtr objects in C++.'
 type: docs
-weight: 15400
+weight: 16800
 url: /cpp/system/cast_noexcept/
 ---
 ## System::Cast_noexcept method

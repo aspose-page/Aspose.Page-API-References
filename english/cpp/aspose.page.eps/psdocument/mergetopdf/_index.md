@@ -7,21 +7,21 @@ type: docs
 weight: 3700
 url: /cpp/aspose.page.eps/psdocument/mergetopdf/
 ---
-## PsDocument::MergeToPdf(System::SharedPtr\<System::IO::Stream\>, System::ArrayPtr\<System::String\>, System::SharedPtr\<SaveOptions\>) method
+## PsDocument::MergeToPdf(const System::SharedPtr\<System::IO::Stream\>\&, const System::ArrayPtr\<System::String\>\&, const System::SharedPtr\<SaveOptions\>\&) method
 
 
 Merges PS/EPS files to a device.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::MergeToPdf(System::SharedPtr<System::IO::Stream> pdfStream, System::ArrayPtr<System::String> filesForMerge, System::SharedPtr<SaveOptions> options)
+void Aspose::Page::EPS::PsDocument::MergeToPdf(const System::SharedPtr<System::IO::Stream> &pdfStream, const System::ArrayPtr<System::String> &filesForMerge, const System::SharedPtr<SaveOptions> &options)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filesForMerge | System::SharedPtr\<System::IO::Stream\> | PS/EPS files for merging with this file to an output device. |
-| pdfStream | System::ArrayPtr\<System::String\> | An output PDF stream. |
-| options | System::SharedPtr\<SaveOptions\> | Contains flags that specify output of errors thrown during conversion. |
+| filesForMerge | const System::SharedPtr\<System::IO::Stream\>\& | PS/EPS files for merging with this file to an output device. |
+| pdfStream | const System::ArrayPtr\<System::String\>\& | An output PDF stream. |
+| options | const System::SharedPtr\<SaveOptions\>\& | Contains flags that specify output of errors thrown during conversion. |
 
 ## See Also
 
@@ -33,21 +33,21 @@ void Aspose::Page::EPS::PsDocument::MergeToPdf(System::SharedPtr<System::IO::Str
 * Class [PsDocument](../)
 * Namespace [Aspose::Page::EPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## PsDocument::MergeToPdf(System::String, System::ArrayPtr\<System::String\>, System::SharedPtr\<SaveOptions\>) method
+## PsDocument::MergeToPdf(const System::String\&, const System::ArrayPtr\<System::String\>\&, const System::SharedPtr\<SaveOptions\>\&) method
 
 
 Merges PS/EPS files to a device.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::MergeToPdf(System::String outPdfFilePath, System::ArrayPtr<System::String> filesForMerge, System::SharedPtr<SaveOptions> options)
+void Aspose::Page::EPS::PsDocument::MergeToPdf(const System::String &outPdfFilePath, const System::ArrayPtr<System::String> &filesForMerge, const System::SharedPtr<SaveOptions> &options)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filesForMerge | System::String | PS/EPS files for merging with this file to an output device. |
-| outPdfFilePath | System::ArrayPtr\<System::String\> | An output PDF file path. |
-| options | System::SharedPtr\<SaveOptions\> | Contains flags that specify output of errors thrown during conversion. |
+| filesForMerge | const System::String\& | PS/EPS files for merging with this file to an output device. |
+| outPdfFilePath | const System::ArrayPtr\<System::String\>\& | An output PDF file path. |
+| options | const System::SharedPtr\<SaveOptions\>\& | Contains flags that specify output of errors thrown during conversion. |
 
 ## See Also
 

@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/printticketelement/printticketelement/
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::PrintTicketElement::PrintTicketElement(System::String name)
+Aspose::Page::XPS::XpsMetadata::PrintTicketElement::PrintTicketElement(const System::String &name)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | System::String | The name of the element according to some XML schema (Microsoft Print Schema Framework or other). |
+| name | const System::String\& | The name of the element according to some XML schema (Microsoft Print Schema Framework or other). |
 
 ## See Also
 

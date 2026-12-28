@@ -13,13 +13,13 @@ url: /cpp/aspose.page.eps/psdocument/setpagedevice/
 Sets page device parameters (see operator "setpagedevice" PostScript spesification). Among these can be page size and color etc.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::SetPageDevice(System::SharedPtr<System::Collections::Generic::Dictionary<System::String, System::SharedPtr<System::Object>>> pageParams)
+void Aspose::Page::EPS::PsDocument::SetPageDevice(const System::SharedPtr<System::Collections::Generic::Dictionary<System::String, System::SharedPtr<System::Object>>> &pageParams)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| pageParams | System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\> | Parameters of the page. In this dictionary can be page size and color etc |
+| pageParams | const System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>\& | Parameters of the page. In this dictionary can be page size and color etc |
 
 ## See Also
 

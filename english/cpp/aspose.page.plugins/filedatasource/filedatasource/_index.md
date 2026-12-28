@@ -13,13 +13,13 @@ url: /cpp/aspose.page.plugins/filedatasource/filedatasource/
 Initializes new file data source with the specified path.
 
 ```cpp
-Aspose::Page::Plugins::FileDataSource::FileDataSource(System::String path)
+Aspose::Page::Plugins::FileDataSource::FileDataSource(const System::String &path)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| path | System::String | A string representing the path to the source file. |
+| path | const System::String\& | A string representing the path to the source file. |
 
 ## See Also
 

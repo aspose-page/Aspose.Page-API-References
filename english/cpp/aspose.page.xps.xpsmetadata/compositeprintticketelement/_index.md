@@ -20,8 +20,8 @@ class CompositePrintTicketElement : public Aspose::Page::XPS::XpsMetadata::Print
 
 | Method | Description |
 | --- | --- |
-| [CompositePrintTicketElement](./compositeprintticketelement/)(System::String, const System::ArrayPtr\<System::SharedPtr\<IPrintTicketElementChild\>\>\&) | Creates a new instance. |
-| [CompositePrintTicketElement](./compositeprintticketelement/)(System::SharedPtr\<CompositePrintTicketElement\>) | Clones this element instance. |
+| [CompositePrintTicketElement](./compositeprintticketelement/)(const System::String\&, const System::ArrayPtr\<System::SharedPtr\<IPrintTicketElementChild\>\>\&) | Creates a new instance. |
+| [CompositePrintTicketElement](./compositeprintticketelement/)(const System::SharedPtr\<CompositePrintTicketElement\>\&) | Clones this element instance. |
 ## See Also
 
 * Class [PrintTicketElement](../printticketelement/)

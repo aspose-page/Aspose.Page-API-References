@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.xpsmodel/xpspath/set_data/
 Returns/sets the geometry of the path.
 
 ```cpp
-void Aspose::Page::XPS::XpsModel::XpsPath::set_Data(System::SharedPtr<XpsPathGeometry> value)
+void Aspose::Page::XPS::XpsModel::XpsPath::set_Data(const System::SharedPtr<XpsPathGeometry> &value)
 ```
 
 ## See Also

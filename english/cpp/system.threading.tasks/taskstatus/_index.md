@@ -4,7 +4,7 @@ linktitle: TaskStatus
 second_title: Aspose.Page for C++
 description: 'How to use System::Threading::Tasks::TaskStatus enum in C++.'
 type: docs
-weight: 600
+weight: 900
 url: /cpp/system.threading.tasks/taskstatus/
 ---
 ## TaskStatus enum

@@ -33,7 +33,7 @@ class XpsElement : public Aspose::Page::XPS::XpsModel::XpsObject,
 | [get_Parent](./get_parent/)() const |  |
 | [GetEnumerator](./getenumerator/)() override | Implementation of [System::Collections::Generic::IEnumerable<XpsContentElement>](../../system.collections.generic/ienumerable/) interface. |
 | [idx_get](./idx_get/)(int32_t) | Provides access to element's children by index *i* . |
-| [set_Parent](./set_parent/)(System::SharedPtr\<XpsElement\>) |  |
+| [set_Parent](./set_parent/)(const System::SharedPtr\<XpsElement\>\&) |  |
 | [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Gets iterator pointing to the first element (if any)of the const-qualified instance of the collection. |
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Gets iterator pointing to the first element (if any) of the collection. |
 | [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | Gets iterator pointing right after the last element (if any)of the const-qualified instance of the collection. |

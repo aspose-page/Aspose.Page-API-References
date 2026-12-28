@@ -7,19 +7,19 @@ type: docs
 weight: 1800
 url: /cpp/aspose.page.xps/xpsdocument/createimagebrush/
 ---
-## XpsDocument::CreateImageBrush(System::SharedPtr\<XpsModel::XpsImage\>, System::Drawing::RectangleF, System::Drawing::RectangleF) method
+## XpsDocument::CreateImageBrush(const System::SharedPtr\<XpsModel::XpsImage\>\&, System::Drawing::RectangleF, System::Drawing::RectangleF) method
 
 
 Creates a new image brush.
 
 ```cpp
-System::SharedPtr<XpsModel::XpsImageBrush> Aspose::Page::XPS::XpsDocument::CreateImageBrush(System::SharedPtr<XpsModel::XpsImage> image, System::Drawing::RectangleF viewbox, System::Drawing::RectangleF viewport)
+System::SharedPtr<XpsModel::XpsImageBrush> Aspose::Page::XPS::XpsDocument::CreateImageBrush(const System::SharedPtr<XpsModel::XpsImage> &image, System::Drawing::RectangleF viewbox, System::Drawing::RectangleF viewport)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| image | System::SharedPtr\<XpsModel::XpsImage\> | An image resource. |
+| image | const System::SharedPtr\<XpsModel::XpsImage\>\& | An image resource. |
 | viewbox | System::Drawing::RectangleF | The position and dimensions of the brush's source content. |
 | viewport | System::Drawing::RectangleF | The region in the containing coordinate space of the prime brush tile that is (possibly repeatedly) applied to fill the region to which the brush is applied |
 
@@ -36,19 +36,19 @@ New image brush.
 * Class [XpsDocument](../)
 * Namespace [Aspose::Page::XPS](../../)
 * Library [Aspose.Page for C++](../../../)
-## XpsDocument::CreateImageBrush(System::String, System::Drawing::RectangleF, System::Drawing::RectangleF) method
+## XpsDocument::CreateImageBrush(const System::String\&, System::Drawing::RectangleF, System::Drawing::RectangleF) method
 
 
 Creates a new image brush.
 
 ```cpp
-System::SharedPtr<XpsModel::XpsImageBrush> Aspose::Page::XPS::XpsDocument::CreateImageBrush(System::String imagePath, System::Drawing::RectangleF viewbox, System::Drawing::RectangleF viewport)
+System::SharedPtr<XpsModel::XpsImageBrush> Aspose::Page::XPS::XpsDocument::CreateImageBrush(const System::String &imagePath, System::Drawing::RectangleF viewbox, System::Drawing::RectangleF viewport)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| imagePath | System::String | The path to the image to take as a brush tile. |
+| imagePath | const System::String\& | The path to the image to take as a brush tile. |
 | viewbox | System::Drawing::RectangleF | The position and dimensions of the brush's source content. |
 | viewport | System::Drawing::RectangleF | The region in the containing coordinate space of the prime brush tile that is (possibly repeatedly) applied to fill the region to which the brush is applied |
 

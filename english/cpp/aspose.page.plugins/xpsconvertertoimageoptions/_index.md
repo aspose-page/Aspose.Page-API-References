@@ -27,7 +27,7 @@ class XpsConverterToImageOptions : public Aspose::Page::Plugins::XpsConverterOpt
 | [get_Size](./get_size/)() const | Gets/sets the size of the resulting image. |
 | [get_SmoothingMode](./get_smoothingmode/)() const | Gets/sets the smoothing mode for rendering image. |
 | [set_ImageFormat](./set_imageformat/)(Aspose::Page::Drawing::Imaging::ImageFormat) | Gets/sets the image type. |
-| [set_PageNumbers](./set_pagenumbers/)(System::ArrayPtr\<int32_t\>) | Gets/sets the array of numbers of pages in [XPS](../../aspose.page.xps/) document to convert. If not set all pages will be converted. |
+| [set_PageNumbers](./set_pagenumbers/)(const System::ArrayPtr\<int32_t\>\&) | Gets/sets the array of numbers of pages in [XPS](../../aspose.page.xps/) document to convert. If not set all pages will be converted. |
 | [set_Resolution](./set_resolution/)(float) | Gets/sets the image resolution. |
 | [set_Size](./set_size/)(System::Drawing::Size) | Gets/sets the size of the resulting image. |
 | [set_SmoothingMode](./set_smoothingmode/)(System::Nullable\<System::Drawing::Drawing2D::SmoothingMode\>) | Gets/sets the smoothing mode for rendering image. |

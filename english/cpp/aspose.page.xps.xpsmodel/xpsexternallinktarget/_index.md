@@ -21,7 +21,7 @@ class XpsExternalLinkTarget : public Aspose::Page::XPS::XpsModel::XpsHyperlinkTa
 | Method | Description |
 | --- | --- |
 | [get_TargetUri](./get_targeturi/)() const | Gets the target URI. |
-| [XpsExternalLinkTarget](./xpsexternallinktarget/)(System::String) | Creates the new instance. |
+| [XpsExternalLinkTarget](./xpsexternallinktarget/)(const System::String\&) | Creates the new instance. |
 ## See Also
 
 * Class [XpsHyperlinkTarget](../xpshyperlinktarget/)

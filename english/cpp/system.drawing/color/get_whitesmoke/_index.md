@@ -19,6 +19,5 @@ static Color System::Drawing::Color::get_WhiteSmoke()
 ## See Also
 
 * Class [Color](../)
-* Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Page for C++](../../../)

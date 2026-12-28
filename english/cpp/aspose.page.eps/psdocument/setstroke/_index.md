@@ -13,13 +13,13 @@ url: /cpp/aspose.page.eps/psdocument/setstroke/
 Sets stroke in current graphics state.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::SetStroke(System::SharedPtr<System::Drawing::Pen> stroke)
+void Aspose::Page::EPS::PsDocument::SetStroke(const System::SharedPtr<System::Drawing::Pen> &stroke)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stroke | System::SharedPtr\<System::Drawing::Pen\> | The stroke. |
+| stroke | const System::SharedPtr\<System::Drawing::Pen\>\& | The stroke. |
 
 ## See Also
 

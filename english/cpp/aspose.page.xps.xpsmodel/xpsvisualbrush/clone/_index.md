@@ -25,6 +25,5 @@ Clone of this visual brush.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XpsVisualBrush](../)
-* Class [XpsVisualBrush](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

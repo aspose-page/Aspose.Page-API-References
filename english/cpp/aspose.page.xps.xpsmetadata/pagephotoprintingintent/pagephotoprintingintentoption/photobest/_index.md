@@ -10,7 +10,7 @@ url: /cpp/aspose.page.xps.xpsmetadata/pagephotoprintingintent/pagephotoprintingi
 ## PhotoBest field
 
 
-Best Quality Photoprinting (Provided mostly for marketing reasons; utilizes the highest capabilities of the device)
+Best Quality Photoprinting (Provided mostly for marketing reasons; utilizes the highest capabilities of the device).
 
 ```cpp
 static System::SharedPtr<PagePhotoPrintingIntent::PagePhotoPrintingIntentOption> Aspose::Page::XPS::XpsMetadata::PagePhotoPrintingIntent::PagePhotoPrintingIntentOption::PhotoBest

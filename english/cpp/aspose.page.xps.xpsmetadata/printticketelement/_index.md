@@ -21,7 +21,7 @@ class PrintTicketElement : public virtual Aspose::Page::XPS::XpsMetadata::IPrint
 | Method | Description |
 | --- | --- |
 | [get_Name](./get_name/)() override | Gets the element name. |
-| [PrintTicketElement](./printticketelement/)(System::String) | Creates a new instance. |
+| [PrintTicketElement](./printticketelement/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [IPrintTicketElementChild](../iprintticketelementchild/)

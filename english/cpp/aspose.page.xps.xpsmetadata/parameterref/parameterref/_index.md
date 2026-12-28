@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/parameterref/parameterref/
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::ParameterRef::ParameterRef(System::String name)
+Aspose::Page::XPS::XpsMetadata::ParameterRef::ParameterRef(const System::String &name)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | System::String | A parameter name. |
+| name | const System::String\& | A parameter name. |
 
 ## See Also
 

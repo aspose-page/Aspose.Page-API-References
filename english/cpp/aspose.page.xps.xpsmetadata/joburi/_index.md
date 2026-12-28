@@ -20,7 +20,7 @@ class JobURI : public Aspose::Page::XPS::XpsMetadata::URIProperty
 
 | Method | Description |
 | --- | --- |
-| [JobURI](./joburi/)(System::String) | Creates a new instance. |
+| [JobURI](./joburi/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [URIProperty](../uriproperty/)

@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/staple/stapleoption/stapleoption/
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::Staple::StapleOption::StapleOption(System::String optionName, const System::ArrayPtr<System::SharedPtr<Staple::IStapleOptionItem>> &items)
+Aspose::Page::XPS::XpsMetadata::Staple::StapleOption::StapleOption(const System::String &optionName, const System::ArrayPtr<System::SharedPtr<Staple::IStapleOptionItem>> &items)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| optionName | System::String | An options name. |
+| optionName | const System::String\& | An options name. |
 | items | const System::ArrayPtr\<System::SharedPtr\<Staple::IStapleOptionItem\>\>\& | An arbitrary array of [IStapleOptionItem](../../istapleoptionitem/) instances. |
 
 ## See Also

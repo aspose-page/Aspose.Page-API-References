@@ -22,10 +22,10 @@ class PageAPI : public Aspose::Page::XPS::Features::EventBasedModifications::IMo
 | --- | --- |
 | [Add](./add/)(T) | Adds a content element (Canvas, Path, or Glyphs). |
 | [AddCanvas](./addcanvas/)() | Adds a new canvas to the page. |
-| [AddGlyphs](./addglyphs/)(System::String, float, System::Drawing::FontStyle, float, float, System::String) | Adds new glyphs to the page. |
-| [AddGlyphs](./addglyphs/)(System::SharedPtr\<XpsModel::XpsFont\>, float, float, float, System::String) | Adds new glyphs to the page. |
-| [AddOutlineEntry](./addoutlineentry/)(System::String, int32_t, int32_t) | Adds an outline entry to the document. |
-| [AddPath](./addpath/)(System::SharedPtr\<XpsModel::XpsPathGeometry\>) | Adds a new path to the page. |
+| [AddGlyphs](./addglyphs/)(const System::String\&, float, System::Drawing::FontStyle, float, float, const System::String\&) | Adds new glyphs to the page. |
+| [AddGlyphs](./addglyphs/)(const System::SharedPtr\<XpsModel::XpsFont\>\&, float, float, float, const System::String\&) | Adds new glyphs to the page. |
+| [AddOutlineEntry](./addoutlineentry/)(const System::String\&, int32_t, int32_t) | Adds an outline entry to the document. |
+| [AddPath](./addpath/)(const System::SharedPtr\<XpsModel::XpsPathGeometry\>\&) | Adds a new path to the page. |
 | [CreateArcSegment](./createarcsegment/)(System::Drawing::PointF, System::Drawing::SizeF, float, bool, XpsModel::XpsSweepDirection, bool) | Creates a new elliptical arc segment. |
 | [CreateCanvas](./createcanvas/)() | Creates a new canvas. |
 | [CreateColor](./createcolor/)(System::Drawing::Color) | Creates a new color. |
@@ -33,31 +33,31 @@ class PageAPI : public Aspose::Page::XPS::Features::EventBasedModifications::IMo
 | [CreateColor](./createcolor/)(int32_t, int32_t, int32_t) | Creates a new color in sRGB color space. |
 | [CreateColor](./createcolor/)(float, float, float, float) | Creates a new color in scRGB color space. |
 | [CreateColor](./createcolor/)(float, float, float) | Creates a new color in scRGB color space. |
-| [CreateColor](./createcolor/)(System::String, const System::ArrayPtr\<float\>\&) | Creates a new color in ICC based color space. |
-| [CreateColor](./createcolor/)(System::SharedPtr\<XpsModel::XpsIccProfile\>, const System::ArrayPtr\<float\>\&) | Creates a new color in ICC based color space. |
-| [CreateGlyphs](./createglyphs/)(System::String, float, System::Drawing::FontStyle, float, float, System::String) | Creates new glyphs. |
-| [CreateGlyphs](./createglyphs/)(System::SharedPtr\<XpsModel::XpsFont\>, float, float, float, System::String) | Creates new glyphs. |
-| [CreateGradientStop](./creategradientstop/)(System::SharedPtr\<XpsModel::XpsColor\>, float) | Creates a new gradient stop. |
+| [CreateColor](./createcolor/)(const System::String\&, const System::ArrayPtr\<float\>\&) | Creates a new color in ICC based color space. |
+| [CreateColor](./createcolor/)(const System::SharedPtr\<XpsModel::XpsIccProfile\>\&, const System::ArrayPtr\<float\>\&) | Creates a new color in ICC based color space. |
+| [CreateGlyphs](./createglyphs/)(const System::String\&, float, System::Drawing::FontStyle, float, float, const System::String\&) | Creates new glyphs. |
+| [CreateGlyphs](./createglyphs/)(const System::SharedPtr\<XpsModel::XpsFont\>\&, float, float, float, const System::String\&) | Creates new glyphs. |
+| [CreateGradientStop](./creategradientstop/)(const System::SharedPtr\<XpsModel::XpsColor\>\&, float) | Creates a new gradient stop. |
 | [CreateGradientStop](./creategradientstop/)(System::Drawing::Color, float) | Creates a new gradient stop. |
-| [CreateImageBrush](./createimagebrush/)(System::SharedPtr\<XpsModel::XpsImage\>, System::Drawing::RectangleF, System::Drawing::RectangleF) | Creates a new image brush. |
-| [CreateImageBrush](./createimagebrush/)(System::String, System::Drawing::RectangleF, System::Drawing::RectangleF) | Creates a new image brush. |
-| [CreateLinearGradientBrush](./createlineargradientbrush/)(System::SharedPtr\<System::Collections::Generic::List\<System::SharedPtr\<XpsModel::XpsGradientStop\>\>\>, System::Drawing::PointF, System::Drawing::PointF) | Creates a new linear gradient brush. |
+| [CreateImageBrush](./createimagebrush/)(const System::SharedPtr\<XpsModel::XpsImage\>\&, System::Drawing::RectangleF, System::Drawing::RectangleF) | Creates a new image brush. |
+| [CreateImageBrush](./createimagebrush/)(const System::String\&, System::Drawing::RectangleF, System::Drawing::RectangleF) | Creates a new image brush. |
+| [CreateLinearGradientBrush](./createlineargradientbrush/)(const System::SharedPtr\<System::Collections::Generic::List\<System::SharedPtr\<XpsModel::XpsGradientStop\>\>\>\&, System::Drawing::PointF, System::Drawing::PointF) | Creates a new linear gradient brush. |
 | [CreateLinearGradientBrush](./createlineargradientbrush/)(System::Drawing::PointF, System::Drawing::PointF) | Creates a new linear gradient brush. |
 | [CreateMatrix](./creatematrix/)(float, float, float, float, float, float) | Creates a new affine transformation matrix. |
-| [CreatePath](./createpath/)(System::SharedPtr\<XpsModel::XpsPathGeometry\>) | Creates a new path. |
+| [CreatePath](./createpath/)(const System::SharedPtr\<XpsModel::XpsPathGeometry\>\&) | Creates a new path. |
 | [CreatePathFigure](./createpathfigure/)(System::Drawing::PointF, bool) | Creates a new path figure. |
-| [CreatePathFigure](./createpathfigure/)(System::Drawing::PointF, System::SharedPtr\<System::Collections::Generic::List\<System::SharedPtr\<XpsModel::XpsPathSegment\>\>\>, bool) | Creates a new path figure. |
-| [CreatePathGeometry](./createpathgeometry/)(System::String) | Creates a new path geometry specified with abbreviated form. |
+| [CreatePathFigure](./createpathfigure/)(System::Drawing::PointF, const System::SharedPtr\<System::Collections::Generic::List\<System::SharedPtr\<XpsModel::XpsPathSegment\>\>\>\&, bool) | Creates a new path figure. |
+| [CreatePathGeometry](./createpathgeometry/)(const System::String\&) | Creates a new path geometry specified with abbreviated form. |
 | [CreatePathGeometry](./createpathgeometry/)() | Creates a new path geometry. |
-| [CreatePathGeometry](./createpathgeometry/)(System::SharedPtr\<System::Collections::Generic::List\<System::SharedPtr\<XpsModel::XpsPathFigure\>\>\>) | Creates a new path geometry with specified list of path figures. |
-| [CreatePolyBezierSegment](./createpolybeziersegment/)(System::ArrayPtr\<System::Drawing::PointF\>, bool) | Creates a new set of cubic Bézier curves. |
-| [CreatePolyLineSegment](./createpolylinesegment/)(System::ArrayPtr\<System::Drawing::PointF\>, bool) | Creates a new polygonal drawing containing an arbitrary number of individual vertices. |
-| [CreatePolyQuadraticBezierSegment](./createpolyquadraticbeziersegment/)(System::ArrayPtr\<System::Drawing::PointF\>, bool) | Creates a new set of quadratic Bézier curves from the previous point in the path figure through a set of vertices, using specified control points. |
-| [CreateRadialGradientBrush](./createradialgradientbrush/)(System::SharedPtr\<System::Collections::Generic::List\<System::SharedPtr\<XpsModel::XpsGradientStop\>\>\>, System::Drawing::PointF, System::Drawing::PointF, float, float) | Creates a new radial gradient brush. |
+| [CreatePathGeometry](./createpathgeometry/)(const System::SharedPtr\<System::Collections::Generic::List\<System::SharedPtr\<XpsModel::XpsPathFigure\>\>\>\&) | Creates a new path geometry with specified list of path figures. |
+| [CreatePolyBezierSegment](./createpolybeziersegment/)(const System::ArrayPtr\<System::Drawing::PointF\>\&, bool) | Creates a new set of cubic Bézier curves. |
+| [CreatePolyLineSegment](./createpolylinesegment/)(const System::ArrayPtr\<System::Drawing::PointF\>\&, bool) | Creates a new polygonal drawing containing an arbitrary number of individual vertices. |
+| [CreatePolyQuadraticBezierSegment](./createpolyquadraticbeziersegment/)(const System::ArrayPtr\<System::Drawing::PointF\>\&, bool) | Creates a new set of quadratic Bézier curves from the previous point in the path figure through a set of vertices, using specified control points. |
+| [CreateRadialGradientBrush](./createradialgradientbrush/)(const System::SharedPtr\<System::Collections::Generic::List\<System::SharedPtr\<XpsModel::XpsGradientStop\>\>\>\&, System::Drawing::PointF, System::Drawing::PointF, float, float) | Creates a new radial gradient brush. |
 | [CreateRadialGradientBrush](./createradialgradientbrush/)(System::Drawing::PointF, System::Drawing::PointF, float, float) | Creates a new radial gradient brush. |
-| [CreateSolidColorBrush](./createsolidcolorbrush/)(System::SharedPtr\<XpsModel::XpsColor\>) | Creates a new solid color brush. |
+| [CreateSolidColorBrush](./createsolidcolorbrush/)(const System::SharedPtr\<XpsModel::XpsColor\>\&) | Creates a new solid color brush. |
 | [CreateSolidColorBrush](./createsolidcolorbrush/)(System::Drawing::Color) | Creates a new solid color brush. |
-| [CreateVisualBrush](./createvisualbrush/)(System::SharedPtr\<XpsModel::XpsContentElement\>, System::Drawing::RectangleF, System::Drawing::RectangleF) | Creates a new visual brush. |
+| [CreateVisualBrush](./createvisualbrush/)(const System::SharedPtr\<XpsModel::XpsContentElement\>\&, System::Drawing::RectangleF, System::Drawing::RectangleF) | Creates a new visual brush. |
 | [get_Height](./get_height/)() | Returns/sets the height of the page, expressed as a real number in units of the effective coordinate space. |
 | [get_PageCount](./get_pagecount/)() | Returns the number of pages in the active document. |
 | [get_TotalPageCount](./get_totalpagecount/)() | Returns the total number of pages in all documents inside [XPS](../../aspose.page.xps/) document. |
@@ -65,9 +65,9 @@ class PageAPI : public Aspose::Page::XPS::Features::EventBasedModifications::IMo
 | [get_Width](./get_width/)() | Returns/sets the width of the page, expressed as a real number in units of the effective coordinate space. |
 | [Insert](./insert/)(int32_t, T) | Inserts an element (Canvas, Path, or Glyphs) to the page at *index*  position. |
 | [InsertCanvas](./insertcanvas/)(int32_t) | Inserts a new canvas to the page at *index*  position. |
-| [InsertGlyphs](./insertglyphs/)(int32_t, System::String, float, System::Drawing::FontStyle, float, float, System::String) | Inserts new glyphs to the page at *index*  position. |
-| [InsertGlyphs](./insertglyphs/)(int32_t, System::SharedPtr\<XpsModel::XpsFont\>, float, float, float, System::String) | Inserts new glyphs to the page at *index*  position. |
-| [InsertPath](./insertpath/)(int32_t, System::SharedPtr\<XpsModel::XpsPathGeometry\>) | Inserts a new path to the page at *index*  position. |
+| [InsertGlyphs](./insertglyphs/)(int32_t, const System::String\&, float, System::Drawing::FontStyle, float, float, const System::String\&) | Inserts new glyphs to the page at *index*  position. |
+| [InsertGlyphs](./insertglyphs/)(int32_t, const System::SharedPtr\<XpsModel::XpsFont\>\&, float, float, float, const System::String\&) | Inserts new glyphs to the page at *index*  position. |
+| [InsertPath](./insertpath/)(int32_t, const System::SharedPtr\<XpsModel::XpsPathGeometry\>\&) | Inserts a new path to the page at *index*  position. |
 | [Remove](./remove/)(T) | Removes an element from the page. |
 | [RemoveAt](./removeat/)(int32_t) | Removes an element at *index*  position from the page. |
 | [set_Height](./set_height/)(float) | Returns/sets the height of the page, expressed as a real number in units of the effective coordinate space. |

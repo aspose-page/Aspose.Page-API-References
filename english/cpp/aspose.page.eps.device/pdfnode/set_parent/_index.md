@@ -13,13 +13,12 @@ url: /cpp/aspose.page.eps.device/pdfnode/set_parent/
 
 
 ```cpp
-void Aspose::Page::EPS::Device::PdfNode::set_Parent(System::SharedPtr<PdfNode> value)
+void Aspose::Page::EPS::Device::PdfNode::set_Parent(const System::SharedPtr<PdfNode> &value)
 ```
 
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [PdfNode](../)
 * Class [PdfNode](../)
 * Namespace [Aspose::Page::EPS::Device](../../)
 * Library [Aspose.Page for C++](../../../)

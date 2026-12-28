@@ -13,14 +13,14 @@ url: /cpp/aspose.page.xps/xpsdocument/insertpath/
 Inserts a new path to the active page at *index*  position.
 
 ```cpp
-System::SharedPtr<XpsModel::XpsPath> Aspose::Page::XPS::XpsDocument::InsertPath(int32_t index, System::SharedPtr<XpsModel::XpsPathGeometry> data)
+System::SharedPtr<XpsModel::XpsPath> Aspose::Page::XPS::XpsDocument::InsertPath(int32_t index, const System::SharedPtr<XpsModel::XpsPathGeometry> &data)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int32_t | Position at which a new path should be inserted. |
-| data | System::SharedPtr\<XpsModel::XpsPathGeometry\> | The geometry of the path. |
+| data | const System::SharedPtr\<XpsModel::XpsPathGeometry\>\& | The geometry of the path. |
 
 ### ReturnValue
 

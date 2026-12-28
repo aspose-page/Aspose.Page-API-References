@@ -4,7 +4,7 @@ linktitle: Byte
 second_title: Aspose.Page for C++
 description: 'System::Byte class. Contains methods to work with the unsigned 8-bit integer in C++.'
 type: docs
-weight: 1100
+weight: 1300
 url: /cpp/system/byte/
 ---
 ## Byte class

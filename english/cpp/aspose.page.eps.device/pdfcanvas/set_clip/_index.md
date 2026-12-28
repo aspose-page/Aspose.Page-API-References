@@ -13,7 +13,7 @@ url: /cpp/aspose.page.eps.device/pdfcanvas/set_clip/
 
 
 ```cpp
-void Aspose::Page::EPS::Device::PdfCanvas::set_Clip(System::SharedPtr<System::Drawing::Drawing2D::GraphicsPath> value)
+void Aspose::Page::EPS::Device::PdfCanvas::set_Clip(const System::SharedPtr<System::Drawing::Drawing2D::GraphicsPath> &value)
 ```
 
 ## See Also

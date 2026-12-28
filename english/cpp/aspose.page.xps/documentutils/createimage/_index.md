@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps/documentutils/createimage/
 Creates a rectangular path filled with an image.
 
 ```cpp
-System::SharedPtr<XpsModel::XpsPath> Aspose::Page::XPS::DocumentUtils::CreateImage(System::String fileName, System::Drawing::RectangleF imageBox, ImageMode mode=Aspose::Page::XPS::ImageMode::FitToBox)
+System::SharedPtr<XpsModel::XpsPath> Aspose::Page::XPS::DocumentUtils::CreateImage(const System::String &fileName, System::Drawing::RectangleF imageBox, ImageMode mode=Aspose::Page::XPS::ImageMode::FitToBox)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fileName | System::String | The name of the image file. |
+| fileName | const System::String\& | The name of the image file. |
 | imageBox | System::Drawing::RectangleF | The image box to fill with the image. |
 | mode | ImageMode | Image fit mode. |
 

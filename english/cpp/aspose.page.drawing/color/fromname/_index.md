@@ -13,13 +13,13 @@ url: /cpp/aspose.page.drawing/color/fromname/
 Creates a [T:Aspose::Page::Drawing::Color](../) structure from the specified name of a predefined color.
 
 ```cpp
-static Aspose::Page::Drawing::Color Aspose::Page::Drawing::Color::FromName(System::String name)
+static Aspose::Page::Drawing::Color Aspose::Page::Drawing::Color::FromName(const System::String &name)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | System::String | A string that is the name of a predefined color. Valid names are the same as the names of the elements of the [T:System::Drawing::KnownColor](../) enumeration. |
+| name | const System::String\& | A string that is the name of a predefined color. Valid names are the same as the names of the elements of the [T:System::Drawing::KnownColor](../) enumeration. |
 
 ### ReturnValue
 

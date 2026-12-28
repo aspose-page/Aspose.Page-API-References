@@ -7,6 +7,54 @@ type: docs
 weight: 100
 url: /cpp/aspose.page.xps.xpsmodel/xpsglyphmapping/xpsglyphmapping/
 ---
+## XpsGlyphMapping::XpsGlyphMapping(const System::SharedPtr\<XpsGlyphsClusterMap\>\&) constructor
+
+
+
+
+```cpp
+Aspose::Page::XPS::XpsModel::XpsGlyphMapping::XpsGlyphMapping(const System::SharedPtr<XpsGlyphsClusterMap> &clusterMap)
+```
+
+## See Also
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [XpsGlyphsClusterMap](../../xpsglyphsclustermap/)
+* Class [XpsGlyphMapping](../)
+* Namespace [Aspose::Page::XPS::XpsModel](../../)
+* Library [Aspose.Page for C++](../../../)
+## XpsGlyphMapping::XpsGlyphMapping(const System::SharedPtr\<XpsGlyphsClusterMap\>\&, float) constructor
+
+
+
+
+```cpp
+Aspose::Page::XPS::XpsModel::XpsGlyphMapping::XpsGlyphMapping(const System::SharedPtr<XpsGlyphsClusterMap> &clusterMap, float advanceWidth)
+```
+
+## See Also
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [XpsGlyphsClusterMap](../../xpsglyphsclustermap/)
+* Class [XpsGlyphMapping](../)
+* Namespace [Aspose::Page::XPS::XpsModel](../../)
+* Library [Aspose.Page for C++](../../../)
+## XpsGlyphMapping::XpsGlyphMapping(const System::SharedPtr\<XpsGlyphsClusterMap\>\&, float, float, float) constructor
+
+
+
+
+```cpp
+Aspose::Page::XPS::XpsModel::XpsGlyphMapping::XpsGlyphMapping(const System::SharedPtr<XpsGlyphsClusterMap> &clusterMap, float advanceWidth, float uOffset, float vOffset)
+```
+
+## See Also
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [XpsGlyphsClusterMap](../../xpsglyphsclustermap/)
+* Class [XpsGlyphMapping](../)
+* Namespace [Aspose::Page::XPS::XpsModel](../../)
+* Library [Aspose.Page for C++](../../../)
 ## XpsGlyphMapping::XpsGlyphMapping(float) constructor
 
 
@@ -46,54 +94,6 @@ Aspose::Page::XPS::XpsModel::XpsGlyphMapping::XpsGlyphMapping(float uOffset, flo
 
 ## See Also
 
-* Class [XpsGlyphMapping](../)
-* Namespace [Aspose::Page::XPS::XpsModel](../../)
-* Library [Aspose.Page for C++](../../../)
-## XpsGlyphMapping::XpsGlyphMapping(System::SharedPtr\<XpsGlyphsClusterMap\>) constructor
-
-
-
-
-```cpp
-Aspose::Page::XPS::XpsModel::XpsGlyphMapping::XpsGlyphMapping(System::SharedPtr<XpsGlyphsClusterMap> clusterMap)
-```
-
-## See Also
-
-* Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XpsGlyphsClusterMap](../../xpsglyphsclustermap/)
-* Class [XpsGlyphMapping](../)
-* Namespace [Aspose::Page::XPS::XpsModel](../../)
-* Library [Aspose.Page for C++](../../../)
-## XpsGlyphMapping::XpsGlyphMapping(System::SharedPtr\<XpsGlyphsClusterMap\>, float) constructor
-
-
-
-
-```cpp
-Aspose::Page::XPS::XpsModel::XpsGlyphMapping::XpsGlyphMapping(System::SharedPtr<XpsGlyphsClusterMap> clusterMap, float advanceWidth)
-```
-
-## See Also
-
-* Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XpsGlyphsClusterMap](../../xpsglyphsclustermap/)
-* Class [XpsGlyphMapping](../)
-* Namespace [Aspose::Page::XPS::XpsModel](../../)
-* Library [Aspose.Page for C++](../../../)
-## XpsGlyphMapping::XpsGlyphMapping(System::SharedPtr\<XpsGlyphsClusterMap\>, float, float, float) constructor
-
-
-
-
-```cpp
-Aspose::Page::XPS::XpsModel::XpsGlyphMapping::XpsGlyphMapping(System::SharedPtr<XpsGlyphsClusterMap> clusterMap, float advanceWidth, float uOffset, float vOffset)
-```
-
-## See Also
-
-* Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XpsGlyphsClusterMap](../../xpsglyphsclustermap/)
 * Class [XpsGlyphMapping](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

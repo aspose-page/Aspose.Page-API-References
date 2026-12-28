@@ -19,6 +19,5 @@ static int64_t System::Decimal::ToOACurrency(const Decimal &value)
 ## See Also
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)

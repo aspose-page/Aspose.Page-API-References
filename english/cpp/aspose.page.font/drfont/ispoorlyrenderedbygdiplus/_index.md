@@ -13,13 +13,13 @@ url: /cpp/aspose.page.font/drfont/ispoorlyrenderedbygdiplus/
 Returns True for "Microsoft Sans Serif" font. This one is poorly rendered by GDI+. See Test286 and Gemini-6959.
 
 ```cpp
-static bool Aspose::Page::Font::DrFont::IsPoorlyRenderedByGdiPlus(System::String fontName)
+static bool Aspose::Page::Font::DrFont::IsPoorlyRenderedByGdiPlus(const System::String &fontName)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fontName | System::String | Name of the font. |
+| fontName | const System::String\& | Name of the font. |
 
 ### ReturnValue
 

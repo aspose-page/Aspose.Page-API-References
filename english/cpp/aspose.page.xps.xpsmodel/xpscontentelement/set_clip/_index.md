@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.xpsmodel/xpscontentelement/set_clip/
 Returns/sets the path geometry instance limiting the rendered region of the element.
 
 ```cpp
-void Aspose::Page::XPS::XpsModel::XpsContentElement::set_Clip(System::SharedPtr<XpsPathGeometry> value)
+void Aspose::Page::XPS::XpsModel::XpsContentElement::set_Clip(const System::SharedPtr<XpsPathGeometry> &value)
 ```
 
 ## See Also

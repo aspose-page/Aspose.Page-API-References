@@ -13,7 +13,7 @@ url: /cpp/aspose.page.eps.util/threadlocal/factory/
 
 
 ```cpp
-using Aspose::Page::EPS::Util::ThreadLocal< T >::Factory =  System::MulticastDelegate<T()>
+using Aspose::Page::EPS::Util::ThreadLocal< T >::Factory = System::MulticastDelegate<T()>
 ```
 
 ## See Also

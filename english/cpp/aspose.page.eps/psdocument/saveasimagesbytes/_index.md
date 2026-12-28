@@ -13,13 +13,13 @@ url: /cpp/aspose.page.eps/psdocument/saveasimagesbytes/
 Saves PS/EPS file to images bytes arrays.
 
 ```cpp
-System::ArrayPtr<System::ArrayPtr<uint8_t>> Aspose::Page::EPS::PsDocument::SaveAsImagesBytes(System::SharedPtr<Device::ImageSaveOptions> options)
+System::ArrayPtr<System::ArrayPtr<uint8_t>> Aspose::Page::EPS::PsDocument::SaveAsImagesBytes(const System::SharedPtr<Device::ImageSaveOptions> &options)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| options | System::SharedPtr\<Device::ImageSaveOptions\> | Contains necessary parameters for saving image and flags that specify output of errors thrown during conversion. |
+| options | const System::SharedPtr\<Device::ImageSaveOptions\>\& | Contains necessary parameters for saving image and flags that specify output of errors thrown during conversion. |
 
 ### ReturnValue
 

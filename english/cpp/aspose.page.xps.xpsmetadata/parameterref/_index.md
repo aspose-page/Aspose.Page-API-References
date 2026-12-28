@@ -21,7 +21,7 @@ class ParameterRef : public Aspose::Page::XPS::XpsMetadata::PrintTicketElement,
 
 | Method | Description |
 | --- | --- |
-| [ParameterRef](./parameterref/)(System::String) | Creates a new instance. |
+| [ParameterRef](./parameterref/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [PrintTicketElement](../printticketelement/)

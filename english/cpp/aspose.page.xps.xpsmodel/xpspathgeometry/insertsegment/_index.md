@@ -13,14 +13,14 @@ url: /cpp/aspose.page.xps.xpsmodel/xpspathgeometry/insertsegment/
 Inserts a path segment to the list of child segments of the last path figure at *index*  position.
 
 ```cpp
-System::SharedPtr<XpsPathSegment> Aspose::Page::XPS::XpsModel::XpsPathGeometry::InsertSegment(int32_t index, System::SharedPtr<XpsPathSegment> segment)
+System::SharedPtr<XpsPathSegment> Aspose::Page::XPS::XpsModel::XpsPathGeometry::InsertSegment(int32_t index, const System::SharedPtr<XpsPathSegment> &segment)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int32_t | Position at which a segment should be inserted. |
-| segment | System::SharedPtr\<XpsPathSegment\> | A path segment to be inserted. |
+| segment | const System::SharedPtr\<XpsPathSegment\>\& | A path segment to be inserted. |
 
 ### ReturnValue
 

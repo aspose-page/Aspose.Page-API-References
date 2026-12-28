@@ -13,7 +13,7 @@ url: /cpp/aspose.page.drawing/size/get_height/
 Gets the vertical component of this [T:Aspose::Page::Drawing::Size](../).
 
 ```cpp
-int32_t Aspose::Page::Drawing::Size::get_Height()
+int32_t Aspose::Page::Drawing::Size::get_Height() const
 ```
 
 

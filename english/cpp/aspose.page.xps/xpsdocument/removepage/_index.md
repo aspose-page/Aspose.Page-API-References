@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps/xpsdocument/removepage/
 Removes a page from the document.
 
 ```cpp
-System::SharedPtr<XpsModel::XpsPage> Aspose::Page::XPS::XpsDocument::RemovePage(System::SharedPtr<XpsModel::XpsPage> page)
+System::SharedPtr<XpsModel::XpsPage> Aspose::Page::XPS::XpsDocument::RemovePage(const System::SharedPtr<XpsModel::XpsPage> &page)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| page | System::SharedPtr\<XpsModel::XpsPage\> | [Page](../../../aspose.page/) to be removed. |
+| page | const System::SharedPtr\<XpsModel::XpsPage\>\& | [Page](../../../aspose.page/) to be removed. |
 
 ### ReturnValue
 

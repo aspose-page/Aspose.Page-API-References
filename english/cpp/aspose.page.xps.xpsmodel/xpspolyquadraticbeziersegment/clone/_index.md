@@ -25,6 +25,5 @@ Clone of this set of quadratic Bézier curves.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XpsPolyQuadraticBezierSegment](../)
-* Class [XpsPolyQuadraticBezierSegment](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

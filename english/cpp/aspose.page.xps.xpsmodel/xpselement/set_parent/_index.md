@@ -13,13 +13,12 @@ url: /cpp/aspose.page.xps.xpsmodel/xpselement/set_parent/
 
 
 ```cpp
-void Aspose::Page::XPS::XpsModel::XpsElement::set_Parent(System::SharedPtr<XpsElement> value)
+void Aspose::Page::XPS::XpsModel::XpsElement::set_Parent(const System::SharedPtr<XpsElement> &value)
 ```
 
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XpsElement](../)
 * Class [XpsElement](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

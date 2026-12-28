@@ -4,7 +4,7 @@ linktitle: FunctionT
 second_title: Aspose.Page for C++
 description: 'System::Threading::Tasks::Task::FunctionT typedef. Internal implementation. Not for user code in C++.'
 type: docs
-weight: 2600
+weight: 2900
 url: /cpp/system.threading.tasks/task/functiont/
 ---
 ## FunctionT typedef
@@ -13,7 +13,7 @@ url: /cpp/system.threading.tasks/task/functiont/
 Internal implementation. Not for user code.
 
 ```cpp
-using System::Threading::Tasks::Task::FunctionT =  std::function<void()>
+using System::Threading::Tasks::Task::FunctionT = std::function<void()>
 ```
 
 ## Remarks

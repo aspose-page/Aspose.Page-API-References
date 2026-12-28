@@ -4,7 +4,7 @@ linktitle: operator[]
 second_title: Aspose.Page for C++
 description: 'System::Text::StringBuilder::operator[] method. Gets character at specified position in C++.'
 type: docs
-weight: 1300
+weight: 1400
 url: /cpp/system.text/stringbuilder/operator[]/
 ---
 ## StringBuilder::operator[] method

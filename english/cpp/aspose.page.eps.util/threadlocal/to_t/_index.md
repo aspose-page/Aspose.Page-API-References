@@ -13,13 +13,12 @@ url: /cpp/aspose.page.eps.util/threadlocal/to_t/
 
 
 ```cpp
-static T Aspose::Page::EPS::Util::ThreadLocal<T>::to_T(System::SharedPtr<ThreadLocal<T>> source)
+static T Aspose::Page::EPS::Util::ThreadLocal<T>::to_T(const System::SharedPtr<ThreadLocal<T>> &source)
 ```
 
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ThreadLocal](../)
 * Class [ThreadLocal](../)
 * Namespace [Aspose::Page::EPS::Util](../../)
 * Library [Aspose.Page for C++](../../../)

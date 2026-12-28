@@ -20,7 +20,7 @@ class DocumentID : public Aspose::Page::XPS::XpsMetadata::IDProperty
 
 | Method | Description |
 | --- | --- |
-| [DocumentID](./documentid/)(System::String) | Creates a new instance. |
+| [DocumentID](./documentid/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [IDProperty](../idproperty/)

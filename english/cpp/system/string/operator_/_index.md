@@ -4,7 +4,7 @@ linktitle: operator<
 second_title: Aspose.Page for C++
 description: 'System::String::operator< method. Order-compares strings in C++.'
 type: docs
-weight: 3000
+weight: 3100
 url: /cpp/system/string/operator_/
 ---
 ## String::operator< method
@@ -28,7 +28,6 @@ true if this is considering less than str, false otherwise.
 ## See Also
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)
 ---
@@ -37,7 +36,7 @@ linktitle: operator>
 second_title: Aspose.Page for C++
 description: 'System::String::operator> method. Order-compares strings in C++.'
 type: docs
-weight: 3300
+weight: 3400
 url: /cpp/system/string/operator_/
 ---
 ## String::operator> method
@@ -60,7 +59,6 @@ true if this is considering more than str, false otherwise.
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)

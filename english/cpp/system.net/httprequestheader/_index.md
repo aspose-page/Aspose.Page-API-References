@@ -4,7 +4,7 @@ linktitle: HttpRequestHeader
 second_title: Aspose.Page for C++
 description: 'System::Net::HttpRequestHeader enum. Enumerates the request headers in C++.'
 type: docs
-weight: 4400
+weight: 4500
 url: /cpp/system.net/httprequestheader/
 ---
 ## HttpRequestHeader enum
@@ -57,7 +57,7 @@ enum class HttpRequestHeader
 | MaxForwards | 34 | The 'Max-Forwards' header. |
 | ProxyAuthorization | 35 | The 'Proxy-Authorization' header. |
 | Referer | 36 | The 'Referer' header. |
-| Range | 37 | The 'Range' header. |
+| Range | 37 | The '[Range](../../system/range/)' header. |
 | Te | 38 | The 'TE' header. |
 | Translate | 39 | The 'Translate' header. |
 | UserAgent | 40 | The 'User-Agent' header. |

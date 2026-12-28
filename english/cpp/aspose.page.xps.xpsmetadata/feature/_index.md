@@ -23,8 +23,8 @@ class Feature : public Aspose::Page::XPS::XpsMetadata::CompositePrintTicketEleme
 | Method | Description |
 | --- | --- |
 | [Add](./add/)(const System::ArrayPtr\<System::SharedPtr\<IFeatureItem\>\>\&) | Adds a list of items to the end of this feature's item list. Each one must be a [Feature](./), an [Option](../option/), or a [Property](../property/) instance. |
-| [Feature](./feature/)(System::String, System::SharedPtr\<Option\>, const System::ArrayPtr\<System::SharedPtr\<IFeatureItem\>\>\&) | Creates a new [PrintTicket](../printticket/) feature instance. |
-| [Feature](./feature/)(System::String, System::SharedPtr\<Feature\>, const System::ArrayPtr\<System::SharedPtr\<IFeatureItem\>\>\&) | Creates a new [PrintTicket](../printticket/) feature instance. |
+| [Feature](./feature/)(const System::String\&, const System::SharedPtr\<Option\>\&, const System::ArrayPtr\<System::SharedPtr\<IFeatureItem\>\>\&) | Creates a new [PrintTicket](../printticket/) feature instance. |
+| [Feature](./feature/)(const System::String\&, const System::SharedPtr\<Feature\>\&, const System::ArrayPtr\<System::SharedPtr\<IFeatureItem\>\>\&) | Creates a new [PrintTicket](../printticket/) feature instance. |
 ## See Also
 
 * Class [CompositePrintTicketElement](../compositeprintticketelement/)

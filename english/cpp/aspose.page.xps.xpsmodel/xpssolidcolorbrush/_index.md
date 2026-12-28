@@ -22,7 +22,7 @@ class XpsSolidColorBrush : public Aspose::Page::XPS::XpsModel::XpsBrush
 | --- | --- |
 | [Clone](./clone/)() | Clones this solid color brush. |
 | [get_Color](./get_color/)() | Returns/sets the color for filled elements. |
-| [set_Color](./set_color/)(System::SharedPtr\<XpsColor\>) | Returns/sets the color for filled elements. |
+| [set_Color](./set_color/)(const System::SharedPtr\<XpsColor\>\&) | Returns/sets the color for filled elements. |
 ## See Also
 
 * Class [XpsBrush](../xpsbrush/)

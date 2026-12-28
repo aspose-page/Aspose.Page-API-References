@@ -4,7 +4,7 @@ linktitle: ScopedCulture
 second_title: Aspose.Page for C++
 description: 'System::ScopedCulture class. Represents a culture used within the scope in C++.'
 type: docs
-weight: 5400
+weight: 6200
 url: /cpp/system/scopedculture/
 ---
 ## ScopedCulture class

@@ -4,7 +4,7 @@ linktitle: UTF7Encoding
 second_title: Aspose.Page for C++
 description: 'System::Text::UTF7Encoding class. UTF-7 encoding. Objects of this class should only be allocated using System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++.'
 type: docs
-weight: 2700
+weight: 2900
 url: /cpp/system.text/utf7encoding/
 ---
 ## UTF7Encoding class
@@ -52,6 +52,7 @@ class UTF7Encoding : public System::Text::Encoding
 | [GetMaxCharCount](./getmaxcharcount/)(int) override | Get the maximum number of characters needed to decode a specified number of bytes. |
 | [GetString](./getstring/)(ArrayPtr\<uint8_t\>, int, int) override | Decodes a buffer of bytes into a string. |
 | virtual [GetString](./getstring/)(uint8_t *, int) | Decodes a buffer of bytes into a string. |
+| [GetString](./getstring/)(const ReadOnlySpan\<uint8_t\>\&) | Decodes a buffer of bytes into a string. |
 | virtual [GetString](./getstring/)(ArrayPtr\<uint8_t\>) | Decodes a buffer of bytes into a string. |
 | virtual [GetString](./getstring/)(const System::Details::ArrayView\<uint8_t\>\&) | Decodes a buffer of bytes into a string. |
 | [GetString](./getstring/)(System::Details::StackArray\<uint8_t, N\>\&) | Decodes a buffer of bytes into a string. |

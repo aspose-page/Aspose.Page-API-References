@@ -23,7 +23,7 @@ class DocumentUtils : public System::Object
 | [CreateCircle](./createcircle/)(System::Drawing::PointF, float) | Creates a path geometry representing a circle. |
 | [CreateCircularSegment](./createcircularsegment/)(System::Drawing::PointF, float, float, float) | Creates a path geometry representing a circular segment between two angles. |
 | [CreateEllipse](./createellipse/)(System::Drawing::PointF, float, float) | Creates a path geometry representing an ellipse. |
-| [CreateImage](./createimage/)(System::String, System::Drawing::RectangleF, ImageMode) | Creates a rectangular path filled with an image. |
+| [CreateImage](./createimage/)(const System::String\&, System::Drawing::RectangleF, ImageMode) | Creates a rectangular path filled with an image. |
 | [CreatePieSlice](./createpieslice/)(System::Drawing::PointF, float, float, float) | Creates a path geometry representing a circle slice between two radial rays. |
 | [CreateRectangle](./createrectangle/)(System::Drawing::RectangleF) | Creates a path geometry representing a rectangle. |
 | [CreateRegularCircumscribedNGon](./createregularcircumscribedngon/)(int32_t, System::Drawing::PointF, float) | Creates a path geometry representing a regular n-gon circumscribed around a circle. |

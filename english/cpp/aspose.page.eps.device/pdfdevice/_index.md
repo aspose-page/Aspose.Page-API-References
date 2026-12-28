@@ -61,9 +61,9 @@ class PdfDevice : public Aspose::Page::Device,
 | static [ORIENTATION](./orientation/)() | "Orientation" property key. |
 | static [PAGE_MARGINS](./page_margins/)() | "Page margins" property key. |
 | static [PAGE_SIZE_](./page_size_/)() | "Page size" property key. |
-| [PdfDevice](./pdfdevice/)(System::SharedPtr\<System::IO::Stream\>) | Initializes new instance of [PdfDevice](./) with output stream. |
-| [PdfDevice](./pdfdevice/)(System::SharedPtr\<System::IO::Stream\>, System::Drawing::Size) | Initializes new instance of [PdfDevice](./) with output stream and specified size of a page. |
-| [PdfDevice](./pdfdevice/)(System::SharedPtr\<PdfDevice\>, bool) | Clone constructor. Initializes new instance of [PdfDevice](./) with existing device. |
+| [PdfDevice](./pdfdevice/)(const System::SharedPtr\<System::IO::Stream\>\&) | Initializes new instance of [PdfDevice](./) with output stream. |
+| [PdfDevice](./pdfdevice/)(const System::SharedPtr\<System::IO::Stream\>\&, System::Drawing::Size) | Initializes new instance of [PdfDevice](./) with output stream and specified size of a page. |
+| [PdfDevice](./pdfdevice/)(const System::SharedPtr\<PdfDevice\>\&, bool) | Clone constructor. Initializes new instance of [PdfDevice](./) with existing device. |
 | [ReNew](./renew/)() override | Reset device to initial state for whole document. Used for reseting output stream. |
 | [ReNewForMerge](./renewformerge/)(bool) override | Reset device to initial state for whole document while merging several documents. Used for reseting output stream. |
 | [Reset](./reset/)() override | If page device parameters will be set this method allows to return writing stream back the begining of page. |
@@ -86,7 +86,7 @@ class PdfDevice : public Aspose::Page::Device,
 | static [SUBJECT](./subject/)() | "Subject" property value. |
 | static [TITLE](./title/)() | "Title" property value. |
 | [ToString](./tostring/)() const override | Returns the name of device type. |
-| [Transform](./transform/)(System::SharedPtr\<System::Drawing::Drawing2D::Matrix\>) override | Transforms the current transformation matrix. Calls writeTransform(Transform) |
+| [Transform](./transform/)(System::SharedPtr\<System::Drawing::Drawing2D::Matrix\>) override | Transforms the current transformation matrix. Calls writeTransform(Transform). |
 | [Translate](./translate/)(double, double) override | Translates the current transformation matrix. Calls writeTransform(Transform). |
 | static [TRANSPARENT](./transparent/)() | "Transparent" property key. |
 | [UpdatePageParameters](./updatepageparameters/)(System::SharedPtr\<IMultiPageDevice\>) override | Updates page parameters from other multi-paged device. |

@@ -4,7 +4,7 @@ linktitle: TypeCode
 second_title: Aspose.Page for C++
 description: 'System::TypeCode enum. Represents the type of an object in C++.'
 type: docs
-weight: 8800
+weight: 9800
 url: /cpp/system/typecode/
 ---
 ## TypeCode enum

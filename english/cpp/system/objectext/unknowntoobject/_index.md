@@ -4,7 +4,7 @@ linktitle: UnknownToObject
 second_title: Aspose.Page for C++
 description: 'System::ObjectExt::UnknownToObject method. Converts unknown type to Object, handling both smart pointer type and value type situations in C++.'
 type: docs
-weight: 1800
+weight: 2000
 url: /cpp/system/objectext/unknowntoobject/
 ---
 ## ObjectExt::UnknownToObject(const T\&) method

@@ -22,7 +22,7 @@ class PageResolutionOption : public Aspose::Page::XPS::XpsMetadata::Option,
 | Method | Description |
 | --- | --- |
 | [Add](./add/)(const System::ArrayPtr\<System::SharedPtr\<PageResolution::IPageResolutionOptionItem\>\>\&) | Adds an array of [IPageResolutionOptionItem](../ipageresolutionoptionitem/) instances to the option. |
-| [PageResolutionOption](./pageresolutionoption/)(System::String, const System::ArrayPtr\<System::SharedPtr\<PageResolution::IPageResolutionOptionItem\>\>\&) | Creates a new instance. |
+| [PageResolutionOption](./pageresolutionoption/)(const System::String\&, const System::ArrayPtr\<System::SharedPtr\<PageResolution::IPageResolutionOptionItem\>\>\&) | Creates a new instance. |
 | [SetResolutionX](./setresolutionx/)(int32_t) | Sets a **ResolutionX** scored property value. |
 | [SetResolutionY](./setresolutiony/)(int32_t) | Sets a **ResolutionY** scored property value. |
 ## See Also

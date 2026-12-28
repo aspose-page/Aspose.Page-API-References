@@ -10,7 +10,7 @@ url: /cpp/aspose.page.xps.xpsmetadata/pagephotoprintingintent/pagephotoprintingi
 ## PhotoStandard field
 
 
-Standard Quality Photoprinting (OEM suggested settings for standard photo-printing)
+Standard Quality Photoprinting (OEM suggested settings for standard photo-printing).
 
 ```cpp
 static System::SharedPtr<PagePhotoPrintingIntent::PagePhotoPrintingIntentOption> Aspose::Page::XPS::XpsMetadata::PagePhotoPrintingIntent::PagePhotoPrintingIntentOption::PhotoStandard

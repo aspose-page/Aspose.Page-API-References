@@ -26,7 +26,7 @@ class XpsPage : public Aspose::Page::XPS::XpsModel::XpsElement
 | [get_XmlLang](./get_xmllang/)() const | Returns/sets value specifying the default language used for the current element and for any child or descendant elements. |
 | [set_Height](./set_height/)(float) | Returns/sets height of the page, expressed as a real number in units of the effective coordinate space. |
 | [set_Width](./set_width/)(float) | Returns/sets width of the page, expressed as a real number in units of the effective coordinate space. |
-| [set_XmlLang](./set_xmllang/)(System::String) | Returns/sets value specifying the default language used for the current element and for any child or descendant elements. |
+| [set_XmlLang](./set_xmllang/)(const System::String\&) | Returns/sets value specifying the default language used for the current element and for any child or descendant elements. |
 ## See Also
 
 * Class [XpsElement](../xpselement/)

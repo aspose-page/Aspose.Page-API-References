@@ -21,7 +21,7 @@ class JobComment : public Aspose::Page::XPS::XpsMetadata::StringParameterInit,
 
 | Method | Description |
 | --- | --- |
-| [JobComment](./jobcomment/)(System::String) | Creates a new instance. |
+| [JobComment](./jobcomment/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [StringParameterInit](../stringparameterinit/)

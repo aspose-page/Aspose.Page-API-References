@@ -25,6 +25,5 @@ Clone of this solid color brush.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XpsSolidColorBrush](../)
-* Class [XpsSolidColorBrush](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

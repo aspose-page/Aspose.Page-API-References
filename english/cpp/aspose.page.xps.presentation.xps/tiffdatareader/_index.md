@@ -25,9 +25,9 @@ class TiffDataReader : public System::Object
 | [get_ImageXResolution](./get_imagexresolution/)() const | Returns Tiff image X resolution. |
 | [get_ImageYResolution](./get_imageyresolution/)() const | Returns Tiff image Y resolution. |
 | [get_IsConformXpsSpecification](./get_isconformxpsspecification/)() | Returns true if TIFF image conforms [XPS](../../aspose.page.xps/) specification and can be inserted into [XPS](../../aspose.page.xps/) document as is. |
-| static [IsTiff](./istiff/)(System::ArrayPtr\<uint8_t\>) | Documentation for the format is in Aspose.Words\Doc. |
-| [TiffDataReader](./tiffdatareader/)(System::ArrayPtr\<uint8_t\>) | Initializes a new instance of the [TiffDataReader](./) class. |
-| [TiffDataReader](./tiffdatareader/)(System::SharedPtr\<Foundation::BigEndianBinaryReader\>) | Initializes a new instance of the [TiffDataReader](./) class. |
+| static [IsTiff](./istiff/)(const System::ArrayPtr\<uint8_t\>\&) | Documentation for the format is in Aspose.Words\Doc. |
+| [TiffDataReader](./tiffdatareader/)(const System::ArrayPtr\<uint8_t\>\&) | Initializes a new instance of the [TiffDataReader](./) class. |
+| [TiffDataReader](./tiffdatareader/)(const System::SharedPtr\<Foundation::BigEndianBinaryReader\>\&) | Initializes a new instance of the [TiffDataReader](./) class. |
 ## See Also
 
 * Class [Object](../../system/object/)

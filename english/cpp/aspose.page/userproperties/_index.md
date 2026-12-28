@@ -4,7 +4,7 @@ linktitle: UserProperties
 second_title: Aspose.Page for C++
 description: 'Aspose::Page::UserProperties class. Special property class which allows typed properties to be set and returned. It also allows the hookup of two default property objects to be searched if this property object does not contain the property in C++.'
 type: docs
-weight: 1600
+weight: 1700
 url: /cpp/aspose.page/userproperties/
 ---
 ## UserProperties class
@@ -47,29 +47,29 @@ class UserProperties : public System::Collections::Generic::Dictionary<System::S
 | virtual [set_Properties](./set_properties/)(System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>) | Copies properties, including its defaults into this [UserProperties](./). |
 | virtual [SetProperty](./setproperty/)(System::String, System::String) | Sets string property value. |
 | virtual [SetProperty](./setproperty/)(System::String, System::ArrayPtr\<System::String\>) | Sets string array property value. |
-| static [SetProperty](./setproperty/)(System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>, System::String, System::ArrayPtr\<System::String\>) | Sets string array property value in specified properties table. |
+| static [SetProperty](./setproperty/)(const System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>\&, const System::String\&, const System::ArrayPtr\<System::String\>\&) | Sets string array property value in specified properties table. |
 | virtual [SetProperty](./setproperty/)(System::String, System::Drawing::Color) | Sets color property value. |
-| static [SetProperty](./setproperty/)(System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>, System::String, System::Drawing::Color) | Sets color property value in specified properties table. |
+| static [SetProperty](./setproperty/)(const System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>\&, const System::String\&, System::Drawing::Color) | Sets color property value in specified properties table. |
 | virtual [SetProperty](./setproperty/)(System::String, System::Drawing::Rectangle) | Sets rectangle property value. |
-| static [SetProperty](./setproperty/)(System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>, System::String, System::Drawing::Rectangle) | Sets rectangle property value in specified properties table. |
+| static [SetProperty](./setproperty/)(const System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>\&, const System::String\&, System::Drawing::Rectangle) | Sets rectangle property value in specified properties table. |
 | virtual [SetProperty](./setproperty/)(System::String, System::SharedPtr\<Margins\>) | Sets margins property value. |
-| static [SetProperty](./setproperty/)(System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>, System::String, System::SharedPtr\<Margins\>) | Sets margins property value in specified properties table. |
+| static [SetProperty](./setproperty/)(const System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>\&, const System::String\&, const System::SharedPtr\<Margins\>\&) | Sets margins property value in specified properties table. |
 | virtual [SetProperty](./setproperty/)(System::String, System::Drawing::Size) | Sets size property value. |
-| static [SetProperty](./setproperty/)(System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>, System::String, System::Drawing::Size) | Sets size property value in specified properties table. |
+| static [SetProperty](./setproperty/)(const System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>\&, const System::String\&, System::Drawing::Size) | Sets size property value in specified properties table. |
 | virtual [SetProperty](./setproperty/)(System::String, int32_t) | Sets integer property value. |
-| static [SetProperty](./setproperty/)(System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>, System::String, int32_t) | Sets integer property value in specified properties table. |
+| static [SetProperty](./setproperty/)(const System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>\&, const System::String\&, int32_t) | Sets integer property value in specified properties table. |
 | virtual [SetProperty](./setproperty/)(System::String, double) | Sets double property value. |
-| static [SetProperty](./setproperty/)(System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>, System::String, double) | Sets double property value in specified properties table. |
+| static [SetProperty](./setproperty/)(const System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>\&, const System::String\&, double) | Sets double property value in specified properties table. |
 | virtual [SetProperty](./setproperty/)(System::String, float) | Sets float property value. |
-| static [SetProperty](./setproperty/)(System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>, System::String, float) | Sets float property value in specified properties table. |
+| static [SetProperty](./setproperty/)(const System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>\&, const System::String\&, float) | Sets float property value in specified properties table. |
 | virtual [SetProperty](./setproperty/)(System::String, bool) | Sets boolean property value. |
-| static [SetProperty](./setproperty/)(System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>, System::String, bool) | Sets boolean property value in specified properties table. |
+| static [SetProperty](./setproperty/)(const System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>\&, const System::String\&, bool) | Sets boolean property value in specified properties table. |
 | virtual [SetProperty](./setproperty/)(System::String, System::SharedPtr\<System::Drawing::Drawing2D::Matrix\>) | Sets matrix property value. |
-| static [SetProperty](./setproperty/)(System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>, System::String, System::SharedPtr\<System::Drawing::Drawing2D::Matrix\>) | Sets matrix property value in specified properties table. |
+| static [SetProperty](./setproperty/)(const System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>\&, const System::String\&, const System::SharedPtr\<System::Drawing::Drawing2D::Matrix\>\&) | Sets matrix property value in specified properties table. |
 | [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Set n'th template argument a weak pointer (rather than shared). Allows switching pointers in containers to weak mode. |
 | [UserProperties](./userproperties/)() | Initializes an empty instance of [UserProperties](./) class. |
-| [UserProperties](./userproperties/)(System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>) | Initializes an of [UserProperties](./) class with default values. |
-| [UserProperties](./userproperties/)(System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>, System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>) | Constructs [UserProperties](./) with a defaults and altDefaults table, which are searched in that order. |
+| [UserProperties](./userproperties/)(const System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>\&) | Initializes an of [UserProperties](./) class with default values. |
+| [UserProperties](./userproperties/)(const System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>\&, const System::SharedPtr\<System::Collections::Generic::Dictionary\<System::String, System::SharedPtr\<System::Object\>\>\>\&) | Constructs [UserProperties](./) with a defaults and altDefaults table, which are searched in that order. |
 ## See Also
 
 * Class [Dictionary](../../system.collections.generic/dictionary/)

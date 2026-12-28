@@ -20,7 +20,7 @@ class JobName : public Aspose::Page::XPS::XpsMetadata::NameProperty
 
 | Method | Description |
 | --- | --- |
-| [JobName](./jobname/)(System::String) | Creates a new instance. |
+| [JobName](./jobname/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [NameProperty](../nameproperty/)

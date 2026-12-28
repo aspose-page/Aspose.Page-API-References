@@ -4,7 +4,7 @@ linktitle: Discard
 second_title: Aspose.Page for C++
 description: 'System::Discard method. Returns the default-constructed temporary instance of the specified type, which can be placed instead of discarding ''_'' argument in C++.'
 type: docs
-weight: 16400
+weight: 18000
 url: /cpp/system/discard/
 ---
 ## System::Discard method

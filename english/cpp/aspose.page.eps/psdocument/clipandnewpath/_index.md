@@ -13,13 +13,13 @@ url: /cpp/aspose.page.eps/psdocument/clipandnewpath/
 Adds clip to current graphics state and than writes "newpath" operator. It is necessary to do to escape of confluence of this clipping path and some subsequent pathes such as glyphs outlined with "charpath" operator.
 
 ```cpp
-void Aspose::Page::EPS::PsDocument::ClipAndNewPath(System::SharedPtr<System::Drawing::Drawing2D::GraphicsPath> s)
+void Aspose::Page::EPS::PsDocument::ClipAndNewPath(const System::SharedPtr<System::Drawing::Drawing2D::GraphicsPath> &s)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| s | System::SharedPtr\<System::Drawing::Drawing2D::GraphicsPath\> | The clipping path. |
+| s | const System::SharedPtr\<System::Drawing::Drawing2D::GraphicsPath\>\& | The clipping path. |
 
 ## See Also
 

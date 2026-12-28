@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/duplex/duplexoption/twosidedshortedge/
 Specifies two sided printing such that the page is flipped parallel to the *MediaSizeWidth* direction.
 
 ```cpp
-static System::SharedPtr<Duplex::DuplexOption> Aspose::Page::XPS::XpsMetadata::Duplex::DuplexOption::TwoSidedShortEdge(System::SharedPtr<Duplex::DuplexMode> duplexMode)
+static System::SharedPtr<Duplex::DuplexOption> Aspose::Page::XPS::XpsMetadata::Duplex::DuplexOption::TwoSidedShortEdge(const System::SharedPtr<Duplex::DuplexMode> &duplexMode)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| duplexMode | System::SharedPtr\<Duplex::DuplexMode\> | The *[DuplexMode](../../duplexmode/)* |
+| duplexMode | const System::SharedPtr\<Duplex::DuplexMode\>\& | The *[DuplexMode](../../duplexmode/)* |
 
 ### ReturnValue
 

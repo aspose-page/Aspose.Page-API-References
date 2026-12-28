@@ -25,6 +25,5 @@ Clone of this polygon.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XpsPolyLineSegment](../)
-* Class [XpsPolyLineSegment](../)
 * Namespace [Aspose::Page::XPS::XpsModel](../../)
 * Library [Aspose.Page for C++](../../../)

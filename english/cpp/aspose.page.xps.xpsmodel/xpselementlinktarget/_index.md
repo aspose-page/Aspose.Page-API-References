@@ -20,10 +20,10 @@ class XpsElementLinkTarget : public Aspose::Page::XPS::XpsModel::XpsHyperlinkTar
 
 | Method | Description |
 | --- | --- |
-| [XpsElementLinkTarget](./xpselementlinktarget/)(System::SharedPtr\<XpsPage\>) | Creates the new instance. |
-| [XpsElementLinkTarget](./xpselementlinktarget/)(System::SharedPtr\<XpsCanvas\>) | Creates the new instance. |
-| [XpsElementLinkTarget](./xpselementlinktarget/)(System::SharedPtr\<XpsPath\>) | Creates the new instance. |
-| [XpsElementLinkTarget](./xpselementlinktarget/)(System::SharedPtr\<XpsGlyphs\>) | Creates the new instance. |
+| [XpsElementLinkTarget](./xpselementlinktarget/)(const System::SharedPtr\<XpsPage\>\&) | Creates the new instance. |
+| [XpsElementLinkTarget](./xpselementlinktarget/)(const System::SharedPtr\<XpsCanvas\>\&) | Creates the new instance. |
+| [XpsElementLinkTarget](./xpselementlinktarget/)(const System::SharedPtr\<XpsPath\>\&) | Creates the new instance. |
+| [XpsElementLinkTarget](./xpselementlinktarget/)(const System::SharedPtr\<XpsGlyphs\>\&) | Creates the new instance. |
 ## See Also
 
 * Class [XpsHyperlinkTarget](../xpshyperlinktarget/)

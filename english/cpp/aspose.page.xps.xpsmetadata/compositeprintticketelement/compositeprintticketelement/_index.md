@@ -7,40 +7,39 @@ type: docs
 weight: 100
 url: /cpp/aspose.page.xps.xpsmetadata/compositeprintticketelement/compositeprintticketelement/
 ---
-## CompositePrintTicketElement::CompositePrintTicketElement(System::SharedPtr\<CompositePrintTicketElement\>) constructor
+## CompositePrintTicketElement::CompositePrintTicketElement(const System::SharedPtr\<CompositePrintTicketElement\>\&) constructor
 
 
 Clones this element instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::CompositePrintTicketElement::CompositePrintTicketElement(System::SharedPtr<CompositePrintTicketElement> element)
+Aspose::Page::XPS::XpsMetadata::CompositePrintTicketElement::CompositePrintTicketElement(const System::SharedPtr<CompositePrintTicketElement> &element)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| element | System::SharedPtr\<CompositePrintTicketElement\> | An element instance to clone. |
+| element | const System::SharedPtr\<CompositePrintTicketElement\>\& | An element instance to clone. |
 
 ## See Also
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CompositePrintTicketElement](../)
-* Class [CompositePrintTicketElement](../)
 * Namespace [Aspose::Page::XPS::XpsMetadata](../../)
 * Library [Aspose.Page for C++](../../../)
-## CompositePrintTicketElement::CompositePrintTicketElement(System::String, const System::ArrayPtr\<System::SharedPtr\<IPrintTicketElementChild\>\>\&) constructor
+## CompositePrintTicketElement::CompositePrintTicketElement(const System::String\&, const System::ArrayPtr\<System::SharedPtr\<IPrintTicketElementChild\>\>\&) constructor
 
 
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::CompositePrintTicketElement::CompositePrintTicketElement(System::String name, const System::ArrayPtr<System::SharedPtr<IPrintTicketElementChild>> &items)
+Aspose::Page::XPS::XpsMetadata::CompositePrintTicketElement::CompositePrintTicketElement(const System::String &name, const System::ArrayPtr<System::SharedPtr<IPrintTicketElementChild>> &items)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | System::String | The name of the element according to some XML schema (Microsoft Print Schema Framework or other). |
+| name | const System::String\& | The name of the element according to some XML schema (Microsoft Print Schema Framework or other). |
 | items | const System::ArrayPtr\<System::SharedPtr\<IPrintTicketElementChild\>\>\& | An arbitrary array of child items. |
 
 ## See Also

@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps.presentation.pdf/pdfencryptiondetails/set_userpassword
 Sets the User password.
 
 ```cpp
-void Aspose::Page::XPS::Presentation::Pdf::PdfEncryptionDetails::set_UserPassword(System::String value)
+void Aspose::Page::XPS::Presentation::Pdf::PdfEncryptionDetails::set_UserPassword(const System::String &value)
 ```
 
 ## Remarks

@@ -13,13 +13,13 @@ url: /cpp/aspose.page.xps.xpsmetadata/stringvalue/stringvalue/
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::StringValue::StringValue(System::String value)
+Aspose::Page::XPS::XpsMetadata::StringValue::StringValue(const System::String &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::String | A string value. |
+| value | const System::String\& | A string value. |
 
 ## See Also
 

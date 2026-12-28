@@ -22,7 +22,7 @@ class DocumentCoverFrontSource : public Aspose::Page::XPS::XpsMetadata::StringPa
 
 | Method | Description |
 | --- | --- |
-| [DocumentCoverFrontSource](./documentcoverfrontsource/)(System::String) | Creates a new instance. |
+| [DocumentCoverFrontSource](./documentcoverfrontsource/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [StringParameterInit](../stringparameterinit/)

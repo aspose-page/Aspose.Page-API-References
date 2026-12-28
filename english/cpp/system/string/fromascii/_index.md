@@ -4,7 +4,7 @@ linktitle: FromAscii
 second_title: Aspose.Page for C++
 description: 'System::String::FromAscii method. Creates String from ASCII string in C++.'
 type: docs
-weight: 6700
+weight: 6800
 url: /cpp/system/string/fromascii/
 ---
 ## String::FromAscii(const char *) method
@@ -27,7 +27,6 @@ static String System::String::FromAscii(const char *asciiStr)
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)
@@ -53,7 +52,6 @@ static String System::String::FromAscii(const char *asciiStr, int len)
 ## See Also
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)
 ## String::FromAscii(const std::string\&) method
@@ -76,7 +74,6 @@ static String System::String::FromAscii(const std::string &asciiStr)
 
 ## See Also
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Page for C++](../../../)

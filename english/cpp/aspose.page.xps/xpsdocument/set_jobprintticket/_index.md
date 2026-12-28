@@ -13,7 +13,7 @@ url: /cpp/aspose.page.xps/xpsdocument/set_jobprintticket/
 Returns/sets document's job print ticket.
 
 ```cpp
-void Aspose::Page::XPS::XpsDocument::set_JobPrintTicket(System::SharedPtr<Aspose::Page::XPS::XpsMetadata::JobPrintTicket> value)
+void Aspose::Page::XPS::XpsDocument::set_JobPrintTicket(const System::SharedPtr<Aspose::Page::XPS::XpsMetadata::JobPrintTicket> &value)
 ```
 
 ## See Also

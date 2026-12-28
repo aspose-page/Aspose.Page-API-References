@@ -4,7 +4,7 @@ linktitle: Set
 second_title: Aspose.Page for C++
 description: 'System::Set method. Implements ''var'' pattern translation in C++.'
 type: docs
-weight: 37000
+weight: 39100
 url: /cpp/system/set/
 ---
 ## System::Set method

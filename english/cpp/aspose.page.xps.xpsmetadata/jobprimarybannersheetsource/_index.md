@@ -21,7 +21,7 @@ class JobPrimaryBannerSheetSource : public Aspose::Page::XPS::XpsMetadata::Strin
 
 | Method | Description |
 | --- | --- |
-| [JobPrimaryBannerSheetSource](./jobprimarybannersheetsource/)(System::String) | Creates a new instance. |
+| [JobPrimaryBannerSheetSource](./jobprimarybannersheetsource/)(const System::String\&) | Creates a new instance. |
 ## See Also
 
 * Class [StringParameterInit](../stringparameterinit/)

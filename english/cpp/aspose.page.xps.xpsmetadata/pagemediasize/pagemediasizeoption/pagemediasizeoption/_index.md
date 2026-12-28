@@ -7,19 +7,19 @@ type: docs
 weight: 100
 url: /cpp/aspose.page.xps.xpsmetadata/pagemediasize/pagemediasizeoption/pagemediasizeoption/
 ---
-## PageMediaSizeOption::PageMediaSizeOption(System::SharedPtr\<PageMediaSize::PageMediaSizeOption\>) constructor
+## PageMediaSizeOption::PageMediaSizeOption(const System::SharedPtr\<PageMediaSize::PageMediaSizeOption\>\&) constructor
 
 
 Clones this option instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::PageMediaSize::PageMediaSizeOption::PageMediaSizeOption(System::SharedPtr<PageMediaSize::PageMediaSizeOption> option)
+Aspose::Page::XPS::XpsMetadata::PageMediaSize::PageMediaSizeOption::PageMediaSizeOption(const System::SharedPtr<PageMediaSize::PageMediaSizeOption> &option)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| option | System::SharedPtr\<PageMediaSize::PageMediaSizeOption\> | An instance to clone. |
+| option | const System::SharedPtr\<PageMediaSize::PageMediaSizeOption\>\& | An instance to clone. |
 
 ## See Also
 
@@ -29,19 +29,19 @@ Aspose::Page::XPS::XpsMetadata::PageMediaSize::PageMediaSizeOption::PageMediaSiz
 * Class [PageMediaSize](../../)
 * Namespace [Aspose::Page::XPS::XpsMetadata](../../../)
 * Library [Aspose.Page for C++](../../../../)
-## PageMediaSizeOption::PageMediaSizeOption(System::String, const System::ArrayPtr\<System::SharedPtr\<PageMediaSize::IPageMediaSizeOptionItem\>\>\&) constructor
+## PageMediaSizeOption::PageMediaSizeOption(const System::String\&, const System::ArrayPtr\<System::SharedPtr\<PageMediaSize::IPageMediaSizeOptionItem\>\>\&) constructor
 
 
 Creates a new instance.
 
 ```cpp
-Aspose::Page::XPS::XpsMetadata::PageMediaSize::PageMediaSizeOption::PageMediaSizeOption(System::String name, const System::ArrayPtr<System::SharedPtr<PageMediaSize::IPageMediaSizeOptionItem>> &items)
+Aspose::Page::XPS::XpsMetadata::PageMediaSize::PageMediaSizeOption::PageMediaSizeOption(const System::String &name, const System::ArrayPtr<System::SharedPtr<PageMediaSize::IPageMediaSizeOptionItem>> &items)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | System::String | The option name. |
+| name | const System::String\& | The option name. |
 | items | const System::ArrayPtr\<System::SharedPtr\<PageMediaSize::IPageMediaSizeOptionItem\>\>\& | The option items. |
 
 ## See Also

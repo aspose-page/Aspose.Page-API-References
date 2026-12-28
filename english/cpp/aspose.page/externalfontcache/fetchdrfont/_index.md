@@ -13,13 +13,13 @@ url: /cpp/aspose.page/externalfontcache/fetchdrfont/
 Fetches [DrFont](../) by font family name, size and style.
 
 ```cpp
-static System::SharedPtr<Font::DrFont> Aspose::Page::ExternalFontCache::FetchDrFont(System::String familyName, float sizePoints, System::Drawing::FontStyle style)
+static System::SharedPtr<Font::DrFont> Aspose::Page::ExternalFontCache::FetchDrFont(const System::String &familyName, float sizePoints, System::Drawing::FontStyle style)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| familyName | System::String | [Font](../../../aspose.page.font/) family name. |
+| familyName | const System::String\& | [Font](../../../aspose.page.font/) family name. |
 | sizePoints | float | [Font](../../../aspose.page.font/) size in points (one point is 1/72 of inch). |
 | style | System::Drawing::FontStyle | [Font](../../../aspose.page.font/) style. |
 

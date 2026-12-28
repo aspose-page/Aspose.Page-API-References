@@ -2,12 +2,31 @@
 title: System::String::Normalize method
 linktitle: Normalize
 second_title: Aspose.Page for C++
-description: 'System::String::Normalize method. Normalizes unicode string using normalization form specified in C++.'
+description: 'System::String::Normalize method. Normalizes unicode string using normalization form Unicode C in C++.'
 type: docs
 weight: 2600
 url: /cpp/system/string/normalize/
 ---
-## String::Normalize method
+## String::Normalize() const method
+
+
+Normalizes unicode string using normalization form Unicode C.
+
+```cpp
+String System::String::Normalize() const
+```
+
+
+### ReturnValue
+
+Normalized string.
+
+## See Also
+
+* Class [String](../)
+* Namespace [System](../../)
+* Library [Aspose.Page for C++](../../../)
+## String::Normalize(System::Text::NormalizationForm) const method
 
 
 Normalizes unicode string using normalization form specified.
@@ -27,7 +46,6 @@ Normalized string.
 
 ## See Also
 
-* Class [String](../)
 * Enum [NormalizationForm](../../../system.text/normalizationform/)
 * Class [String](../)
 * Namespace [System](../../)
