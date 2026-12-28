@@ -3,7 +3,7 @@ title: Class PageAPI
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.Features.EventBasedModifications.PageAPI class. The Page element modification API
 type: docs
-weight: 600
+weight: 620
 url: /net/aspose.page.xps.features.eventbasedmodifications/pageapi/
 ---
 ## PageAPI class

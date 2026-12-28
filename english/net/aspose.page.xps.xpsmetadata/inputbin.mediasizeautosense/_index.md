@@ -3,7 +3,7 @@ title: Class InputBin.MediaSizeAutoSense
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.XpsMetadata.InputBinMediaSizeAutoSense class. Defines constants for the MediaSizeAutoSense scored property value that specifies the media size auto sense capability of the device
 type: docs
-weight: 1420
+weight: 1440
 url: /net/aspose.page.xps.xpsmetadata/inputbin.mediasizeautosense/
 ---
 ## InputBin.MediaSizeAutoSense class

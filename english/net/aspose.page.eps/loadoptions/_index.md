@@ -3,7 +3,7 @@ title: Class LoadOptions
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.EPS.LoadOptions class. Basic class for document loading options
 type: docs
-weight: 140
+weight: 150
 url: /net/aspose.page.eps/loadoptions/
 ---
 ## LoadOptions class

@@ -3,7 +3,7 @@ title: Class BeforeSavingEventArgsT
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.Features.EventBasedModifications.BeforeSavingEventArgs1T class. Defines the base class for arguments of various beforesaving events
 type: docs
-weight: 570
+weight: 590
 url: /net/aspose.page.xps.features.eventbasedmodifications/beforesavingeventargs-1/
 ---
 ## BeforeSavingEventArgs&lt;T&gt; class

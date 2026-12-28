@@ -3,7 +3,7 @@ title: Class InputBin.MediaCapacity
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.XpsMetadata.InputBinMediaCapacity class. Define constants for the MediaCapacity scored property value that specify whether the bin is a high capacity bin qualitative
 type: docs
-weight: 1390
+weight: 1410
 url: /net/aspose.page.xps.xpsmetadata/inputbin.mediacapacity/
 ---
 ## InputBin.MediaCapacity class

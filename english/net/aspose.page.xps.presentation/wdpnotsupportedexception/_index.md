@@ -3,7 +3,7 @@ title: Class WdpNotSupportedException
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.Presentation.WdpNotSupportedException class. The exception that is thrown whenever an XPS document containing WDP images is being converted in library version for .NET 2.0
 type: docs
-weight: 770
+weight: 790
 url: /net/aspose.page.xps.presentation/wdpnotsupportedexception/
 ---
 ## WdpNotSupportedException class

@@ -3,7 +3,7 @@ title: Class InputBin.FeedDirection
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.XpsMetadata.InputBinFeedDirection class. Defines constants for the FeedDirection property value that specify whether media is fed long edge first or short edge first
 type: docs
-weight: 1330
+weight: 1350
 url: /net/aspose.page.xps.xpsmetadata/inputbin.feeddirection/
 ---
 ## InputBin.FeedDirection class

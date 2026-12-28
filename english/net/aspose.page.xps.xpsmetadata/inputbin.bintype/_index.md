@@ -3,7 +3,7 @@ title: Class InputBin.BinType
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.XpsMetadata.InputBinBinType class. Defines constants for the BinType scored property value that specify the type of the bin
 type: docs
-weight: 1320
+weight: 1340
 url: /net/aspose.page.xps.xpsmetadata/inputbin.bintype/
 ---
 ## InputBin.BinType class

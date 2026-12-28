@@ -3,7 +3,7 @@ title: Class PsDocument
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.EPS.PsDocument class. This class encapsulates PS/EPS documents
 type: docs
-weight: 170
+weight: 180
 url: /net/aspose.page.eps/psdocument/
 ---
 ## PsDocument class

@@ -3,7 +3,7 @@ title: Class XpsTilingBrush
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.XpsModel.XpsTilingBrush class. Class incapsulating common features of tiling brushes elements VisualBrush and ImageBrush
 type: docs
-weight: 3740
+weight: 3760
 url: /net/aspose.page.xps.xpsmodel/xpstilingbrush/
 ---
 ## XpsTilingBrush class

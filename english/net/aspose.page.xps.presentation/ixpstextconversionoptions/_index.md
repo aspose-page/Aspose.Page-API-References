@@ -3,7 +3,7 @@ title: Interface IXpsTextConversionOptions
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.Presentation.IXpsTextConversionOptions interface. Defines options for conversion of XPS to other formats
 type: docs
-weight: 660
+weight: 680
 url: /net/aspose.page.xps.presentation/ixpstextconversionoptions/
 ---
 ## IXpsTextConversionOptions interface

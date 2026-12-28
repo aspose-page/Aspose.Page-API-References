@@ -3,7 +3,7 @@ title: Class XmpValue
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.EPS.XMP.XmpValue class. Represents XMP value
 type: docs
-weight: 230
+weight: 240
 url: /net/aspose.page.eps.xmp/xmpvalue/
 ---
 ## XmpValue class

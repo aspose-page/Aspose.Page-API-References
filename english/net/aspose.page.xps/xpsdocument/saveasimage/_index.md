@@ -1,14 +1,14 @@
 ---
 title: XpsDocument.SaveAsImage
 second_title: Aspose.Page for .NET API Reference
-description: XpsDocument method. Saves the document to image file.The output directory and the file name will be the same as from input PS file. The file extension will correspond to image format in options param. If the document was initialized with a stream that is not FileStream image file will be saved in the current folder with default file name template
+description: XpsDocument method. Saves the document to image file.The output directory and the file name will be the same as from input XPS file. The file extension will correspond to image format in options param. If the document was initialized with a stream that is not FileStream image file will be saved in the current folder with default file name template
 type: docs
 weight: 540
 url: /net/aspose.page.xps/xpsdocument/saveasimage/
 ---
 ## SaveAsImage(ImageSaveOptions) {#saveasimage}
 
-Saves the document to image file.The output directory and the file name will be the same as from input PS file. The file extension will correspond to image format in "options" param. If the document was initialized with a stream that is not FileStream, image file will be saved in the current folder with default file name template.
+Saves the document to image file.The output directory and the file name will be the same as from input XPS file. The file extension will correspond to image format in "options" param. If the document was initialized with a stream that is not FileStream, image file will be saved in the current folder with default file name template.
 
 ```csharp
 public void SaveAsImage(ImageSaveOptions options)

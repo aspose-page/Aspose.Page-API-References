@@ -3,7 +3,7 @@ title: Interface IPipelineOptions
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.Presentation.IPipelineOptions interface. Defines conversion options related to pipeline configuration
 type: docs
-weight: 650
+weight: 670
 url: /net/aspose.page.xps.presentation/ipipelineoptions/
 ---
 ## IPipelineOptions interface

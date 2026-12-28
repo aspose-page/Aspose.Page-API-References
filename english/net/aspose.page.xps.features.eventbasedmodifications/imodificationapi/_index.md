@@ -3,7 +3,7 @@ title: Interface IModificationAPI
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.Features.EventBasedModifications.IModificationAPI interface. The basic interface for any XPS elements modification API
 type: docs
-weight: 590
+weight: 610
 url: /net/aspose.page.xps.features.eventbasedmodifications/imodificationapi/
 ---
 ## IModificationAPI interface

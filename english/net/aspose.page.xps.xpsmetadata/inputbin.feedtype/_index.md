@@ -3,7 +3,7 @@ title: Class InputBin.FeedType
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.XpsMetadata.InputBinFeedType class. Defines constants for the FeedType scored property value that specify the feed mechanism of the bin
 type: docs
-weight: 1350
+weight: 1370
 url: /net/aspose.page.xps.xpsmetadata/inputbin.feedtype/
 ---
 ## InputBin.FeedType class

@@ -3,7 +3,7 @@ title: Class XpsLoadOptions
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.XpsLoadOptions class. XPS document loading options
 type: docs
-weight: 790
+weight: 810
 url: /net/aspose.page.xps/xpsloadoptions/
 ---
 ## XpsLoadOptions class

@@ -3,7 +3,7 @@ title: Class InputBin.MediaTypeAutoSense
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.XpsMetadata.InputBinMediaTypeAutoSense class. Defines constants for the MediaTypeAutoSense scored property value that specify the media capacity in number of pages full level of the bin
 type: docs
-weight: 1430
+weight: 1450
 url: /net/aspose.page.xps.xpsmetadata/inputbin.mediatypeautosense/
 ---
 ## InputBin.MediaTypeAutoSense class

@@ -3,7 +3,7 @@ title: Class OutputBin.BinType
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.XpsMetadata.OutputBinBinType class. Defines constants for the BinType scored property value that specify the general type of the bin
 type: docs
-weight: 2000
+weight: 2020
 url: /net/aspose.page.xps.xpsmetadata/outputbin.bintype/
 ---
 ## OutputBin.BinType class

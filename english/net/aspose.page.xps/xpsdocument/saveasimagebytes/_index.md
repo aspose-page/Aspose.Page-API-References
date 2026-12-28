@@ -1,14 +1,14 @@
 ---
 title: XpsDocument.SaveAsImageBytes
 second_title: Aspose.Page for .NET API Reference
-description: XpsDocument method. Saves the document in a bitmap image format ast bytes arrays
+description: XpsDocument method. Saves the document in a bitmap image format as bytes arrays
 type: docs
 weight: 550
 url: /net/aspose.page.xps/xpsdocument/saveasimagebytes/
 ---
 ## XpsDocument.SaveAsImageBytes method
 
-Saves the document in a bitmap image format ast bytes arrays.
+Saves the document in a bitmap image format as bytes arrays.
 
 ```csharp
 public byte[][][] SaveAsImageBytes(ImageSaveOptions options)

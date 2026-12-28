@@ -3,7 +3,7 @@ title: Class PageConstants
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.EPS.PageConstants class. This class defines a set of constants which describe a page. Convenience objects are provided for various margins orientations rescaling and standard page sizes
 type: docs
-weight: 150
+weight: 160
 url: /net/aspose.page.eps/pageconstants/
 ---
 ## PageConstants class

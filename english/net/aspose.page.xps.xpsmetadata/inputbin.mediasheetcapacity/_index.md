@@ -3,7 +3,7 @@ title: Class InputBin.MediaSheetCapacity
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.XpsMetadata.InputBinMediaSheetCapacity class. Defines the MediaSheetCapacity scored property value that specifies the Media capacity in number of pages full level of the bin
 type: docs
-weight: 1410
+weight: 1430
 url: /net/aspose.page.xps.xpsmetadata/inputbin.mediasheetcapacity/
 ---
 ## InputBin.MediaSheetCapacity class

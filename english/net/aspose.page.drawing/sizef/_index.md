@@ -3,7 +3,7 @@ title: Struct SizeF
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.Drawing.SizeF struct. Stores an ordered pair of floatingpoint numbers typically the width and height of a rectangle
 type: docs
-weight: 70
+weight: 80
 url: /net/aspose.page.drawing/sizef/
 ---
 ## SizeF structure

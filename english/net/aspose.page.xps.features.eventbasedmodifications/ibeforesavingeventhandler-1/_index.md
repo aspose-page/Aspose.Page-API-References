@@ -3,7 +3,7 @@ title: Interface IBeforeSavingEventHandlerT
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.Features.EventBasedModifications.IBeforeSavingEventHandler1T interface. Defines the common beforesaving event handler interface
 type: docs
-weight: 580
+weight: 600
 url: /net/aspose.page.xps.features.eventbasedmodifications/ibeforesavingeventhandler-1/
 ---
 ## IBeforeSavingEventHandler&lt;T&gt; interface

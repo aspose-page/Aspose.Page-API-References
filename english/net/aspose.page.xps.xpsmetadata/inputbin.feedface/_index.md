@@ -3,7 +3,7 @@ title: Class InputBin.FeedFace
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.XpsMetadata.InputBinFeedFace class. Defines constants for the FeedFace property value that specify whether media is to be printed face up or face down
 type: docs
-weight: 1340
+weight: 1360
 url: /net/aspose.page.xps.xpsmetadata/inputbin.feedface/
 ---
 ## InputBin.FeedFace class

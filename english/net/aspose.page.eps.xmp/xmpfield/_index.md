@@ -3,7 +3,7 @@ title: Class XmpField
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.EPS.XMP.XmpField class. Represents XMP field
 type: docs
-weight: 200
+weight: 210
 url: /net/aspose.page.eps.xmp/xmpfield/
 ---
 ## XmpField class

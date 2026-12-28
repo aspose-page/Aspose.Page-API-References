@@ -3,7 +3,7 @@ title: Class PdfSaveOptions
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.Presentation.Pdf.PdfSaveOptions class. Class for XPSasPDF saving options
 type: docs
-weight: 750
+weight: 770
 url: /net/aspose.page.xps.presentation.pdf/pdfsaveoptions/
 ---
 ## PdfSaveOptions class
@@ -28,6 +28,7 @@ public class PdfSaveOptions : SaveOptions, IEventBasedModificationOptions, IPipe
 | [AdditionalFontsFolders](../../aspose.page/saveoptions/additionalfontsfolders/) { get; set; } | Specifies additional folders where converter should find fonts for input document. Default folder are standard fonts folder where OS finds fonts for internal needs. |
 | [BatchSize](../../aspose.page.xps.presentation.pdf/pdfsaveoptions/batchsize/) { get; set; } | Specifies the size of a portion of pages to pass from node to node. |
 | [BeforePageSavingEventHandlers](../../aspose.page.xps.presentation.pdf/pdfsaveoptions/beforepagesavingeventhandlers/) { get; } | The collection of event handlers that performs modifications to an XPS page just before it is saved. |
+| [CmykToRgbConversionIccProfile](../../aspose.page/saveoptions/cmyktorgbconversioniccprofile/) { get; set; } | The ICC profile that will be used as default profile for CMYK to RGB conversion. |
 | virtual [ConvertFontsToTTF](../../aspose.page/saveoptions/convertfontstottf/) { get; set; } | Specifies whether to save non-TrueType fonts to TTF. It significantly decreases the volume of the resulting document in PS to PDF conversion and increases the speed of conversion of PS files with a large quantity of text in non-TrueType fonts to any output format. However there is small vertical shift of text when converting PostSctipt file to image. |
 | virtual [Debug](../../aspose.page/saveoptions/debug/) { get; set; } | Specifies whether debug information must be printed to standard output stream or not. |
 | [EncryptionDetails](../../aspose.page.xps.presentation.pdf/pdfsaveoptions/encryptiondetails/) { get; set; } | Gets or sets a encryption details. If not set, then no encryption will be performed. |

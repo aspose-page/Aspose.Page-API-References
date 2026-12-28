@@ -3,7 +3,7 @@ title: Struct Color
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.Drawing.Color struct. Represents an ARGB alpha red green blue color
 type: docs
-weight: 30
+weight: 40
 url: /net/aspose.page.drawing/color/
 ---
 ## Color structure

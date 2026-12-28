@@ -3,7 +3,7 @@ title: Class Duplex.DuplexMode
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.XpsMetadata.DuplexDuplexMode class. Defines possible values of the DuplexOptions DuplexMode scored property
 type: docs
-weight: 1160
+weight: 1180
 url: /net/aspose.page.xps.xpsmetadata/duplex.duplexmode/
 ---
 ## Duplex.DuplexMode class

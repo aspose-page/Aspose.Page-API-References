@@ -3,7 +3,7 @@ title: Interface NUp.INUpItem
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.XpsMetadata.NUpINUpItem interface. The interface of any JobNUpAllDocumentsContiguously or DocumentNUp feature item
 type: docs
-weight: 1940
+weight: 1960
 url: /net/aspose.page.xps.xpsmetadata/nup.inupitem/
 ---
 ## NUp.INUpItem interface

@@ -3,7 +3,7 @@ title: Class InputBin.InputBinOption
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.XpsMetadata.InputBinInputBinOption class. Describes the JobInputBin DocumentInputBin and PageInputBin features options
 type: docs
-weight: 1380
+weight: 1400
 url: /net/aspose.page.xps.xpsmetadata/inputbin.inputbinoption/
 ---
 ## InputBin.InputBinOption class

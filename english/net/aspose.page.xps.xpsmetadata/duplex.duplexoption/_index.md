@@ -3,7 +3,7 @@ title: Class Duplex.DuplexOption
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.XpsMetadata.DuplexDuplexOption class. Describes the JobDuplexAllDocumentsContiguously and DocumentDuplex features options
 type: docs
-weight: 1170
+weight: 1190
 url: /net/aspose.page.xps.xpsmetadata/duplex.duplexoption/
 ---
 ## Duplex.DuplexOption class

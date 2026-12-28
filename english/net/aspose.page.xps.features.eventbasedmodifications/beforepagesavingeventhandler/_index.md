@@ -3,7 +3,7 @@ title: Class BeforePageSavingEventHandler
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.Features.EventBasedModifications.BeforePageSavingEventHandler class. The base class for beforepagesaving event handlers
 type: docs
-weight: 560
+weight: 580
 url: /net/aspose.page.xps.features.eventbasedmodifications/beforepagesavingeventhandler/
 ---
 ## BeforePageSavingEventHandler class

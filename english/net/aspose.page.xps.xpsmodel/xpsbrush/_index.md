@@ -3,7 +3,7 @@ title: Class XpsBrush
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.XpsModel.XpsBrush class. Class incapsulating common features of all brush elements
 type: docs
-weight: 3300
+weight: 3320
 url: /net/aspose.page.xps.xpsmodel/xpsbrush/
 ---
 ## XpsBrush class

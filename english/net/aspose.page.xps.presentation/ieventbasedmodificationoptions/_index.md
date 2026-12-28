@@ -3,7 +3,7 @@ title: Interface IEventBasedModificationOptions
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.Presentation.IEventBasedModificationOptions interface. Defines options relevant to handling eventbased modifications during document saving
 type: docs
-weight: 640
+weight: 660
 url: /net/aspose.page.xps.presentation/ieventbasedmodificationoptions/
 ---
 ## IEventBasedModificationOptions interface

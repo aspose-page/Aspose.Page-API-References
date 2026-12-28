@@ -3,7 +3,7 @@ title: Class InputBin.MediaPath
 second_title: Aspose.Page for .NET API Reference
 description: Aspose.Page.XPS.XpsMetadata.InputBinMediaPath class. Defines constants for the MediaPath scored property value that specify the characteristics of the media path
 type: docs
-weight: 1400
+weight: 1420
 url: /net/aspose.page.xps.xpsmetadata/inputbin.mediapath/
 ---
 ## InputBin.MediaPath class
