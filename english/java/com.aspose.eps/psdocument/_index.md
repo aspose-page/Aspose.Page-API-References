@@ -39,6 +39,7 @@ This class encapsulates PS/EPS documents.
 | [convertType3FontToTTF(String type3FontFilePath, OutputStream outputStream)](#convertType3FontToTTF-java.lang.String-java.io.OutputStream-) | Converts Type 3 font to TrueType. |
 | [convertType3FontToTTF(String type3FontFilePath, String outputDir)](#convertType3FontToTTF-java.lang.String-java.lang.String-) | Converts Type 3 font to TrueType. |
 | [cropEps(OutputStream epsStream, float[] cropBox)](#cropEps-java.io.OutputStream-float---) | Crops given  PsDocument  as EPS file. |
+| [cropEps(String outEpsFilePath, float[] cropBox)](#cropEps-java.lang.String-float---) | Crops given  PsDocument  as EPS file. |
 | [draw(Shape shape)](#draw-java.awt.Shape-) | Draw an arbitrary path. |
 | [drawExplicitImageMask(BufferedImage image24bpp, BufferedImage alphaMask1bpp, AffineTransform transform)](#drawExplicitImageMask-java.awt.image.BufferedImage-java.awt.image.BufferedImage-java.awt.geom.AffineTransform-) | Draw masked image. |
 | [drawImage(BufferedImage image)](#drawImage-java.awt.image.BufferedImage-) | Draw an image. |
@@ -85,6 +86,7 @@ This class encapsulates PS/EPS documents.
 | [outlineText(String text, Font font, float x, float y)](#outlineText-java.lang.String-java.awt.Font-float-float-) | Adds a text string by drawing glyphs contours. |
 | [outlineText(String text, Font font, float x, float y, Paint outlinePaint, Stroke stroke)](#outlineText-java.lang.String-java.awt.Font-float-float-java.awt.Paint-java.awt.Stroke-) | Adds a text string by drawing glyphs contours. |
 | [resizeEps(OutputStream epsStream, DimensionF newSizeInUnits, Units units)](#resizeEps-java.io.OutputStream-com.aspose.page.DimensionF-com.aspose.page.Units-) | Resizes given  PsDocument  as EPS file. |
+| [resizeEps(String outEpsFilePath, DimensionF newSizeInUnits, Units units)](#resizeEps-java.lang.String-com.aspose.page.DimensionF-com.aspose.page.Units-) | Resizes given  PsDocument  as EPS file. |
 | [rotate(float angleRadians)](#rotate-float-) | Adds rotation counterclockwise about the origin to current graphics state (rotate current matrix). |
 | [rotate(int angleDegrees)](#rotate-int-) | Adds rotation counterclockwise about the origin to current graphics state (rotate current matrix). |
 | [save()](#save--) | Saves given PsDocument as PS or EPS file. |
@@ -354,7 +356,21 @@ Crops given  PsDocument  as EPS file. It saves initial EPS file with updated exi
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| epsStream | java.io.OutputStream |  |
+| epsStream | java.io.OutputStream | The stream of output EPS file. |
+| cropBox | float[] | The crop box (x0, y0, x, y). |
+
+### cropEps(String outEpsFilePath, float[] cropBox) {#cropEps-java.lang.String-float---}
+```
+public void cropEps(String outEpsFilePath, float[] cropBox)
+```
+
+
+Crops given  PsDocument  as EPS file. It saves initial EPS file with updated existing %%BoundingBox or new one will be created.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| outEpsFilePath | java.lang.String | The output EPS file path. |
 | cropBox | float[] | The crop box (x0, y0, x, y). |
 
 ### draw(Shape shape) {#draw-java.awt.Shape-}
@@ -1026,7 +1042,22 @@ Resizes given  PsDocument  as EPS file. This method is used only after extractin
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| epsStream | java.io.OutputStream |  |
+| epsStream | java.io.OutputStream | The stream of output EPS file. |
+| newSizeInUnits | [DimensionF](../../com.aspose.page/dimensionf) | New size of EPS image in assigned units. |
+| units | [Units](../../com.aspose.page/units) | The units of the new size. Can be points, inches, millimeters, centimeters and percents of initial size. |
+
+### resizeEps(String outEpsFilePath, DimensionF newSizeInUnits, Units units) {#resizeEps-java.lang.String-com.aspose.page.DimensionF-com.aspose.page.Units-}
+```
+public void resizeEps(String outEpsFilePath, DimensionF newSizeInUnits, Units units)
+```
+
+
+Resizes given  PsDocument  as EPS file. This method is used only after extracting EPS size. It saves initial EPS file with updated existing %%BoundingBox or new one will be created. Page transformation matrix also will be set.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| outEpsFilePath | java.lang.String | The output EPS file path. |
 | newSizeInUnits | [DimensionF](../../com.aspose.page/dimensionf) | New size of EPS image in assigned units. |
 | units | [Units](../../com.aspose.page/units) | The units of the new size. Can be points, inches, millimeters, centimeters and percents of initial size. |
 

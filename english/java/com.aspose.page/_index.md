@@ -3,7 +3,7 @@ title: com.aspose.page
 second_title: Aspose.Page for Java API Reference
 description: The Aspose.Page is a root package for all classes of Aspose.Page library which are either directly in it like Device or indirectly through several subpackages.
 type: docs
-weight: 14
+weight: 15
 url: /java/com.aspose.page/
 ---
 
@@ -15,6 +15,7 @@ The **Aspose.Page** is a root package for all classes of Aspose.Page library whi
 | Class | Description |
 | --- | --- |
 | [AsposePageException](../com.aspose.page/asposepageexception) | Represents errors that occur during Aspose.Page application execution. |
+| [CustomIccProfile](../com.aspose.page/customiccprofile) | Specifies parameters for custom ICC profile. |
 | [DimensionF](../com.aspose.page/dimensionf) | The `Dimension` class encapsulates the width and height of a component (in single precision) in a single object. |
 | [Document](../com.aspose.page/document) | A superclass for all encapsulated documents. |
 | [ExternalFontCache](../com.aspose.page/externalfontcache) | Use this class to obtain font encapsulation in a form that is accepted by Device. |
@@ -38,5 +39,6 @@ The **Aspose.Page** is a root package for all classes of Aspose.Page library whi
 | Enum | Description |
 | --- | --- |
 | [ImageFormat](../com.aspose.page/imageformat) | This enumeration contains possible names of image formats that supported by PS/EPS to Image conversion. |
+| [RenderingIntent](../com.aspose.page/renderingintent) | Rendering intents for ICC profiles |
 | [TextRenderingMode](../com.aspose.page/textrenderingmode) | This enum contains possible values for text rendering mode. |
 | [Units](../com.aspose.page/units) | This enum contains possible values for size units. |

@@ -13,6 +13,7 @@ is_root: true
 | [com.aspose.eps.cpp](./com.aspose.eps.cpp) |  |
 | [com.aspose.eps.device](./com.aspose.eps.device) | The **com.aspose.eps.device** package provides classes of possible devices and save options that can be used while converting PS/EPS to other formats. |
 | [com.aspose.eps.plugins](./com.aspose.eps.plugins) | The \`\`\` **com.aspose.eps.plugins** \`\`\` contains EPS plugins classes. |
+| [com.aspose.icc](./com.aspose.icc) |  |
 | [com.aspose.page](./com.aspose.page) | The **Aspose.Page** is a root package for all classes of Aspose.Page library which are either directly in it like **Device** or indirectly through several subpackages. |
 | [com.aspose.page.plugins](./com.aspose.page.plugins) | The \`\`\` **com.aspose.page.plugins** \`\`\` contains interfaces and classes common for all Aspose.Page plugins. |
 | [com.aspose.xps](./com.aspose.xps) | The **com.aspose.xps** is a root package for all classes that deal with XPS document. |

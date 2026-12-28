@@ -3,7 +3,7 @@ title: SaveOptions
 second_title: Aspose.Page for Java API Reference
 description: This class contains options necessary for managing conversion process.
 type: docs
-weight: 16
+weight: 17
 url: /java/com.aspose.page/saveoptions/
 ---
 **Inheritance:**
@@ -28,6 +28,7 @@ This class contains options necessary for managing conversion process.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAdditionalFontsFolders()](#getAdditionalFontsFolders--) | Returns additional fonts folders where converter should find fonts for input document. |
 | [getClass()](#getClass--) |  |
+| [getCmykToRgbConversionIccProfile()](#getCmykToRgbConversionIccProfile--) | The ICC profile that will be used as default profile for CMYK to RGB conversion. |
 | [getConvertFontsToTTF()](#getConvertFontsToTTF--) | Gets the flag showing if it is necessary to save non-TrueType fonts to TTF. |
 | [getExceptions()](#getExceptions--) | Returns a list of non-critical errors. |
 | [getJpegQualityLevel()](#getJpegQualityLevel--) | Returns the value specifying the level of compression for an image. |
@@ -38,6 +39,7 @@ This class contains options necessary for managing conversion process.
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [setAdditionalFontsFolders(String[] fontsFolders)](#setAdditionalFontsFolders-java.lang.String---) | Specifies additional fonts folders where converter should find fonts for input document. |
+| [setCmykToRgbConversionIccProfile(CustomIccProfile value)](#setCmykToRgbConversionIccProfile-com.aspose.page.CustomIccProfile-) | The ICC profile that will be used as default profile for CMYK to RGB conversion. |
 | [setConvertFontsToTTF(boolean value)](#setConvertFontsToTTF-boolean-) | Specifies whether to save non-TrueType fonts to TTF. |
 | [setDebug(boolean debug)](#setDebug-boolean-) | Specifies the flag that allows output of warnings and messages during conversion. |
 | [setJpegQualityLevel(int value)](#setJpegQualityLevel-int-) | Sets the value specifying the level of compression for an image. |
@@ -130,6 +132,16 @@ public final native Class<?> getClass()
 
 **Returns:**
 java.lang.Class<?>
+### getCmykToRgbConversionIccProfile() {#getCmykToRgbConversionIccProfile--}
+```
+public CustomIccProfile getCmykToRgbConversionIccProfile()
+```
+
+
+The ICC profile that will be used as default profile for CMYK to RGB conversion.
+
+**Returns:**
+[CustomIccProfile](../../com.aspose.page/customiccprofile)
 ### getConvertFontsToTTF() {#getConvertFontsToTTF--}
 ```
 public boolean getConvertFontsToTTF()
@@ -228,6 +240,19 @@ Specifies additional fonts folders where converter should find fonts for input d
 | Parameter | Type | Description |
 | --- | --- | --- |
 | fontsFolders | java.lang.String[] | An array of fonts folders. |
+
+### setCmykToRgbConversionIccProfile(CustomIccProfile value) {#setCmykToRgbConversionIccProfile-com.aspose.page.CustomIccProfile-}
+```
+public void setCmykToRgbConversionIccProfile(CustomIccProfile value)
+```
+
+
+The ICC profile that will be used as default profile for CMYK to RGB conversion.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [CustomIccProfile](../../com.aspose.page/customiccprofile) |  |
 
 ### setConvertFontsToTTF(boolean value) {#setConvertFontsToTTF-boolean-}
 ```

@@ -30,6 +30,7 @@ Class for XPS-as-PDF saving options.
 | [getBatchSize()](#getBatchSize--) | Returns the size of a portion of pages to pass from node to node. |
 | [getBeforePageSavingEventHandlers()](#getBeforePageSavingEventHandlers--) | Returns the collection of event handlers that performs modifications to an XPS page just before it is saved. |
 | [getClass()](#getClass--) |  |
+| [getCmykToRgbConversionIccProfile()](#getCmykToRgbConversionIccProfile--) | The ICC profile that will be used as default profile for CMYK to RGB conversion. |
 | [getConvertFontsToTTF()](#getConvertFontsToTTF--) | Gets the flag showing if it is necessary to save non-TrueType fonts to TTF. |
 | [getEncryptionDetails()](#getEncryptionDetails--) | Returns the encryption details. |
 | [getExceptions()](#getExceptions--) | Returns a list of non-critical errors. |
@@ -49,6 +50,7 @@ Class for XPS-as-PDF saving options.
 | [preserveText(boolean value)](#preserveText-boolean-) | In XPS, some text elements may contain references to alternate glyph forms that do not correspond to any character code in the font. |
 | [setAdditionalFontsFolders(String[] fontsFolders)](#setAdditionalFontsFolders-java.lang.String---) | Specifies additional fonts folders where converter should find fonts for input document. |
 | [setBatchSize(int value)](#setBatchSize-int-) | Sets the size of a portion of pages to pass from node to node. |
+| [setCmykToRgbConversionIccProfile(CustomIccProfile value)](#setCmykToRgbConversionIccProfile-com.aspose.page.CustomIccProfile-) | The ICC profile that will be used as default profile for CMYK to RGB conversion. |
 | [setConvertFontsToTTF(boolean value)](#setConvertFontsToTTF-boolean-) | Specifies whether to save non-TrueType fonts to TTF. |
 | [setDebug(boolean debug)](#setDebug-boolean-) | Specifies the flag that allows output of warnings and messages during conversion. |
 | [setEncryptionDetails(PdfEncryptionDetails value)](#setEncryptionDetails-com.aspose.xps.rendering.PdfEncryptionDetails-) | Sets the encryption details. |
@@ -127,6 +129,16 @@ public final native Class<?> getClass()
 
 **Returns:**
 java.lang.Class<?>
+### getCmykToRgbConversionIccProfile() {#getCmykToRgbConversionIccProfile--}
+```
+public CustomIccProfile getCmykToRgbConversionIccProfile()
+```
+
+
+The ICC profile that will be used as default profile for CMYK to RGB conversion.
+
+**Returns:**
+[CustomIccProfile](../../com.aspose.page/customiccprofile)
 ### getConvertFontsToTTF() {#getConvertFontsToTTF--}
 ```
 public boolean getConvertFontsToTTF()
@@ -321,6 +333,19 @@ Sets the size of a portion of pages to pass from node to node.
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | int | The size of a portion of pages to pass from node to node. |
+
+### setCmykToRgbConversionIccProfile(CustomIccProfile value) {#setCmykToRgbConversionIccProfile-com.aspose.page.CustomIccProfile-}
+```
+public void setCmykToRgbConversionIccProfile(CustomIccProfile value)
+```
+
+
+The ICC profile that will be used as default profile for CMYK to RGB conversion.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [CustomIccProfile](../../com.aspose.page/customiccprofile) |  |
 
 ### setConvertFontsToTTF(boolean value) {#setConvertFontsToTTF-boolean-}
 ```

@@ -3,7 +3,7 @@ title: IMultiPageSaveOptions
 second_title: Aspose.Page for Java API Reference
 description: Defines the interface for setting page numbers for conversion.
 type: docs
-weight: 21
+weight: 22
 url: /java/com.aspose.page/imultipagesaveoptions/
 ---```
 public interface IMultiPageSaveOptions
