@@ -63,7 +63,18 @@ is_root: true
 
 | Function | Description |
 | -------- | ----------- |
-| [AsposeXPSGetPageCount](./xps/xpsgetpagecount/) | Get the number of pages in the xps-document. |
+| [AsposeXPSGetPageCount](./xps/xpsgetpagecount/) | Count all pages across all documents in an XPS package. |
+| [AsposeXPSGetDocumentCount](./xps/xpsgetdocumentcount/) | Count the documents in an XPS package. |
+| [AsposeXPSGetDocumentPageCount](./xps/xpsgetdocumentpagecount/) | Count the pages in one document within an XPS package. |
+| [AsposeXPSGetPageSize](./xps/xpsgetpagesize/) | Read the width and height of a page. |
+| [AsposeXPSAddDocument](./xps/xpsadddocument/) | Append a document with one blank page. |
+| [AsposeXPSInsertDocument](./xps/xpsinsertdocument/) | Insert a document with one blank page before an existing document. |
+| [AsposeXPSRemoveDocument](./xps/xpsremovedocument/) | Remove a document and all its pages. |
+| [AsposeXPSAddPage](./xps/xpsaddpage/) | Append a blank page to a document. |
+| [AsposeXPSInsertPage](./xps/xpsinsertpage/) | Insert a blank page before an existing page. |
+| [AsposeXPSRemovePage](./xps/xpsremovepage/) | Remove a page from a document. |
+| [AsposeXPSDuplicatePage](./xps/xpsduplicatepage/) | Append a copy of a page to the same document. |
+| [AsposeXPSSetPageSize](./xps/xpssetpagesize/) | Change the page dimensions without scaling the content. |
 
 ## Image functions
 
